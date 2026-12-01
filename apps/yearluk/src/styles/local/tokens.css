@@ -1,0 +1,86 @@
+/* ============================================================
+   tokens.css -- local palette + type tokens for astro-sage.
+
+   Strategy: never touch upstream files. Sage reads every colour and
+   font from custom properties, so we just re-point them.
+   App-owned selectors stay more specific than Sage's defaults, even
+   when a later upstream release changes stylesheet order.
+
+   Sage token      <- old paperSage token
+   --bg            <- --paper
+   --bg-raised     <- --warm-7   (zebra rows, kbd, callout wash)
+   --fg            <- --warm-0
+   --fg-muted      <- --warm-3 / dark --warm-5
+   --border        <- --warm-6 / dark --warm-2
+   --sage          <- --sage-2 / dark --sage-4  (blockquote rule,
+                      task ticks, drop cap, table rule)
+   --accent        kept from Sage (rust): links, active nav, focus.
+                   Want the old all-green links? set
+                   --accent: var(--sage-2) / var(--sage-4) below.
+   ============================================================ */
+
+:root {
+  /* Old scales, kept by their old names so ported CSS still resolves. */
+  --warm-0: #25241f;  --warm-1: #33312a;  --warm-2: #4a473c;
+  --warm-3: #6b675b;  --warm-4: #8f897a;  --warm-5: #b0ab9c;
+  --warm-6: #d4cbb3;  --warm-7: #ede6d4;  --paper: #fcfaf0;
+
+  --sage-0: #2e3a28;  --sage-1: #46533f;  --sage-2: #4d7a4e;
+  --sage-3: #669a68;  --sage-4: #8fb573;  --sage-5: #dde6c8;
+}
+
+/* ---------- Colour: light ---------- */
+html:root,
+html[data-theme="light"] {
+  --bg:        var(--paper);
+  --bg-raised: var(--warm-7);
+  --fg:        var(--warm-0);
+  --fg-muted:  var(--warm-3);
+  --border:    var(--warm-6);
+  --sage:      var(--sage-2);
+  --selection: var(--sage-5);
+
+  /* new, used by prose.css */
+  --table-head-bg: var(--sage-5);
+  --table-head-fg: var(--warm-0);
+}
+
+/* ---------- Colour: dark (must stay after light) ---------- */
+html[data-theme="dark"] {
+  --bg:        var(--warm-0);
+  --bg-raised: var(--warm-1);
+  --fg:        var(--warm-7);
+  --fg-muted:  var(--warm-5);
+  --border:    var(--warm-2);
+  --sage:      var(--sage-4);
+  --selection: var(--sage-1);
+
+  --table-head-bg: var(--sage-1);
+  --table-head-fg: #f2efe4;
+}
+
+/* ---------- Type ----------
+   Self-hosted faces from fonts.css are first in each stack. SBL faces
+   carry unicode ranges for Greek and Hebrew; other glyphs fall through. */
+html:root:root {
+  --font-body: 'SBL Greek', 'SBL Hebrew', 'Body Serif',
+               var(--font-serif), Georgia, 'Times New Roman', serif;
+  --font-heading: 'SBL Greek', 'SBL Hebrew', 'Heading Sans',
+               Seravek, 'Gill Sans Nova', Calibri, 'Segoe UI',
+               system-ui, sans-serif;
+  /* Sage sets chrome (nav, dates, TOC, captions) in mono; the old
+     site used the humanist sans. */
+  --font-ui:   var(--font-heading);
+  --font-code: var(--font-mono), ui-monospace, 'SF Mono', Menlo,
+               Consolas, monospace;
+  /* New: caps-only Cinzel subset. Always pair with uppercase. */
+  --font-display: 'Inscription Display', 'Heading Sans', serif;
+
+  /* Sage's scale is tuned to Newsreader. Garamond is smaller on the
+     body, and narrower per character, so nudge both. */
+  --text-body: 1.25rem;                       /* 20px, as the old site */
+  --char: calc(var(--text-body) * 0.44);      /* keeps ~66-71ch measure */
+  --heading-weight: 500;                      /* Alegreya Sans has 400/500/700 */
+  --heading-tracking: 0;
+  --ui-size: 0.92rem;                         /* sans reads smaller than mono */
+}

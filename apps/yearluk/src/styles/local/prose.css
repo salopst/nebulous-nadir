@@ -1,0 +1,89 @@
+/* ============================================================
+   prose.css -- local additions to Sage's `.app-prose`.
+
+   Sage's own prose rules live in @layer components. These are
+   unlayered, so they win without !important or specificity games.
+   Written flat (no nesting) so it's safe through any CSS pipeline.
+   ============================================================ */
+
+/* ---------- Tables ----------
+   Sage keeps tables display:block + overflow-x:auto (so wide tables
+   scroll). Zebra and the header band therefore span the table's own
+   width, not the column. That's the trade for scroll-safety. */
+.app-prose table {
+  margin-block: 1.6em;
+}
+
+.app-prose thead {
+  border-bottom: 2px solid var(--sage);
+}
+
+.app-prose thead th {
+  background: var(--table-head-bg);
+  color: var(--table-head-fg);
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 1.1em;
+  border-bottom: 0;               /* the thead rule does the work */
+}
+
+.app-prose tbody tr:nth-child(even) {
+  background: var(--bg-raised);
+}
+
+.app-prose tbody th[scope="row"] {
+  font-family: var(--font-heading);
+  border-inline-end: 1px solid var(--sage);
+}
+
+/* Old look: bold first column. Delete this rule to opt out. */
+.app-prose tbody td:first-child {
+  font-weight: 700;
+}
+
+.app-prose caption {
+  caption-side: bottom;
+  padding-block-start: 0.6em;
+  font-family: var(--font-ui);
+  font-size: 0.85em;
+  font-style: italic;
+  color: var(--fg-muted);
+  text-align: center;
+}
+
+/* ---------- Drop cap ----------
+   Two ways in, same look:
+     <p><span class="drop-cap">T</span>he old posts...</p>   (old markup)
+     <p class="dropcap">The new posts...</p>                 (no span)
+   First line goes to small caps. Browsers with `initial-letter`
+   (Chromium, Safari) align cap-top and baseline over 3 lines; the
+   rest get the float below. Tune the float's two numbers by eye. */
+.app-prose .drop-cap,
+.app-prose p.dropcap::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 4.6em;
+  line-height: 0.78;
+  margin: 0.05em 0.09em 0 0;
+  text-transform: uppercase;      /* the display subset is capitals only */
+  font-variant-numeric: normal;
+  color: var(--sage);
+}
+
+@supports (initial-letter: 3) or (-webkit-initial-letter: 3) {
+  .app-prose .drop-cap,
+  .app-prose p.dropcap::first-letter {
+    float: none;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0 0.1em 0 0;
+    -webkit-initial-letter: 3;
+    initial-letter: 3;
+  }
+}
+
+.app-prose p:is(.dropcap, :has(> .drop-cap))::first-line {
+  font-variant-caps: small-caps;
+  letter-spacing: 0.05em;
+}

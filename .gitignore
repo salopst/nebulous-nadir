@@ -37,3 +37,4 @@ apps/*/.astro/
 .wrangler/
 apps/*/test-results/
 apps/*/playwright-report/
+*.m4a

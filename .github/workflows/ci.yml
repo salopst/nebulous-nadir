@@ -24,7 +24,7 @@ jobs:
       - run: pnpm lint
       - run: pnpm format:check
       - run: pnpm build
-      - run: pnpm --filter @astro-sage/demo exec playwright install --with-deps chromium
+      - run: pnpm --filter "yearluk" exec playwright install --with-deps chromium
       - run: pnpm test
         env:
           CI: "true"

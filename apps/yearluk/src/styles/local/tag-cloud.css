@@ -1,0 +1,107 @@
+.tag-cloud {
+  --tag-cloud-0: var(--sage-2);
+  --tag-cloud-1: var(--warm-3);
+  --tag-cloud-2: var(--sage-1);
+  --tag-cloud-3: var(--sage-0);
+  --tag-cloud-4: var(--warm-0);
+
+  margin-block: 2rem;
+  font-family: var(--font-ui);
+}
+
+html[data-theme="dark"] .tag-cloud {
+  --tag-cloud-0: var(--sage-3);
+  --tag-cloud-1: var(--warm-5);
+  --tag-cloud-2: var(--sage-4);
+  --tag-cloud-3: var(--warm-6);
+  --tag-cloud-4: var(--sage-5);
+}
+
+.tag-cloud__heading {
+  margin: 0;
+  color: var(--fg);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.tag-cloud__hint {
+  margin: 0.35rem 0 0;
+  color: var(--fg-muted);
+  font-size: 0.85rem;
+}
+
+.tag-cloud__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.65rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tag-cloud__item {
+  margin: 0;
+  padding: 0;
+}
+
+.tag-cloud__link {
+  display: inline-flex;
+  box-sizing: border-box;
+  align-items: baseline;
+  gap: 0.35em;
+  min-height: 2rem;
+  padding: 0.2rem 0.35rem;
+  border-radius: 0.3rem;
+  color: var(--tag-cloud-0);
+  font-size: var(--tag-size);
+  line-height: 1.15;
+  text-decoration: none;
+  transition:
+    background-color 120ms,
+    color 120ms;
+}
+
+.tag-cloud__link[data-level="1"] {
+  color: var(--tag-cloud-1);
+}
+.tag-cloud__link[data-level="2"] {
+  color: var(--tag-cloud-2);
+}
+.tag-cloud__link[data-level="3"] {
+  color: var(--tag-cloud-3);
+}
+.tag-cloud__link[data-level="4"] {
+  color: var(--tag-cloud-4);
+}
+
+.tag-cloud__count {
+  color: var(--fg-muted);
+  font-size: clamp(0.7rem, 0.55em, 0.9rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.tag-cloud__link:hover {
+  background: var(--bg-raised);
+  color: var(--fg);
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.15em;
+}
+
+.tag-cloud__link:hover .tag-cloud__count {
+  color: inherit;
+}
+
+.tag-cloud__link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tag-cloud__link {
+    transition: none;
+  }
+}

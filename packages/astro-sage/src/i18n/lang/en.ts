@@ -37,26 +37,26 @@ export default {
   },
   footer: {
     copyright: "Copyright",
-    allRightsReserved: "All rights reserved.",
+    allRightsReserved: "No rights reserved.",
   },
   pages: {
     tagTitle: "Tag",
-    tagDesc: "All the articles with the tag",
+    tagDesc: "Articles with the tag",
 
     tagsTitle: "Tags",
-    tagsDesc: "All the tags used in posts.",
+    tagsDesc: "Tags used in posts.",
 
     postsTitle: "Posts",
-    postsDesc: "All the articles I've posted.",
+    postsDesc: "Articles I've posted.",
 
-    archivesTitle: "Archives",
+    archivesTitle: "Archive",
     archivesDesc: "All the articles I've archived.",
 
     seriesTitle: "Series",
     seriesDesc: "Posts that build on each other, in reading order.",
 
     searchTitle: "Search",
-    searchDesc: "Search any article ...",
+    searchDesc: "Search any article…",
   },
   a11y: {
     skipToContent: "Skip to content",

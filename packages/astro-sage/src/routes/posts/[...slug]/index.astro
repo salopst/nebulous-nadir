@@ -19,6 +19,7 @@ import SeriesNav from "@sage/components/SeriesNav.astro";
 import Comments from "@sage/components/Comments.astro";
 import Citation from "@sage/components/Citation.astro";
 import QuoteShare from "@sage/components/QuoteShare.astro";
+import Figure from "@sage/components/Figure.astro";
 import { readingTime } from "@sage/utils/readingTime";
 import { getSeriesPosts } from "@sage/utils/getSeries";
 import { postFilter } from "@sage/utils/postFilter";
@@ -77,6 +78,7 @@ const locale = Astro.currentLocale ?? config.site.lang;
 const {
   title,
   description,
+  image,
   ogImage: initOgImage,
   canonicalURL,
   pubDatetime,
@@ -171,6 +173,7 @@ const ogImage = ogImageUrl
       )}
 
       <article id="article" class="app-prose post-body">
+        {image && <Figure src={image.src} alt={image.alt} />}
         <Content />
       </article>
       <QuoteShare

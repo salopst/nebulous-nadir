@@ -5,3 +5,6 @@ allowBuilds:
   esbuild: true
   sharp: true
   workerd: true
+overrides:
+  "@emnapi/runtime": "1.11.3"
+  "@emnapi/core": "1.11.3"

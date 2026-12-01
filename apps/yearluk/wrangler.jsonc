@@ -1,0 +1,22 @@
+{
+  // apps/yearluk/wrangler.jsonc
+  // 2026-11-27T10:09:50
+  // Optional: how yearl.uk is hosted (`pnpm deploy:yearluk`). The site is
+  // plain static files in dist/, so any static host works; this file is not
+  // needed otherwise.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "yearluk",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    {
+      "pattern": "yearl.uk",
+      "custom_domain": true
+    }
+  ],
+  "workers_dev": false,
+  "preview_urls": true
+}

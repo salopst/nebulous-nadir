@@ -1,0 +1,20 @@
+/* apps/yearluk/src/styles/global.css
+2026-11-28T10:42:26Z 
+
+
+Drop the white-space: pre-wrap if you want hard line breaks preserved verbatim instead of wrapping — for verse you probably want pre-wrap off and let the lines overflow or wrap manually.
+
+*/
+
+.expressive-code pre[data-language="poetry"],
+.expressive-code pre[data-language="lyrics"] {
+  font-family: var(--font-body);
+  font-style: italic;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+/* kill the language label in the frame header if you use one */
+.expressive-code:has(pre[data-language="poetry"]) .sage-lang {
+  display: none;
+}
