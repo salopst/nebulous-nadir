@@ -1,40 +1,182 @@
-# build output
-dist/
-
-# generated types
-.astro/
-
-# dependencies
-node_modules/
-
-# logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# environment variables
-.env
-.env.production
-
-# macOS-specific files
+# ============================================
+# OS / System files
+# ============================================
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.lnk
+Icon?
+*~
+.Trash-*
 
-# jetbrains setting folder
+# ============================================
+# AI local files (project-specific)
+# ============================================
+# Claude Code
+.claude/
+CLAUDE.md
+.claude.json
+
+# Gemini CLI
+.gemini/
+gemini.md
+.geminiignore
+
+# Qwen Code
+.qwen/
+# Note: Qwen uses AGENTS.md (shared with Codex), see below
+
+# OpenAI Codex CLI
+.codex/
+AGENTS.md
+auth.json
+
+# Ollama local model/config (typically in home directory, ignore if project has local copy)
+.ollama/
+
+# GitHub Copilot (workspace-level custom agents)
+.github/agents/
+
+# ============================================
+# Editors / IDEs
+# ============================================
+.vscode/
 .idea/
+*.swp
+*.swo
+*.swn
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+nbproject/
+*.iml
 
-# pagefind
-public/pagefind
+# ============================================
+# Logs & temp files
+# ============================================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.pid
+*.seed
+*.out
+*.cache
+.cache/
+tmp/
+temp/
 
-# pnpm
-.pnpm-store
+# ============================================
+# Secrets & credentials
+# ============================================
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets/
+secret/
+*.secret
+credentials.json
+credentials.yml
+credentials.yaml
+.npmrc
+.pypirc
+.netrc
+auth.json
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.gpg
+*.asc
+.htpasswd
 
-# docker compose
-compose.override.yaml
-apps/*/dist/
-apps/*/.astro/
-.dev.vars
-.wrangler/
-apps/*/test-results/
-apps/*/playwright-report/
+# ============================================
+# Dependencies / build artifacts
+# ============================================
+node_modules/
+bower_components/
+vendor/
+dist/
+build/
+out/
+target/
+bin/
+obj/
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.exe
+*.class
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+.eggs/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+.coverage
+htmlcov/
+*.coverage
+*.lcov
+
+# ============================================
+# Package manager locks (optional - remove if you want to commit them)
+# ============================================
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# Cargo.lock
+# poetry.lock
+
+
+# ============================================
+# Directories with "video" in the name (anywhere)
+# ============================================
+**/*[Vv][Ii][Dd][Ee][Oo]*/
+
 *.m4a
+*.epub
+
+# ============================================
+# Misc
+# ============================================
+*.DS_Store
+*.sublime-*
+.netlify/
+.vercel/
+.firebase/
+.serverless/
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Static-site artwork must ship with the HTML build.
+!html/assets/*.png
+!html/images/*.png

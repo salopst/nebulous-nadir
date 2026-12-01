@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "author": {
+      "default": "Stephen Yearl",
+      "type": "string"
+    },
+    "pubDatetime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "modDatetime": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "draft": {
+      "type": "boolean"
+    },
+    "origin": {
+      "default": "astro",
+      "type": "string",
+      "enum": [
+        "posterous",
+        "blogger",
+        "wordpress",
+        "hugo",
+        "astro",
+        "scratch"
+      ]
+    },
+    "canonicalURL": {
+      "type": "string"
+    },
+    "tags": {
+      "default": [
+        "others"
+      ],
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "series": {
+      "type": "string"
+    },
+    "ogImage": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {}
+        }
+      ]
+    },
+    "image": {
+      "type": "object",
+      "properties": {
+        "src": {
+          "type": "string"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "src",
+        "alt"
+      ],
+      "additionalProperties": false
+    },
+    "description": {
+      "type": "string"
+    },
+    "hideEditPost": {
+      "type": "boolean"
+    },
+    "timezone": {
+      "type": "string"
+    },
+    "forLLMs": {
+      "type": "string"
+    },
+    "toc": {
+      "default": true,
+      "type": "boolean"
+    },
+    "math": {
+      "default": true,
+      "type": "boolean"
+    },
+    "cite": {
+      "default": true,
+      "type": "boolean"
+    },
+    "comments": {
+      "default": true,
+      "type": "boolean"
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "pubDatetime"
+  ]
+}
