@@ -1,3 +1,14 @@
+#============================================
+# nebulus-nadir gubbins
+#============================================
+
+*apps/yearluk/.astro/
+*.json
+
+# echo "apps/yearluk/.astro/" >> .gitignore
+# git rm -r --cached apps/yearluk/.astro   # if they were previously tracked
+
+
 # ============================================
 # OS / System files
 # ============================================
