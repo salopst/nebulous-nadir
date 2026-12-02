@@ -15,7 +15,7 @@ tags:
 
 **#1** Plug laptop into eth0
 
-**#2** Edgerouter X defaults to `192.168.1.1` as did the [TG589vac](http://stephen.yearl.us/technicolor-mediaaccess-tg589vac-in-bridge-mode/), but that doesn't matter as it is now just a modem.
+**#2** Edgerouter X defaults to `192.168.1.1` as did the [TG589vac](https://yearl.uk/technicolor-mediaaccess-tg589vac-in-bridge-mode/), but that doesn't matter as it is now just a modem.
 
 **#3** get on same net segment... statically configure laptop to
 IP  192.168.1.42 ('cause Douglas Adams, obvs)

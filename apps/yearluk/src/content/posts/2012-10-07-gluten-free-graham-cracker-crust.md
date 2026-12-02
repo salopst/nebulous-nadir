@@ -16,7 +16,7 @@ tags:
 
 ![Graham Crackers](../images/GF-Graham-crackers.jpg)
 
-When we wanted a gluten-free graham cracker crust for our [key lime meringue pie](http://stephen.yearl.us/lime-meringue-pie/), we looked to [Gluten-Free Girl](http://glutenfreegirl.com/gluten-free-graham-crackers/) because we wanted a recipe that included the making of graham crackers, rather than a trip to the store for ready-made, GF graham crackers. We followed that recipe pretty closely and came up with crackers that looked like this:
+When we wanted a gluten-free graham cracker crust for our [key lime meringue pie](https://yearl.uk/lime-meringue-pie/), we looked to [Gluten-Free Girl](http://glutenfreegirl.com/gluten-free-graham-crackers/) because we wanted a recipe that included the making of graham crackers, rather than a trip to the store for ready-made, GF graham crackers. We followed that recipe pretty closely and came up with crackers that looked like this:
 
 I am often imprecise with measurements, but note them as closely as I can. A few grams on either side should not make a difference. This is the recipe for graham crackers as I followed it, which has a few modifications from the one referenced above.
 

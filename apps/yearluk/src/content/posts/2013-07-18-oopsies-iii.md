@@ -15,9 +15,9 @@ tags:
 
 **Other oopsies in this thrilling series**
 
-- [oopsies](https://stephen.yearl.us/oopsies)
-- [oopsies II](https://stephen.yearl.us/oopsies-ii)
-- [oopsies IV](https://stephen.yearl.us/oopsies-iv)
+- [oopsies](https://yearl.uk/oopsies)
+- [oopsies II](https://yearl.uk/oopsies-ii)
+- [oopsies IV](https://yearl.uk/oopsies-iv)
 
 Butterfly stitches out now.... Still in the Duran-friendly dorsal blocking splint, wrist cocked @ 20º. More exercises! Largely these are Duran/ modified Duran protocol, i.e. passive flexion, semi-active extension. The three main rehab protocols seem to be:
 

@@ -16,9 +16,9 @@ tags:
 
 **Other oopsies in this thrilling series**
 
-- [oopsies](https://stephen.yearl.us/oopsies)
-- [oopsies III](https://stephen.yearl.us/oopsies-iii)
-- [oopsies IV](https://stephen.yearl.us/oopsies-iv)
+- [oopsies](https://yearl.uk/oopsies)
+- [oopsies III](https://yearl.uk/oopsies-iii)
+- [oopsies IV](https://yearl.uk/oopsies-iv)
 They took out 25 stitches today and replaced them with the butterfly stitches to reduce superficial scaring. Nice of them, but skin scars do no really matter much to me.)
 
 ![Cross-section of the antebrachium](../images/wpid-Gray4211.png)

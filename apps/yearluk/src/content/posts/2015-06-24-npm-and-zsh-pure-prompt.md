@@ -95,4 +95,4 @@ ln -sf ln -sf ~/.antigen/repos/https-COLON--SLASH--SLASH-github.com-SLASH-sindre
 
 ![Command prompt lovliness](../images/Screen-Shot-2015-07-01-at-07.14.35.png)
 
-### Coloration of the prompt: [http://stephen.yearl.us/terminal-colors/](http://stephen.yearl.us/terminal-colors/)
+### Coloration of the prompt: [https://yearl.uk/terminal-colors/](https://yearl.uk/terminal-colors/)

@@ -48,7 +48,7 @@ $ open Directory\ Utility.app
 @ menu bar: Edit >> Enable Root User
 Set the password... y'all know the rules here.
 
-Oh, look! What's this? Past Self left me a little note. Thanks, Past Self! [http://stephen.yearl.us/ssh-key-pair-authentication/](http://stephen.yearl.us/ssh-key-pair-authentication/)
+Oh, look! What's this? Past Self left me a little note. Thanks, Past Self! [https://yearl.uk/ssh-key-pair-authentication/](https://yearl.uk/ssh-key-pair-authentication/)
 
 ```bash
 $ su

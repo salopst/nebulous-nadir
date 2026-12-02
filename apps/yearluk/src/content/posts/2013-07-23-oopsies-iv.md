@@ -16,9 +16,9 @@ tags:
 
 **Other oopsies in this thrilling series**
 
-- [oopsies](https://stephen.yearl.us/oopsies)
-- [oopsies II](https://stephen.yearl.us/oopsies-ii)
-- [oopsies III](https://stephen.yearl.us/oopsies-iii)
+- [oopsies](https://yearl.uk/oopsies)
+- [oopsies II](https://yearl.uk/oopsies-ii)
+- [oopsies III](https://yearl.uk/oopsies-iii)
 
 ![suck-o-meter](../images/suck-meter.jpg)
 

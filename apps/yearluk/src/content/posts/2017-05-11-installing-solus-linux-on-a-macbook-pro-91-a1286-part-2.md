@@ -57,7 +57,7 @@ initrd /EFI/com.solus-project/initrd-com.solus-project.lts.4.9.22-17
 options root=PARTUUID=c96bc351-b364-4c61-9fe6-8489f0ceec8f ro nomodeset nouveau.blacklist=1  resume=UUID=8f7d1509-fe95-4e47-8017-41611ad0a14c text 3
 ```
 
-#### #3 Repeat steps #3 through #8 from [Part 1](http://stephen.yearl.us/installing-solus-linux-on-a-macbook-pro-91-a1286/) (#7 this time was `modprobe nvidia`)
+#### #3 Repeat steps #3 through #8 from [Part 1](https://yearl.uk/installing-solus-linux-on-a-macbook-pro-91-a1286/) (#7 this time was `modprobe nvidia`)
 
 #### #4 update entire system
 ```bash

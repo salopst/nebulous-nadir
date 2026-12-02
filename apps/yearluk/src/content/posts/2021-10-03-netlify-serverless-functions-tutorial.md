@@ -176,7 +176,7 @@ And roll again...
 
 ## Deploying... (vid \#5) in the series @ https://explorers.netlify.com/learn/up-and-running-with-serverless-functions)
 
- They are going the push-to-github route, autotriggering the netlify build. This is basically the way https://stephen.yearl.us is deployed. Did this anyway: github.com:salopst/first-netlify-serverless-thing.git
+ They are going the push-to-github route, autotriggering the netlify build. This is basically the way https://yearl.uk/ is deployed. Did this anyway: github.com:salopst/first-netlify-serverless-thing.git
 
 ## Customizing the request... (vid \#6)
 

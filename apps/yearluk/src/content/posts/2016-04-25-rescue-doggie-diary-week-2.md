@@ -17,7 +17,7 @@ tags:
 
 ![Monty free on Well Meadow](../images/2016-04-26-monty-well-meadow.jpg)
 
-- First week here: [http://stephen.yearl.us/rescue-doggie-diary](http://stephen.yearl.us/rescue-doggie-diary)
+- First week here: [https://yearl.uk/rescue-doggie-diary](https://yearl.uk/rescue-doggie-diary)
 
 ## 2016-04-25 Monday
 Another walk through Well Meadow, along the eastern bank of the Severn, late this morning. All pretty standard stuff. Monty's leash walking is getting better. Did come across a male black lab-- off leash, of course-- who came over to invade his space again. Monts did kick off a little, as the other dog refused to be called back to his owner.

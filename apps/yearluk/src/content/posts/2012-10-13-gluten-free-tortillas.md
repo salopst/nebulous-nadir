@@ -21,7 +21,7 @@ Corn (maize) tortillas have to be the quintessential American bread. American as
 
 Of these cultures and culinary traditions practically only one survives, that of the Nahua (Aztec, if you insist), and that is amalgamated with Spanish traditions to form the wonder that is Mexican food. Stuck for a G-F meal? Look no further than 🇲🇽 Mexico 🇲🇽.
 
-We bought a tortilla press many years ago from [Zabar](http://www.zabars.com/)'s in NYC. It was made of aluminium, cost about $20 and broke on its first outing. Sad to say we never made tortillas again... until this morning and, like the [granola](http://stephen.yearl.us/gluten-free-granola/) and the [oatcakes](http://stephen.yearl.us/gf-oatcakes/) we are again finding our palms firmly smacking our heads. WHY did we not do this before? The difference in flavor between these puppies and the corn tortillas we have been subsisting on from Trader Joe's is like the difference between cheese and chalk. These tlaxcalli are sublime, especially the first run off the comal, slathered with farm butter.
+We bought a tortilla press many years ago from [Zabar](http://www.zabars.com/)'s in NYC. It was made of aluminium, cost about $20 and broke on its first outing. Sad to say we never made tortillas again... until this morning and, like the [granola](https://yearl.uk/gluten-free-granola/) and the [oatcakes](https://yearl.uk/gf-oatcakes/) we are again finding our palms firmly smacking our heads. WHY did we not do this before? The difference in flavor between these puppies and the corn tortillas we have been subsisting on from Trader Joe's is like the difference between cheese and chalk. These tlaxcalli are sublime, especially the first run off the comal, slathered with farm butter.
 
 ## Ingredients
 

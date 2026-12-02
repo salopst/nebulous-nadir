@@ -17,7 +17,7 @@ tags:
 
 I don't know why— boredom, perhaps? A never ending desire to fill the void with *something*, like Kierkegaard's degenerate aesthete?— but I'm sort of interested in learning the Colemak keyboard layout. Perhaps it's a feeble attempt to gloss over the fact that I never really learned to touch-type properly anyway. Quién sabe?
 
-At the very least, I should learn just how much QWERTY muscle memory there is in my fingers and wrists (even [the broken one](https://stephen.yearl.us/oopsies-iii/), where the actions of digiti III and IV were transposed almost ten years ago). It was a little weird that the muscles that should move II are wired to IV and vice versa, but brain has sort of compensated for that. Nothing short of amazing really.
+At the very least, I should learn just how much QWERTY muscle memory there is in my fingers and wrists (even [the broken one](https://yearl.uk/oopsies-iii/), where the actions of digiti III and IV were transposed almost ten years ago). It was a little weird that the muscles that should move II are wired to IV and vice versa, but brain has sort of compensated for that. Nothing short of amazing really.
 
 ## Colemak
 

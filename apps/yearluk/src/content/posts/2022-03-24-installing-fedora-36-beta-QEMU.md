@@ -18,7 +18,7 @@ tags:
 
 ![Fedora 36 Beta and GNOME 42](../images/2022-03-24-fedora-36-beta.png)
 
-Since we already have Fedoa 35 installed in a KVM let's just build off of this... superquick instructions here: [https://stephen.yearl.us/moving-from-virtualbox-to-qemu-kvm/](https://stephen.yearl.us/moving-from-virtualbox-to-qemu-kvm/#quickemu)
+Since we already have Fedoa 35 installed in a KVM let's just build off of this... superquick instructions here: [https://yearl.uk/moving-from-virtualbox-to-qemu-kvm/](https://yearl.uk/moving-from-virtualbox-to-qemu-kvm/#quickemu)
 
 We can simply
 

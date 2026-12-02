@@ -48,7 +48,7 @@ tags: ["Anki", "Bible", "Greek", "koine", "language","words"]
 - Beg Rhinospike for modern Greek pronunciation?
 - Record own pronunciation-- Attic, Erasmian, Restored, Lucian, Modern?
 - Rewrite the awfully spammy Ruby Koine Greek Word of the Day-- Python/Go/Node?
-  - E.g. <http://stephen.yearl.us/koine-greek-word-of-the-day-ὑπείκω>
+  - E.g. <https://yearl.uk/koine-greek-word-of-the-day-ὑπείκω>
 - Look into spoken koine communities... Discord/Discourse/Reddit
 - Quotation snippet, chapter/verse "model". If yes, hand-select or generate?
 - "Standard" English words derived from this greek word field?

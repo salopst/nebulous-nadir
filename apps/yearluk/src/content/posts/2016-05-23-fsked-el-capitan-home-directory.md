@@ -45,8 +45,8 @@ With the Sammy external, CMD+R boot into recovery mode, and select install new O
 ](https://www.mozilla.org)Lord only knows what add ons and such I had installed. I guess these will come back to me on an as-needed basis
 ¡¡¡ [Carbon Copy Cloner](https://bombich.com/) !!!
 
-- [Alfred 2](https://www.alfredapp.com/blog/announcements/alfred-v2-is-here/) because this is the way my fingers now work. And somewhat amazingly, and old post of mine proves to be surprisingly useful, and that is sort of the purpose of this blog thingamajig.  [http://stephen.yearl.us/alfred-2-workflows/
-](http://stephen.yearl.us/alfred-2-workflows/)* [Flycut](https://itunes.apple.com/gb/app/flycut-clipboard-manager/id442160987?mt=12)
+- [Alfred 2](https://www.alfredapp.com/blog/announcements/alfred-v2-is-here/) because this is the way my fingers now work. And somewhat amazingly, and old post of mine proves to be surprisingly useful, and that is sort of the purpose of this blog thingamajig.  [https://yearl.uk/alfred-2-workflows/
+](https://yearl.uk/alfred-2-workflows/)* [Flycut](https://itunes.apple.com/gb/app/flycut-clipboard-manager/id442160987?mt=12)
 
 - [homebrew](http://brew.sh/)
 ```bash

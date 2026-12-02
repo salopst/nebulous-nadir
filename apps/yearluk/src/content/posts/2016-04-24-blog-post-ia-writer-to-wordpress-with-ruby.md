@@ -19,7 +19,7 @@ tags:
 ---
 
 ## 0. Wha?
-With the coming of the new [doggie into the house](http://stephen.yearl.us/rescue-doggie-diary/), perhaps I will again add more content to the [bloggy thing](http://stephen.yearl.us) that I have kinda sorta not really been keeping over the last little while.
+With the coming of the new [doggie into the house](https://yearl.uk/rescue-doggie-diary/), perhaps I will again add more content to the [bloggy thing](https://yearl.uk/) that I have kinda sorta not really been keeping over the last little while.
 
 Probably this has been done by someone else on the Intertubz, but ach, why not. I have some time on my hands, so here are running notes in [IA Writer](https://ia.net/writer) that will make its way to a [Wordpress](https://www.wordpress.com) post by some means or other. There’s nothing special about IA writer, by the way. Well, there **is**, but not for the purposes of the Wordpress posting. The same code should work with any plain-ish text file coming from any editor.
 

@@ -20,7 +20,7 @@ tags:
 ## 2016-04-17 Sunday
 Rescue Dog event in Shrewsbury.... thought it was at [Grinshall Animal Rescue](http://www.grinshillanimalrescue.co.uk/), but they were only sponsors, and the event itself was at the Quary in in town. Rather too late in the day to head to that, so went to [Hilbrae Pets Hotel](http://www.hilbrae.co.uk/), about 10 mins away. Spent about 30 mins walking "Monty":
 
-- Week two here: [http://stephen.yearl.us/rescue-doggie-diary-week-2](http://stephen.yearl.us/rescue-doggie-diary-week-2)
+- Week two here: [https://yearl.uk/rescue-doggie-diary-week-2](https://yearl.uk/rescue-doggie-diary-week-2)
 
 - Inmate # A1850
 - Incarcerated: 2016-03-07
@@ -132,4 +132,4 @@ Stopping and waiting at gates and styles, top and bottom of steps/stairs for me 
 
 After cricket... came back some 7 hours later to an effusive welcome which I ignored untl he was calm, then just patted him. PnP up the yard then smacked an old baseball around with him for a bit. That was a hit! Gonna have to teach the fella not to chase red balls, however! Nothing chewed up or urinated on... so more signs that is following me around is not a precursor to separation anxiety.
 
-### Week two here: [http://stephen.yearl.us/rescue-doggie-diary-week-2](http://stephen.yearl.us/rescue-doggie-diary-week-2)
+### Week two here: [https://yearl.uk/rescue-doggie-diary-week-2](https://yearl.uk/rescue-doggie-diary-week-2)
