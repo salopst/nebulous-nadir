@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && astro build && pagefind --site dist",
+    "build": "astro check && astro build && node scripts/legacy-redirects.mjs && pagefind --site dist",
     "preview": "astro preview",
     "sync": "astro sync",
     "astro": "astro",
@@ -16,7 +16,8 @@
     "astro-expressive-code": "^0.44.2",
     "astro-sage": "workspace:*",
     "sharp": "^0.35.5",
-    "wrangler": "^4.151.0"
+    "wrangler": "^4.151.0",
+    "github-slugger": "^2.0.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.9",
