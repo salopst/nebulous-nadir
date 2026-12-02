@@ -22,8 +22,8 @@ test.describe("drafts are never built", () => {
 
   test("no page, OG image or tag page in dist", () => {
     expect(existsSync(join(DIST, "posts"))).toBe(true);
-    expect(existsSync(join(DIST, "posts", SLUG))).toBe(false);
-    expect(existsSync(join(DIST, "posts", SLUG, "index.png"))).toBe(false);
+    expect(existsSync(join(DIST, SLUG))).toBe(false);
+    expect(existsSync(join(DIST, SLUG, "index.png"))).toBe(false);
     expect(existsSync(join(DIST, "tags", "draft-only"))).toBe(false);
   });
 
@@ -34,7 +34,7 @@ test.describe("drafts are never built", () => {
     for (const file of files) {
       const text = await readFile(file, "utf8");
       if (
-        text.includes(`/posts/${SLUG}`) ||
+        text.includes(`/${SLUG}`) ||
         text.includes(TITLE) ||
         text.includes("draft-only") ||
         text.includes("data-draft-badge")
@@ -49,9 +49,9 @@ test.describe("drafts are never built", () => {
     expect(rss).toContain("<item>");
     expect(rss).not.toContain(SLUG);
     const sitemap = await readFile(join(DIST, "sitemap-0.xml"), "utf8");
-    expect(sitemap).toContain("/posts/showcase/");
+    expect(sitemap).toContain("/gayatri-mantra/");
     expect(sitemap).not.toContain(SLUG);
-    expect((await request.get(`/posts/${SLUG}/`)).status()).toBe(404);
+    expect((await request.get(`/${SLUG}/`)).status()).toBe(404);
     expect((await request.get("/tags/draft-only/")).status()).toBe(404);
   });
 

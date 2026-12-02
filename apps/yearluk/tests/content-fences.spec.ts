@@ -1,10 +1,10 @@
 import { expect, test } from "@playwright/test";
 
 for (const { language, path } of [
-  { language: "poetry", path: "/posts/2018-09-11-of-apple-pyes/" },
+  { language: "poetry", path: "/of-apple-pyes/" },
   {
     language: "lyrics",
-    path: "/posts/2021-09-21-little-river-band-listen-to-your-heart/",
+    path: "/little-river-band-listen-to-your-heart/",
   },
 ]) {
   test(`${language} fences use the local verse styles`, async ({ page }) => {

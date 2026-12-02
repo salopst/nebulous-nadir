@@ -27,7 +27,13 @@ export default defineSageConfig({
     repo: "salopst/nebulous-nadir",
     label: "comments",
   },
-  posts: { perPage: 8, perIndex: 6, scheduledPostMargin: 15 * 60 * 1000 },
+  posts: {
+    perPage: 8,
+    perIndex: 6,
+    scheduledPostMargin: 15 * 60 * 1000,
+    // Serve posts at /<slug>/, matching the old yearl.us URLs.
+    basePath: "",
+  },
   features: {
     lightAndDarkMode: true,
     dynamicOgImage: true,
