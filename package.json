@@ -11,12 +11,12 @@
     "preview": "pnpm --filter yearluk preview",
     "check": "pnpm --filter yearluk exec astro check",
     "lint": "oxlint",
-    "format": "prettier --write \"packages/**/*.{ts,astro,css}\" \"apps/demo/**/*.ts\"",
-    "format:check": "prettier --check \"packages/**/*.{ts,astro,css}\" \"apps/demo/**/*.ts\"",
+    "format": "prettier --write \"packages/**/*.{ts,astro,css}\" \"apps/yearluk/**/*.{ts,astro,css}\"",
+    "format:check": "prettier --check \"packages/**/*.{ts,astro,css}\" \"apps/yearluk/**/*.{ts,astro,css}\"",
     "test": "pnpm --filter astro-sage test && pnpm --filter yearluk test",
     "changeset": "changeset",
     "version-packages": "changeset version && pnpm install --lockfile-only",
-    "deploy:demo": "pnpm build && pnpm --filter yearluk exec wrangler deploy"
+    "deploy:yearluk": "pnpm build && pnpm --filter yearluk exec wrangler deploy"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",

@@ -15,7 +15,7 @@ Also follow the repository-level `AGENTS.md`. In particular, start the Astro dev
 - **Content:** Astro content collections loaded from local Markdown/MDX files, with an app-specific Zod schema.
 - **Customization:** Local styles, an Astro integration, Vite aliases/plugins, and component overrides customize `astro-sage` without putting all site-specific behavior in the shared package.
 - **Testing:** Playwright end-to-end tests run against both a production preview and the development server.
-- **Deployment:** Wrangler is available, and the root `deploy:demo` script currently builds and deploys this `yearluk` app despite its name.
+- **Deployment:** Wrangler is available, and the root `deploy:yearluk` script builds and deploys this app.
 
 ## Repository Layout
 
@@ -69,9 +69,9 @@ pnpm install
 | `pnpm check` | Run `astro check` for `yearluk`. |
 | `pnpm test` | Run the `astro-sage` package tests, then both `yearluk` Playwright suites. |
 | `pnpm lint` | Run Oxlint across the repository. |
-| `pnpm deploy:demo` | Build and deploy `yearluk` with Wrangler. Do not run deployment without an explicit request. |
+| `pnpm deploy:yearluk` | Build and deploy `yearluk` with Wrangler. Do not run deployment without an explicit request. |
 
-The root `format` and `format:check` scripts currently target `packages/**/*` and `apps/demo/**/*.ts`; they do **not** cover this app's files. Do not assume those scripts formatted or checked changes in `apps/yearluk`.
+The root `format` and `format:check` scripts target `packages/**/*` and `apps/yearluk/**/*`; they also reformat this app's files.
 
 ### From `apps/yearluk`
 

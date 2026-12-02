@@ -1,4 +1,4 @@
-// apps/demo/sage.config.ts
+// apps/yearluk/sage.config.ts
 // 2026-11-26T08:24:14
 
 import { defineSageConfig } from "astro-sage";
@@ -7,8 +7,7 @@ export default defineSageConfig({
   site: {
     url: "https://yearl.uk",
     title: "yearl.uk",
-    description:
-      "A readability-first Astro blog theme: serif type, warm paper, and a pinned table of contents.",
+    description: "Reanimation of ye olde blogge.",
     author: "Stephen Yearl",
     profile: "https://yearl.uk/about-stephen/",
     ogImage: "carravaggio-st-jerome-writing.jpg",
@@ -25,7 +24,7 @@ export default defineSageConfig({
   // app installed on the repo: https://github.com/apps/utterances
   comments: {
     provider: "utterances",
-    repo: "chintak/astro-sage",
+    repo: "salopst/nebulous-nadir",
     label: "comments",
   },
   posts: { perPage: 8, perIndex: 6, scheduledPostMargin: 15 * 60 * 1000 },
@@ -36,13 +35,13 @@ export default defineSageConfig({
     showBackButton: false,
     editPost: {
       enabled: true,
-      url: "https://github.com/chintak/astro-sage/edit/main/apps/demo/",
+      url: "https://github.com/salopst/nebulous-nadir/edit/main/apps/yearluk/",
     },
     search: "pagefind",
   },
   socials: [
     { name: "mail",     url: "mailto:stephen@yearl.us" },
-    { name: "github",   url: "https://salopst.github.com" },
+    { name: "github",   url: "https://github.com/salopst" },
     { name: "x",        url: "https://x.com/salopst" },
     { name: "insta",    url: "https://instagram.com/stephen.yearl/" },
     { name: "linkedIn", url: "https://linkedin.com/stephen.yearl/" },

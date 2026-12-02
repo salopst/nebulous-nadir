@@ -401,7 +401,7 @@ test("share sheet links to every platform with the canonical URL and title", asy
 }) => {
   await page.goto(SHOWCASE);
   const url = encodeURIComponent(
-    "https://astro-sage.chintak.sh/posts/showcase/"
+    "https://yearl.uk/posts/showcase/"
   );
   const title = encodeURIComponent("AstroSage: every element, set in type");
   const expected = [
@@ -436,7 +436,7 @@ test("citation block is folded and offers text and BibTeX", async ({
   const bib = await cite.locator(".citation-bib code").textContent();
   expect(bib).toContain("@article{lovelace2026showcase,");
   expect(bib).toContain(
-    "url     = {https://astro-sage.chintak.sh/posts/showcase/}"
+    "url     = {https://yearl.uk/posts/showcase/}"
   );
 });
 
@@ -467,7 +467,7 @@ test("selecting text offers to share it as a quote", async ({ page }) => {
   await expect(bar).toBeVisible();
   const x = await bar.locator('a[data-t="x"]').getAttribute("href");
   const link =
-    "https://astro-sage.chintak.sh/posts/showcase/#:~:text=Good%20typography%20is%20invisible.";
+    "https://yearl.uk/posts/showcase/#:~:text=Good%20typography%20is%20invisible.";
   expect(x).toContain(
     encodeURIComponent(
       "“Good typography is invisible.” — AstroSage: every element, set in type"
@@ -598,13 +598,13 @@ test("RSS feed carries full, self-contained posts", async ({
   await page.goto(SHOWCASE);
   await expect(
     page.locator('head link[rel="alternate"][type="application/rss+xml"]')
-  ).toHaveAttribute("href", "https://astro-sage.chintak.sh/rss.xml");
+  ).toHaveAttribute("href", "https://yearl.uk/rss.xml");
 
   const res = await request.get("/rss.xml");
   expect(res.ok()).toBe(true);
   const xml = await res.text();
   expect(xml).toContain(
-    '<atom:link href="https://astro-sage.chintak.sh/rss.xml" rel="self"'
+    '<atom:link href="https://yearl.uk/rss.xml" rel="self"'
   );
   expect(xml).toContain("<language>en</language>");
   // Parse it as a feed reader would.
@@ -651,7 +651,7 @@ test("comments load the utterances widget lazily, themed", async ({ page }) => {
   expect(loads).toEqual([]);
   await page.locator("#comments").scrollIntoViewIfNeeded();
   await expect(script).toHaveCount(1);
-  await expect(script).toHaveAttribute("repo", "chintak/astro-sage");
+  await expect(script).toHaveAttribute("repo", "salopst/nebulous-nadir");
   await expect(script).toHaveAttribute("issue-term", "pathname");
   await expect(script).toHaveAttribute("label", "comments");
   await expect(script).toHaveAttribute(
@@ -773,7 +773,7 @@ test("social meta tags for share previews", async ({ page }) => {
   );
   await expect(meta('property="og:image"')).toHaveAttribute(
     "content",
-    "https://astro-sage.chintak.sh/posts/showcase/index.png"
+    "https://yearl.uk/posts/showcase/index.png"
   );
   await expect(meta('property="og:image:width"')).toHaveAttribute(
     "content",
@@ -785,7 +785,7 @@ test("social meta tags for share previews", async ({ page }) => {
   );
   await expect(meta('name="twitter:image"')).toHaveAttribute(
     "content",
-    "https://astro-sage.chintak.sh/posts/showcase/index.png"
+    "https://yearl.uk/posts/showcase/index.png"
   );
   const res = await page.request.get("/posts/showcase/index.png");
   expect(res.status()).toBe(200);

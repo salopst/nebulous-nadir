@@ -2,7 +2,10 @@
 # nebulus-nadir gubbins
 #============================================
 
-apps/yeauk/.astro
+apps/yearluk/.astro
+apps/yearluk/test-results/
+apps/yearluk/playwright-report/
+apps/yearluk/.wrangler/
 
 
 # ============================================

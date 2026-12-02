@@ -1,4 +1,4 @@
-// apps/demo/astro.config.ts
+// apps/yearluk/astro.config.ts
 // 2026-11-28T11:22:43
 
 import { defineConfig } from "astro/config";
