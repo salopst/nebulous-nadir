@@ -134,8 +134,7 @@ Inline $\LaTeX$ and highlighting? `$\LaTeX$` and ``==highlight me==`` needs be s
 Pretty sure that Typora uses  KaTeX ... a LaTeX notation
 
 $$
-\LaTeX\\
-\\42*42= 1764
+\begin{aligned}\LaTeX\\42*42=1764\end{aligned}
 $$
 
 #### LIST of some present tenses

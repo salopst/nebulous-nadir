@@ -55,7 +55,8 @@ emacs --version
 
 **UPDATE 2021-10-10** recompiled without `--with-gnutls=ifavailable \` becasue TLS is apparently deprecated. And that led to the following error:
 
-```configure: error: The following required libraries were not found:
+```text
+configure: error: The following required libraries were not found:
      gnutls
 ```
 

@@ -28,7 +28,7 @@ Three small JSON data stores were created from pseudo random numbers.
 
 For each Greek Strong's number (G0026, G1234...), look up the corresponding Latin lemma in the *Lexham Reverse Interlinear Vulgate*, and then assign the same numeric portion to an L prefix. For example:
 
-```pseudo-code
+```text
 G0129 αἷμα →  sanguis → L0129
 
 G0026 ἀγάπη → Latin caritas or amor (depending on the specific Vulgate rendering) → L0026

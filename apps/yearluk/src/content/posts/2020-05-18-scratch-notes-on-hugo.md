@@ -68,7 +68,7 @@ title: Setting GCC 4.2 as the default compiler on Mac OS X Leopard
 
 - Not sure I like the blockquote rendering, and I'd kind of like to fold in a `<footer>` element. But then I'm getting into the realm of markdown parsing, not hudo HTML styling. Does this matter enough to create a shortcode?, the output of which should be:
 
-```hmtl
+```html
 <blockquote>
   <p>Necessity is the plea for every infringement of human freedom. It is the argument of tyrants; it is the creed of slaves.</p>
   <footer>Pitt the Younger. House of Commons, 1783</footer>
