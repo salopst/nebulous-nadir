@@ -19,7 +19,12 @@ type Post = { url: string; title: string; draft: boolean; published: number };
  * Mirrors `getPostUrl`: folder posts are named by their folder, `_` folders
  * are skipped, frontmatter `slug` overrides the name.
  */
-function scanPosts(postsDir: string, base: string, trailingSlash: boolean) {
+function scanPosts(
+  postsDir: string,
+  base: string,
+  trailingSlash: boolean,
+  postBasePath: string
+) {
   const byKey = new Map<string, Post>();
   const walk = (dir: string): string[] => {
     let entries: string[] = [];
@@ -50,12 +55,20 @@ function scanPosts(postsDir: string, base: string, trailingSlash: boolean) {
     } catch {
       /* unreadable frontmatter: fall back to the file name */
     }
-    const own = String(fm.slug ?? slug(name))
-      .split("/")
-      .at(-1)!;
-    const path = [...dirs, own].join("/");
+    const raw = fm.canonicalURL ?? fm.slug;
+    const bare =
+      typeof raw === "string" && !/[:/\\?#]/.test(raw.trim())
+        ? raw.trim()
+        : "";
+    const own = slug(
+      String(bare || name.replace(/^\d{4}-\d{2}-\d{2}-/, ""))
+        .split("/")
+        .at(-1)!
+    );
+    const path = [...(bare ? [] : dirs), own].join("/");
+    const prefix = postBasePath.replace(/^\/+|\/+$/g, "");
     const post: Post = {
-      url: `${base}posts/${path}${trailingSlash ? "/" : ""}`,
+      url: `${base}${prefix ? `${prefix}/` : ""}${path}${trailingSlash ? "/" : ""}`,
       title: String(fm.title ?? name),
       draft: fm.draft === true,
       published: fm.pubDatetime
@@ -93,6 +106,8 @@ export type WikiLinkOptions = {
   /** Link drafts like published posts (dev), as `postFilter` does. */
   includeDrafts: boolean;
   scheduledPostMargin: number;
+  /** URL segment posts are served under; "" means the site root. */
+  postBasePath: string;
 };
 
 function postIndex(opts: WikiLinkOptions) {
@@ -103,7 +118,12 @@ function postIndex(opts: WikiLinkOptions) {
   let scannedAt = 0;
   const posts = () => {
     if (!index || Date.now() - scannedAt > 1000) {
-      index = scanPosts(postsDir, base, opts.trailingSlash);
+      index = scanPosts(
+        postsDir,
+        base,
+        opts.trailingSlash,
+        opts.postBasePath
+      );
       scannedAt = Date.now();
     }
     return index;

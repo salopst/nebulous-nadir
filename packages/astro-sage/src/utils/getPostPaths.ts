@@ -3,53 +3,72 @@ import { BLOG_PATH } from "@sage/content";
 import { slugifyStr } from "./slugify";
 import config from "@sage/config";
 
-function getPostPathSegments(filePath: string | undefined): string[] {
+/** The parts of a post entry the URL helpers need. */
+export type PostLike = {
+  id: string;
+  filePath?: string;
+  data?: { canonicalURL?: string };
+};
+
+const DATE_PREFIX = /^\d{4}-\d{2}-\d{2}-/;
+
+/**
+ * A canonical URL is only a usable slug when it is a bare path segment.
+ * Migrated content also carries values that are full URLs or prose titles.
+ */
+function bareCanonical(value: string | undefined): string | null {
+  const v = value?.trim();
+  if (!v || /[:/\\?#]/.test(v)) return null;
+  return v;
+}
+
+function fileSegments(post: PostLike): string[] {
   const parts =
-    filePath
-      ?.replace(BLOG_PATH, "")
-      .split("/")
-      .filter(path => path !== "") ?? [];
-  // A folder post (`my-post/index.md`) is named by its folder, which the
-  // collection id already carries; drop it so the URL isn't doubled.
-  const dirs = /^index\.mdx?$/.test(parts.at(-1) ?? "")
+    post.filePath?.replace(BLOG_PATH, "").split("/").filter(Boolean) ?? [];
+  // A folder post (`my-post/index.md`) is named by its folder.
+  return /^index\.mdx?$/.test(parts.at(-1) ?? "")
     ? parts.slice(0, -2)
     : parts.slice(0, -1);
-  // `_`-prefixed folders never reach here: the collection skips them.
-  return dirs.map(segment => slugifyStr(segment));
 }
 
-function getIdSlug(id: string): string {
-  const postId = id.split("/");
-  return postId.length > 0 ? String(postId[postId.length - 1]) : id;
+function ownSlug(post: PostLike): string {
+  const id = post.id.split("/").at(-1) ?? post.id;
+  const canonical = bareCanonical(post.data?.canonicalURL);
+  return slugifyStr(canonical ?? id.replace(DATE_PREFIX, ""));
 }
 
-function getPostSlugPath(id: string, filePath: string | undefined): string {
-  const pathSegments = getPostPathSegments(filePath);
-  const slug = getIdSlug(id);
-  return pathSegments.length > 0
-    ? [...pathSegments, slug].join("/")
-    : String(slug);
+/** Path used in routes and links, without a leading slash. */
+export function getPostSlugPath(post: PostLike): string {
+  const canonical = bareCanonical(post.data?.canonicalURL);
+  const dirs = canonical ? [] : fileSegments(post).map(slugifyStr);
+  return [...dirs, ownSlug(post)].join("/");
+}
+
+/** Slug for a `[...slug]` route param. */
+export function getPostSlug(post: PostLike): string {
+  return getPostSlugPath(post);
+}
+
+function joinPostPath(path: string): string {
+  const base = config.posts.basePath.replace(/^\/+|\/+$/g, "");
+  return base ? `${base}/${path}` : path;
 }
 
 /**
- * Returns the slug-only path for use as a route param in `getStaticPaths`.
- * No base prefix, no locale — Astro handles those at a higher level.
- * e.g. `/examples/my-post`
- */
-export function getPostSlug(id: string, filePath: string | undefined): string {
-  return `/${getPostSlugPath(id, filePath)}`;
-}
-
-/**
- * Returns a fully navigable URL for use in `<a href>` and RSS links.
- * Applies both locale routing and the configured Astro base via
- * `getRelativeLocaleUrl`.
- * e.g. `/posts/my-post` or `/en/posts/my-post`
+ * Fully navigable URL for use in `<a href>` and RSS links, honouring the
+ * configured locale and post base path. e.g. `/posts/my-post` or `/my-post`.
  */
 export function getPostUrl(
-  id: string,
-  filePath: string | undefined,
+  post: PostLike,
   locale: string | undefined = config.site.lang
 ): string {
-  return getRelativeLocaleUrl(locale, `posts/${getPostSlugPath(id, filePath)}`);
+  return getRelativeLocaleUrl(locale, joinPostPath(getPostSlugPath(post)));
+}
+
+/** Same as `getPostUrl`, when only the slug is on hand (adjacent navigation). */
+export function getPostUrlFromSlug(
+  slug: string,
+  locale: string | undefined = config.site.lang
+): string {
+  return getRelativeLocaleUrl(locale, joinPostPath(slug));
 }

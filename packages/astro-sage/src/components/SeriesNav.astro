@@ -32,7 +32,7 @@ const index = posts.findIndex(p => p.id === current);
         {p.id === current ? (
           <span aria-current="page">{p.data.title}</span>
         ) : (
-          <a href={getPostUrl(p.id, p.filePath, locale)}>{p.data.title}</a>
+          <a href={getPostUrl(p, locale)}>{p.data.title}</a>
         )}
       </li>
     ))}

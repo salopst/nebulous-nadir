@@ -35,8 +35,8 @@ export async function GET() {
     ].join(""),
     items: await Promise.all(
       posts.map(async post => {
-        const { data, id, filePath } = post;
-        const link = new URL(getPostUrl(id, filePath, config.site.lang), site);
+        const { data } = post;
+        const link = new URL(getPostUrl(post, config.site.lang), site);
         return {
           link: link.href,
           title: data.title,

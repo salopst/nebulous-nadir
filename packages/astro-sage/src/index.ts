@@ -162,23 +162,28 @@ const monoFont = (fallbacks: string[]) => ({
   },
 });
 
-const ROUTES: Array<[pattern: string, entry: string]> = [
-  ["/", "routes/index.astro"],
-  ["/404", "routes/404.astro"],
-  ["/about", "routes/about.astro"],
-  ["/archives", "routes/archives/index.astro"],
-  ["/og.png", "routes/og.png.ts"],
-  ["/posts/[...page]", "routes/posts/[...page].astro"],
-  ["/posts/[...slug]", "routes/posts/[...slug]/index.astro"],
-  ["/posts/[...slug]/index.png", "routes/posts/[...slug]/index.png.ts"],
-  ["/robots.txt", "routes/robots.txt.ts"],
-  ["/rss.xml", "routes/rss.xml.ts"],
-  ["/search", "routes/search.astro"],
-  ["/series", "routes/series/index.astro"],
-  ["/series/[series]", "routes/series/[series].astro"],
-  ["/tags", "routes/tags/index.astro"],
-  ["/tags/[tag]/[...page]", "routes/tags/[tag]/[...page].astro"],
-];
+function routesFor(basePath: string): Array<[pattern: string, entry: string]> {
+  const base = basePath.replace(/^\/+|\/+$/g, "");
+  const prefix = base ? `/${base}` : "";
+  return [
+    ["/", "routes/index.astro"],
+    ["/404", "routes/404.astro"],
+    ["/about", "routes/about.astro"],
+    ["/archives", "routes/archives/index.astro"],
+    ["/og.png", "routes/og.png.ts"],
+    // The listing keeps its own URL even when posts themselves live at the root.
+    ["/posts/[...page]", "routes/posts/[...page].astro"],
+    [`${prefix}/[...slug]`, "routes/posts/[...slug]/index.astro"],
+    [`${prefix}/[...slug]/index.png`, "routes/posts/[...slug]/index.png.ts"],
+    ["/robots.txt", "routes/robots.txt.ts"],
+    ["/rss.xml", "routes/rss.xml.ts"],
+    ["/search", "routes/search.astro"],
+    ["/series", "routes/series/index.astro"],
+    ["/series/[series]", "routes/series/[series].astro"],
+    ["/tags", "routes/tags/index.astro"],
+    ["/tags/[tag]/[...page]", "routes/tags/[tag]/[...page].astro"],
+  ];
+}
 
 const BUILD_ONLY_DEPS = [
   "playwright",
@@ -256,6 +261,7 @@ export default function astroSage(config: SageConfig): AstroIntegration {
           includeDrafts: command === "dev",
           scheduledPostMargin:
             config.posts?.scheduledPostMargin ?? 15 * 60 * 1000,
+          postBasePath: config.posts?.basePath ?? "posts",
         };
         invalidateStaleContentCache(
           astroConfig.root,
@@ -421,7 +427,9 @@ export default function astroSage(config: SageConfig): AstroIntegration {
           },
         });
 
-        for (const [pattern, entry] of ROUTES) {
+        for (const [pattern, entry] of routesFor(
+          config.posts?.basePath ?? "posts"
+        )) {
           injectRoute({ pattern, entrypoint: join(srcDir, entry) });
         }
       },

@@ -53,6 +53,7 @@ const config: ResolvedSageConfig = {
     perIndex: userConfig.posts?.perIndex ?? 4,
     scheduledPostMargin:
       userConfig.posts?.scheduledPostMargin ?? 15 * 60 * 1000,
+    basePath: userConfig.posts?.basePath ?? "posts",
   },
   features: {
     lightAndDarkMode: userConfig.features?.lightAndDarkMode ?? true,

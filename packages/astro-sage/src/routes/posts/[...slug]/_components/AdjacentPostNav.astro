@@ -1,7 +1,7 @@
 ---
 import IconArrowLeft from "@sage/assets/icons/IconArrowLeft.svg";
 import IconArrowRight from "@sage/assets/icons/IconArrowRight.svg";
-import { getPostUrl } from "@sage/utils/getPostPaths";
+import { getPostUrlFromSlug } from "@sage/utils/getPostPaths";
 import { useTranslations } from "@sage/i18n";
 import config from "@sage/config";
 
@@ -9,6 +9,7 @@ type AdjacentPost = {
   id: string;
   title: string;
   filePath: string | undefined;
+  slug: string;
 } | null;
 
 type Props = {
@@ -24,7 +25,7 @@ const t = useTranslations(locale);
 <div data-pagefind-ignore class="my-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
   {prevPost && (
     <a
-      href={getPostUrl(prevPost.id, prevPost.filePath, locale)}
+      href={getPostUrlFromSlug(prevPost.slug, locale)}
       class="flex w-full gap-1 hover:opacity-75"
     >
       <IconArrowLeft class="inline-block flex-none rtl:rotate-180" />
@@ -36,7 +37,7 @@ const t = useTranslations(locale);
   )}
   {nextPost && (
     <a
-      href={getPostUrl(nextPost.id, nextPost.filePath, locale)}
+      href={getPostUrlFromSlug(nextPost.slug, locale)}
       class="flex w-full justify-end gap-1 text-end hover:opacity-75 sm:col-start-2"
     >
       <div>

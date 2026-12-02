@@ -31,6 +31,11 @@ interface PostsConfig {
    * are shown as published. Defaults to 15 minutes.
    */
   scheduledPostMargin?: number;
+  /**
+   * URL segment posts are served under. Defaults to "posts". Set to ""
+   * to serve every post at the site root, e.g. `/my-post/`.
+   */
+  basePath?: string;
 }
 
 interface FeaturesConfig {

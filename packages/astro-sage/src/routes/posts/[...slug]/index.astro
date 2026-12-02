@@ -31,7 +31,7 @@ export async function getStaticPaths() {
   const published = posts.filter(postFilter);
 
   return sortedPosts.map((post, index) => ({
-    params: { slug: getPostSlug(post.id, post.filePath) },
+    params: { slug: getPostSlug(post) },
     props: {
       post,
       seriesPosts: post.data.series
@@ -45,6 +45,7 @@ export async function getStaticPaths() {
               id: sortedPosts[index + 1].id,
               title: sortedPosts[index + 1].data.title,
               filePath: sortedPosts[index + 1].filePath,
+              slug: getPostSlug(sortedPosts[index + 1]),
             }
           : null,
       nextPost:
@@ -53,6 +54,7 @@ export async function getStaticPaths() {
               id: sortedPosts[index - 1].id,
               title: sortedPosts[index - 1].data.title,
               filePath: sortedPosts[index - 1].filePath,
+              slug: getPostSlug(sortedPosts[index - 1]),
             }
           : null,
     },
@@ -63,6 +65,7 @@ type AdjacentPost = {
   id: string;
   title: string;
   filePath: string | undefined;
+  slug: string;
 } | null;
 
 type Props = {
@@ -80,7 +83,6 @@ const {
   description,
   image,
   ogImage: initOgImage,
-  canonicalURL,
   pubDatetime,
   modDatetime,
   timezone,
@@ -92,6 +94,10 @@ const {
   draft,
 } = post.data;
 
+const canonicalUrl = new URL(
+  getPostUrl(post, locale),
+  Astro.site ?? Astro.url
+).href;
 const { Content, headings } = await render(post);
 const minutes = readingTime(post.body);
 const tocHeadings = headings.filter(
@@ -108,7 +114,7 @@ if (typeof initOgImage === "string") {
 }
 
 if (!ogImageUrl && config.features.dynamicOgImage) {
-  const postUrl = getPostUrl(post.id, post.filePath, locale).replace(
+  const postUrl = getPostUrl(post, locale).replace(
     /\/+$/,
     ""
   );
@@ -125,7 +131,7 @@ const ogImage = ogImageUrl
   title={`${title} | ${config.site.title}`}
   description={description}
   ogImage={ogImage}
-  canonicalURL={canonicalURL}
+  canonicalURL={canonicalUrl}
   pubDatetime={pubDatetime}
   modDatetime={modDatetime}
 >
@@ -179,7 +185,7 @@ const ogImage = ogImageUrl
       <QuoteShare
         url={
           new URL(
-            getPostUrl(post.id, post.filePath, locale),
+            getPostUrl(post, locale),
             Astro.site ?? Astro.url
           ).href
         }
@@ -200,13 +206,13 @@ const ogImage = ogImageUrl
             title={title}
             url={
               new URL(
-                getPostUrl(post.id, post.filePath, locale),
+                getPostUrl(post, locale),
                 Astro.site ?? Astro.url
               ).href
             }
             pubDatetime={pubDatetime}
             author={post.data.author}
-            slug={getPostSlug(post.id, post.filePath)}
+            slug={getPostSlug(post)}
           />
         )}
         {seriesPosts.length > 1 && (
