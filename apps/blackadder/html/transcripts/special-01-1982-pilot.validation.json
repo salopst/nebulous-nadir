@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "special-01-the-black-adder-pilot.fountain",
+    "sha256": "c7d2bf174ac8083acf0bdd225043d6a17c4574e91196b1ba73070b6f3615bfde"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

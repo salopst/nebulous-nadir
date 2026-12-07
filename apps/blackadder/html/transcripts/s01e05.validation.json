@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s01e05-witchsmeller-pursuivant.fountain",
+    "sha256": "f0b48e57906871f0b556fee99900d688a3ced5a2e069a157a56e94a5efbc5721"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

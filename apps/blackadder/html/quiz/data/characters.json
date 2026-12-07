@@ -1,0 +1,111 @@
+{
+  "quiz_id": "characters",
+  "title": "Blackadder Character Knowledge & Lineages",
+  "description": "Test your mastery of Edmund, Baldrick, Melchett, George, Percy, and guest legends through the ages.",
+  "questions": [
+    {
+      "id": "c1",
+      "question": "When Prince Edmund first adopts a villainous persona in 1485, what name does he initially suggest before Baldrick dissuades him?",
+      "options": [
+        "The Black Turnip",
+        "The Black Vegetable",
+        "The Black Cabbage",
+        "The Black Leek"
+      ],
+      "correct_index": 1,
+      "explanation": "Edmund originally proposed 'The Black Vegetable' before Baldrick suggested the infinitely more sinister 'Black Adder'.",
+      "series": "s01"
+    },
+    {
+      "id": "c2",
+      "question": "Who is responsible for murdering Lord Edmund Blackadder and the entire royal court at the end of Blackadder II?",
+      "options": [
+        "Captain Redbeard Rum",
+        "The Baby-Eating Bishop of Bath and Wells",
+        "Prince Ludwig the Indestructible",
+        "Lord Flashheart"
+      ],
+      "correct_index": 2,
+      "explanation": "Prince Ludwig the Indestructible disguised himself as Queenie and poisoned/killed the entire court.",
+      "series": "s02"
+    },
+    {
+      "id": "c3",
+      "question": "What is the real female name of 'Bob', the young woman who disguises herself as a boy to find work in Elizabethan London?",
+      "options": [
+        "Mary",
+        "Kate",
+        "Amy",
+        "Jane"
+      ],
+      "correct_index": 1,
+      "explanation": "Kate ran away from her father (a chimney sweep) to become a young man in London under the alias 'Bob'.",
+      "series": "s02"
+    },
+    {
+      "id": "c4",
+      "question": "Which incarnation of Edmund Blackadder is the only main series protagonist who is NOT seen dying at the conclusion of his series?",
+      "options": [
+        "Prince Edmund (Series 1)",
+        "Lord Edmund Blackadder (Series 2)",
+        "Mr. E. Blackadder, Esquire (Series 3)",
+        "Captain Edmund Blackadder (Series 4)"
+      ],
+      "correct_index": 2,
+      "explanation": "Mr. E. Blackadder, Butler to the Prince Regent, impersonates Prince George after George is killed in a duel with Wellington, successfully becoming Prince Regent.",
+      "series": "all"
+    },
+    {
+      "id": "c5",
+      "question": "Which famous literary figure visits the Prince Regent's palace only to have his complete English dictionary accidentally burned by Baldrick?",
+      "options": [
+        "Lord Byron",
+        "Percy Bysshe Shelley",
+        "Dr. Samuel Johnson",
+        "Samuel Taylor Coleridge"
+      ],
+      "correct_index": 2,
+      "explanation": "Dr. Samuel Johnson brought his compilation dictionary, which Baldrick used as kindling for the fire.",
+      "series": "s03"
+    },
+    {
+      "id": "c6",
+      "question": "At which 1892 colonial battle did Captain Blackadder claim he earned his military experience fighting 'pygmies armed with sharpened kiwi fruit'?",
+      "options": [
+        "Battle of Bosworth Field",
+        "Battle of Mboto Gorge",
+        "Battle of Dunny-on-the-Wold",
+        "Battle of Omdurman"
+      ],
+      "correct_index": 1,
+      "explanation": "Blackadder frequently references his heroic survival at the Battle of Mboto Gorge.",
+      "series": "s04"
+    },
+    {
+      "id": "c7",
+      "question": "What signature vocal sound does General Sir Anthony Cecil Hogmanay Melchett famously bark throughout Series 4?",
+      "options": [
+        "Woof!",
+        "Baaah!",
+        "Huzzah!",
+        "Tally-ho!"
+      ],
+      "correct_index": 1,
+      "explanation": "General Melchett punctuates almost every pompous order with a loud, sheep-like 'Baaah!'.",
+      "series": "s04"
+    },
+    {
+      "id": "c8",
+      "question": "Played by Rik Mayall, which loud, arrogant hero bursts through doors shouting 'WOOF!' and stealing brides?",
+      "options": [
+        "Le Comte de Frou Frou",
+        "Lord Flashheart",
+        "Captain Redbeard Rum",
+        "Mad Gerald"
+      ],
+      "correct_index": 1,
+      "explanation": "Lord Flashheart appears in Series 2 (as an Elizabethan adventurer) and Series 4 (as an RFC flying ace).",
+      "series": "all"
+    }
+  ]
+}

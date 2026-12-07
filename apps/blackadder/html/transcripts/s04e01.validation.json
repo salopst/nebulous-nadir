@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s04e01-captain-cook.fountain",
+    "sha256": "0d0cf32394622518396739dc3ca1f8407b372c92439c5faad5bd518779dde798"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

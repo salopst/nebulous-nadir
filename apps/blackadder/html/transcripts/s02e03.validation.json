@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s02e03-potato.fountain",
+    "sha256": "1eae48a956998e491cc496e229cb2bc452e73b99231d2855d186e847de4c9d95"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

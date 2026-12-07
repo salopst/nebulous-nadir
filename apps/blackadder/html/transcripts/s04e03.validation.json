@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s04e03-major-star.fountain",
+    "sha256": "54732333e1bd2942336f5c80ea965713ab3040b69682a586854fd0301846795d"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

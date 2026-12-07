@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search | Blackadder Transcripts</title>
+  <link rel="stylesheet" href="../styles/site.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="site-logo" href="../index.html">Blackadder <span>Transcripts</span></a>
+    <nav class="site-links" aria-label="Main navigation">
+      <a href="../index.html">Episodes</a><a href="../characters/characters.html">Characters</a>
+      <a href="../quiz/index.html">Quizzes</a><a href="../images/index.html">Images</a>
+    </nav>
+  </div></header>
+  <main class="container search-page">
+    <header class="section-header">
+      <h1>Search the Blackadder archive</h1>
+      <p>Search the available transcript drafts and character biographies on this site.</p>
+    </header>
+    <form id="local-search-form" role="search">
+      <label for="local-search-input">Search episodes, dialogue, or characters</label>
+      <div class="local-search-controls">
+        <input id="local-search-input" name="q" type="search" autocomplete="off" required>
+        <button type="submit">Search</button>
+      </div>
+    </form>
+    <p id="search-status" role="status" aria-live="polite">Enter a word or phrase to search the local archive.</p>
+    <ol id="search-results" class="search-results"></ol>
+    <noscript><p>Turn on JavaScript to search the local archive.</p></noscript>
+  </main>
+  <script src="../scripts/search.js" defer></script>
+</body>
+</html>

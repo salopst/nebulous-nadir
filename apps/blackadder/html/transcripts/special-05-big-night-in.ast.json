@@ -1,0 +1,1244 @@
+{
+  "astVersion": "1.0",
+  "fountainVersion": "1.1",
+  "profile": "fountain-1.1",
+  "titlePage": [
+    {
+      "key": "title",
+      "values": [
+        {
+          "text": "The Big Night In: General Melchett Returns",
+          "spans": [
+            {
+              "text": "The Big Night In: General Melchett Returns",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "values": [
+        {
+          "text": "written by",
+          "spans": [
+            {
+              "text": "written by",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "author",
+      "values": [
+        {
+          "text": "Richard Curtis",
+          "spans": [
+            {
+              "text": "Richard Curtis",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "values": [
+        {
+          "text": "directed by",
+          "spans": [
+            {
+              "text": "directed by",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "author",
+      "values": [
+        {
+          "text": "James Kayler",
+          "spans": [
+            {
+              "text": "James Kayler",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "values": [
+        {
+          "text": "produced by",
+          "spans": [
+            {
+              "text": "produced by",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "author",
+      "values": [
+        {
+          "text": "James Kayler",
+          "spans": [
+            {
+              "text": "James Kayler",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "source",
+      "values": [
+        {
+          "text": "BBC Studios for Comic Relief and Children in Need (BBC One)",
+          "spans": [
+            {
+              "text": "BBC Studios for Comic Relief and Children in Need (BBC One)",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "assembled from",
+      "values": [
+        {
+          "text": "archived-originals/online/bbc-youtube-5ifv6ZOuvw-en-orig.srt (retrieved 2026-12-05); archived-originals/online/bbc-youtube-5ifv6ZOuvw.info.json (retrieved 2026-12-05); archived-originals/online/vimeo-413489896-oembed.json (retrieved 2026-12-05); archived-originals/online/bbc-programmes-p088xf57.json (retrieved 2026-12-05)",
+          "spans": [
+            {
+              "text": "archived-originals/online/bbc-youtube-5",
+              "styles": []
+            },
+            {
+              "text": "ifv6ZOuvw-en-orig.srt (retrieved 2026-12-05); archived-originals/online/bbc-youtube-5",
+              "styles": [
+                "underline"
+              ]
+            },
+            {
+              "text": "ifv6ZOuvw.info.json (retrieved 2026-12-05); archived-originals/online/vimeo-413489896-oembed.json (retrieved 2026-12-05); archived-originals/online/bbc-programmes-p088xf57.json (retrieved 2026-12-05)",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "verified against",
+      "values": [
+        {
+          "text": "PENDING (local working copy special-05-big-night-in.mkv downloaded 2026-12-05; awaiting human AUDIO verification)",
+          "spans": [
+            {
+              "text": "PENDING (local working copy special-05-big-night-in.mkv downloaded 2026-12-05; awaiting human AUDIO verification)",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "type": "action",
+      "content": {
+        "text": "Notes:\n  UNOFFICIAL TRANSCRIPTION\n  Status: source-assembled; agent-assembled from official BBC YouTube clip and auto-captions, awaiting human AUDIO verification\n  Original air date: 2020-04-23, 19:00, BBC One (broadcast within The Big Night In; sketch leads into the 20:00 Clap for Carers)\n  History: special-05-big-night-in.history.md\n  Source ledger: archived-originals/online/source-ledger.md",
+        "spans": [
+          {
+            "text": "Notes:\n  UNOFFICIAL TRANSCRIPTION\n  Status: source-assembled; agent-assembled from official BBC YouTube clip and auto-captions, awaiting human AUDIO verification\n  Original air date: 2020-04-23, 19:00, BBC One (broadcast within The Big Night In; sketch leads into the 20:00 Clap for Carers)\n  History: special-05-big-night-in.history.md\n  Source ledger: archived-originals/online/source-ledger.md",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "boneyard",
+      "content": {
+        "text": "SET HEADER\nset: Blackadder Transcription Set (Specials)\nfile: 5 of 5\nitem: special-05 - The Big Night In: General Melchett Returns\nset version: 2.4\nfile rev: r2\nrevision date: 2026-12-05\nguide: docs/fountain-style-guide.md",
+        "spans": [
+          {
+            "text": "SET HEADER\nset: Blackadder Transcription Set (Specials)\nfile: 5 of 5\nitem: special-05 - The Big Night In: General Melchett Returns\nset version: 2.4\nfile rev: r2\nrevision date: 2026-12-05\nguide: docs/fountain-style-guide.md",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "label": "SET HEADER"
+    },
+    {
+      "type": "synopsis",
+      "content": {
+        "text": "During the 2020 charity telethon The Big Night In, Lord Melchett speaks with Prince William over a video call to offer home-schooling advice before both step outside to join the nationwide Clap for Carers.",
+        "spans": [
+          {
+            "text": "During the 2020 charity telethon The Big Night In, Lord Melchett speaks with Prince William over a video call to offer home-schooling advice before both step outside to join the nationwide Clap for Carers.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "boneyard",
+      "content": {
+        "text": "DRAMATIS PERSONAE\nMELCHETT: Lord Melchett, Head of the Royal Household, Melchett Manor (Stephen Fry)\nPRINCE WILLIAM (O.S.): Prince William, Duke of Cambridge, heard before video connects (Himself)\nPRINCE WILLIAM: Prince William, Duke of Cambridge (Himself)\nCATHERINE: Catherine, Duchess of Cambridge (Herself, silent)\nPRINCE GEORGE: Prince George of Cambridge (Himself, silent)\nPRINCESS CHARLOTTE: Princess Charlotte of Cambridge (Herself, silent)\nPRINCE LOUIS: Prince Louis of Cambridge (Himself, silent)",
+        "spans": [
+          {
+            "text": "DRAMATIS PERSONAE\nMELCHETT: Lord Melchett, Head of the Royal Household, Melchett Manor (Stephen Fry)\nPRINCE WILLIAM (O.S.): Prince William, Duke of Cambridge, heard before video connects (Himself)\nPRINCE WILLIAM: Prince William, Duke of Cambridge (Himself)\nCATHERINE: Catherine, Duchess of Cambridge (Herself, silent)\nPRINCE GEORGE: Prince George of Cambridge (Himself, silent)\nPRINCESS CHARLOTTE: Princess Charlotte of Cambridge (Herself, silent)\nPRINCE LOUIS: Prince Louis of Cambridge (Himself, silent)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "label": "DRAMATIS PERSONAE"
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 1 - INT. STUDY, MELCHETT MANOR - EVENING",
+        "spans": [
+          {
+            "text": "SCENE 1 - INT. STUDY, MELCHETT MANOR - EVENING",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "A BOOK-LINED STUDY. ON THE DESK SIT AN ANTIQUE TYPEWRITER, A CHESSBOARD AND A LAPTOP. LORD MELCHETT, IN A DARK SUIT AND RED POCKET SQUARE, WALKS TO THE DESK AND SITS DOWN AT THE LAPTOP.",
+        "spans": [
+          {
+            "text": "A BOOK-LINED STUDY. ON THE DESK SIT AN ANTIQUE TYPEWRITER, A CHESSBOARD AND A LAPTOP. LORD MELCHETT, IN A DARK SUIT AND RED POCKET SQUARE, WALKS TO THE DESK AND SITS DOWN AT THE LAPTOP.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "centered",
+      "content": {
+        "text": "Lord Melchett\nHead of the Royal Household, Melchett Manor",
+        "spans": [
+          {
+            "text": "Lord Melchett\nHead of the Royal Household, Melchett Manor",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Come along... Dear, oh dear, oh dear.",
+        "spans": [
+          {
+            "text": "Come along... Dear, oh dear, oh dear.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE TYPES AT THE LAPTOP AND SIGHS.",
+        "spans": [
+          {
+            "text": "HE TYPES AT THE LAPTOP AND SIGHS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT (CONT'D)",
+        "spans": [
+          {
+            "text": "MELCHETT (CONT'D)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, come on, you lot. I thought Germans were meant to be punctual.",
+        "spans": [
+          {
+            "text": "Oh, come on, you lot. I thought Germans were meant to be punctual.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE CLEARS HIS THROAT.",
+        "spans": [
+          {
+            "text": "HE CLEARS HIS THROAT.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM (O.S.)",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM (O.S.)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I'm... I'm here, Melchett.",
+        "spans": [
+          {
+            "text": "I'm... I'm here, Melchett.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, Your Royal Highness! Very good to see you, Sir.",
+        "spans": [
+          {
+            "text": "Oh, Your Royal Highness! Very good to see you, Sir.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "A VIDEO-CALL CHIME SOUNDS AS MELCHETT PEERS AT THE SCREEN.",
+        "spans": [
+          {
+            "text": "A VIDEO-CALL CHIME SOUNDS AS MELCHETT PEERS AT THE SCREEN.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT (CONT'D)",
+        "spans": [
+          {
+            "text": "MELCHETT (CONT'D)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, come on, even five-year-olds have mastered Zoom.",
+        "spans": [
+          {
+            "text": "Oh, come on, even five-year-olds have mastered Zoom.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE VIDEO CALL CONNECTS. PRINCE WILLIAM APPEARS ON THE LAPTOP SCREEN IN A BLUE JUMPER OVER A WHITE SHIRT.",
+        "spans": [
+          {
+            "text": "THE VIDEO CALL CONNECTS. PRINCE WILLIAM APPEARS ON THE LAPTOP SCREEN IN A BLUE JUMPER OVER A WHITE SHIRT.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Sorry about that. Complicated stuff, Zoom.",
+        "spans": [
+          {
+            "text": "Sorry about that. Complicated stuff, Zoom.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Isn't it?",
+        "spans": [
+          {
+            "text": "Isn't it?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "How are you, Melchy? Have you been self-isolating?",
+        "spans": [
+          {
+            "text": "How are you, Melchy? Have you been self-isolating?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes, I'm here with my old friend Lord Blackadder. Our grandfathers fought together. Constantly, I'm told.",
+        "spans": [
+          {
+            "text": "Yes, I'm here with my old friend Lord Blackadder. Our grandfathers fought together. Constantly, I'm told.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Just the two of you?",
+        "spans": [
+          {
+            "text": "Just the two of you?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, no, er, he brought along a curious little fellow called Baldrick, who smells of turnips. So, how's the home-schooling going?",
+        "spans": [
+          {
+            "text": "Well, no, er, he brought along a curious little fellow called Baldrick, who smells of turnips. So, how's the home-schooling going?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "It's a bit of a nightmare, really.",
+        "spans": [
+          {
+            "text": "It's a bit of a nightmare, really.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, I'd be delighted to help if I can. Um, what subjects are on the curriculum?",
+        "spans": [
+          {
+            "text": "Well, I'd be delighted to help if I can. Um, what subjects are on the curriculum?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Spelling.",
+        "spans": [
+          {
+            "text": "Spelling.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, I could probably help with that. I can do most words from \"cat\" to \"contrafibularities\".",
+        "spans": [
+          {
+            "text": "Well, I could probably help with that. I can do most words from \"cat\" to \"contrafibularities\".",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "What about history?",
+        "spans": [
+          {
+            "text": "What about history?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I'm not too bad on kings and queens, but then I'm guessing that may also be your strong point.",
+        "spans": [
+          {
+            "text": "I'm not too bad on kings and queens, but then I'm guessing that may also be your strong point.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(chuckles)",
+        "spans": [
+          {
+            "text": "(chuckles)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "You'd think so, wouldn't you? Uh, how's your French?",
+        "spans": [
+          {
+            "text": "You'd think so, wouldn't you? Uh, how's your French?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "J'espère que j'ai (une fois??) de familier et du classique. ",
+        "spans": [
+          {
+            "text": "J'espère que j'ai (une fois??) de familier et du classique. ",
+            "styles": []
+          }
+        ],
+        "notes": [
+          {
+            "text": "VARIATION: BBC on-screen English subtitle reads \"I hope I've got a smattering of the colloquial and the classical.\"",
+            "offset": 60
+          }
+        ]
+      }
+    },
+    {
+      "type": "centered",
+      "content": {
+        "text": "I hope I've got a smattering of the colloquial and the classical.",
+        "spans": [
+          {
+            "text": "I hope I've got a smattering of the colloquial and the classical.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I literally have no idea what you're talking about.",
+        "spans": [
+          {
+            "text": "I literally have no idea what you're talking about.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Happy to serve, Sir. And, uh, to return to the matter in hand... this is your sixty-second warning.",
+        "spans": [
+          {
+            "text": "Happy to serve, Sir. And, uh, to return to the matter in hand... this is your sixty-second warning.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, thank you so much. I'll, um, I'll go and get the family together.",
+        "spans": [
+          {
+            "text": "Oh, thank you so much. I'll, um, I'll go and get the family together.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Mmm. Excellent.",
+        "spans": [
+          {
+            "text": "Mmm. Excellent.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "By the way, have you seen anything good on TV? It's hell without EastEnders.",
+        "spans": [
+          {
+            "text": "By the way, have you seen anything good on TV? It's hell without EastEnders.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Isn't it? Er, they tell me Tiger King is rather good.",
+        "spans": [
+          {
+            "text": "Isn't it? Er, they tell me Tiger King is rather good.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes, I, uh, I tend to avoid shows about royalty.",
+        "spans": [
+          {
+            "text": "Yes, I, uh, I tend to avoid shows about royalty.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "And that's now forty-five seconds and counting, Sir. I think our time is up.",
+        "spans": [
+          {
+            "text": "And that's now forty-five seconds and counting, Sir. I think our time is up.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "On my way. Let me just see if I can find my socks... and my shoes...",
+        "spans": [
+          {
+            "text": "On my way. Let me just see if I can find my socks... and my shoes...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "GENTLE PIANO MUSIC BEGINS. PRINCE WILLIAM GLANCES DOWN.",
+        "spans": [
+          {
+            "text": "GENTLE PIANO MUSIC BEGINS. PRINCE WILLIAM GLANCES DOWN.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PRINCE WILLIAM (CONT'D)",
+        "spans": [
+          {
+            "text": "PRINCE WILLIAM (CONT'D)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "...and my trousers.",
+        "spans": [
+          {
+            "text": "...and my trousers.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT",
+        "spans": [
+          {
+            "text": "MELCHETT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Mmm.",
+        "spans": [
+          {
+            "text": "Mmm.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE VIDEO CALL DISCONNECTS WITH A CHIME. MELCHETT SMILES AND CLOSES THE LAPTOP.",
+        "spans": [
+          {
+            "text": "THE VIDEO CALL DISCONNECTS WITH A CHIME. MELCHETT SMILES AND CLOSES THE LAPTOP.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MELCHETT (CONT'D)",
+        "spans": [
+          {
+            "text": "MELCHETT (CONT'D)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Heh. Excellent. Job-diddly-done, done, done.",
+        "spans": [
+          {
+            "text": "Heh. Excellent. Job-diddly-done, done, done.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE RISES AND LEAVES THE STUDY.",
+        "spans": [
+          {
+            "text": "HE RISES AND LEAVES THE STUDY.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 2 - EXT. MELCHETT MANOR AND CAMBRIDGE FAMILY HOME - EVENING",
+        "spans": [
+          {
+            "text": "SCENE 2 - EXT. MELCHETT MANOR AND CAMBRIDGE FAMILY HOME - EVENING",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "MELCHETT STEPS OUT THROUGH AN ARCHED STONE DOORWAY AND BEGINS TO APPLAUD.",
+        "spans": [
+          {
+            "text": "MELCHETT STEPS OUT THROUGH AN ARCHED STONE DOORWAY AND BEGINS TO APPLAUD.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "CUT TO THE BRICK DOORWAY OF THE CAMBRIDGE FAMILY HOME. PRINCE WILLIAM OPENS THE DOOR AND STEPS OUT WITH PRINCE GEORGE, PRINCESS CHARLOTTE, AND CATHERINE, DUCHESS OF CAMBRIDGE CARRYING PRINCE LOUIS. THE FAMILY APPLAUD TOGETHER AS THE BROADCAST TRANSITIONS INTO THE LIVE EIGHT O'CLOCK CLAP FOR CARERS ACROSS THE UNITED KINGDOM.",
+        "spans": [
+          {
+            "text": "CUT TO THE BRICK DOORWAY OF THE CAMBRIDGE FAMILY HOME. PRINCE WILLIAM OPENS THE DOOR AND STEPS OUT WITH PRINCE GEORGE, PRINCESS CHARLOTTE, AND CATHERINE, DUCHESS OF CAMBRIDGE CARRYING PRINCE LOUIS. THE FAMILY APPLAUD TOGETHER AS THE BROADCAST TRANSITIONS INTO THE LIVE EIGHT O'CLOCK CLAP FOR CARERS ACROSS THE UNITED KINGDOM.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "note",
+      "content": {
+        "text": "NOTE: The official BBC YouTube upload (5_ifv6ZOuvw) continues from 00:02:36 to 00:05:31 with live nationwide Clap for Carers coverage (NHS hospitals, Cardiff, Portsmouth and UK locations) and closes from 00:05:31 to 00:05:53 with a YouTube-only charity donation appeal. No sketch closing-credit roll appears on this clip; production credits from director James Kayler's Vimeo listing are recorded in special-05-cast.md and special-05-big-night-in.history.md.",
+        "spans": [
+          {
+            "text": "NOTE: The official BBC YouTube upload (5_ifv6ZOuvw) continues from 00:02:36 to 00:05:31 with live nationwide Clap for Carers coverage (NHS hospitals, Cardiff, Portsmouth and UK locations) and closes from 00:05:31 to 00:05:53 with a YouTube-only charity donation appeal. No sketch closing-credit roll appears on this clip; production credits from director James Kayler's Vimeo listing are recorded in special-05-cast.md and special-05-big-night-in.history.md.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "standalone": true
+    }
+  ],
+  "warnings": []
+}

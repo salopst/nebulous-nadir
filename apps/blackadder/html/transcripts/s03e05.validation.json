@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s03e05-amy-and-amiability.fountain",
+    "sha256": "b2279ba97d9d6b3986b7ea1e5157cc6110f95cbf1819bdf9a0a02145895b3bff"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

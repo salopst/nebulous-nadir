@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "special-04-back-and-forth.fountain",
+    "sha256": "18ec3d57c801de60496d947f2ffcaef2abe79d36b24f9a373562c8733cc2c632"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

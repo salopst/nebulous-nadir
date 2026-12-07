@@ -1,0 +1,59 @@
+{
+  "quiz_id": "world-trivia",
+  "title": "Blackadder World & Historical Lore",
+  "description": "Deep trivia on rotten boroughs, turnip poetry, trench culinary arts, and medieval court schemes.",
+  "questions": [
+    {
+      "id": "w1",
+      "question": "Which rotten borough saw Baldrick successfully elected as a Member of Parliament for the Addendum Party?",
+      "options": [
+        "Putney",
+        "Dunny-on-the-Wold",
+        "Alnwick",
+        "Melchett Manor"
+      ],
+      "correct_index": 1,
+      "explanation": "Dunny-on-the-Wold had a total electorate of 1 (Blackadder), resulting in a landslide victory for Baldrick.",
+      "series": "s03"
+    },
+    {
+      "id": "w2",
+      "question": "During the Western Front trench stalemate of 1917, what ingredient did Baldrick use to substitute sugar in Blackadder's coffee?",
+      "options": [
+        "Mud",
+        "Turnip shavings",
+        "Dandruff",
+        "Pipe ash"
+      ],
+      "correct_index": 2,
+      "explanation": "Baldrick offered Captain Blackadder hot coffee sweetened with fresh dandruff from his own scalp.",
+      "series": "s04"
+    },
+    {
+      "id": "w3",
+      "question": "In Blackadder II, what color does Lord Percy accidentally create when trying to alchemise pure gold?",
+      "options": [
+        "Bright Red",
+        "Pure Green ('Green')",
+        "Deep Royal Blue",
+        "Vivid Purple"
+      ],
+      "correct_index": 1,
+      "explanation": "Percy created a lump of purest 'Green', spending a fortune on alchemy to make something abundant in nature.",
+      "series": "s02"
+    },
+    {
+      "id": "w4",
+      "question": "What title does Prince Edmund claim after accidentally severing the head of King Richard III at Bosworth Field?",
+      "options": [
+        "Duke of Cornwall",
+        "The Black Adder",
+        "Warden of the Marches",
+        "Earl of Essex"
+      ],
+      "correct_index": 1,
+      "explanation": "Edmund adopted the title 'The Black Adder' to strike terror into his enemies.",
+      "series": "s01"
+    }
+  ]
+}

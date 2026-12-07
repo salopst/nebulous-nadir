@@ -1,0 +1,5772 @@
+{
+  "astVersion": "1.0",
+  "fountainVersion": "1.1",
+  "profile": "fountain-1.1",
+  "titlePage": [
+    {
+      "key": "title",
+      "values": [
+        {
+          "text": "Blackadder: The Cavalier Years",
+          "spans": [
+            {
+              "text": "Blackadder: The Cavalier Years",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "values": [
+        {
+          "text": "written by",
+          "spans": [
+            {
+              "text": "written by",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "author",
+      "values": [
+        {
+          "text": "Richard Curtis and Ben Elton",
+          "spans": [
+            {
+              "text": "Richard Curtis and Ben Elton",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "values": [
+        {
+          "text": "directed by",
+          "spans": [
+            {
+              "text": "directed by",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "author",
+      "values": [
+        {
+          "text": "Mandie Fletcher",
+          "spans": [
+            {
+              "text": "Mandie Fletcher",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "values": [
+        {
+          "text": "Produced by",
+          "spans": [
+            {
+              "text": "Produced by",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "author",
+      "values": [
+        {
+          "text": "John Lloyd",
+          "spans": [
+            {
+              "text": "John Lloyd",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "values": [
+        {
+          "text": "Music by",
+          "spans": [
+            {
+              "text": "Music by",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "author",
+      "values": [
+        {
+          "text": "Howard Goodall",
+          "spans": [
+            {
+              "text": "Howard Goodall",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "values": [
+        {
+          "text": "narrated by",
+          "spans": [
+            {
+              "text": "narrated by",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "author",
+      "values": [
+        {
+          "text": "Harry Enfield",
+          "spans": [
+            {
+              "text": "Harry Enfield",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "source",
+      "values": [
+        {
+          "text": "BBC One London - A Night of Comic Relief",
+          "spans": [
+            {
+              "text": "BBC One London - A Night of Comic Relief",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "notes",
+      "values": [
+        {
+          "text": "UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW",
+          "spans": [
+            {
+              "text": "UNOFFICIAL TRANSCRIPTION FROM AIRED SHOW",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "original air date",
+      "values": [
+        {
+          "text": "5 February 1988, from 21:30 (BBC One London - A Night of Comic Relief)",
+          "spans": [
+            {
+              "text": "5 February 1988, from 21:30 (BBC One London - A Night of Comic Relief)",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "bbc programme index",
+      "values": [
+        {
+          "text": "https://genome.ch.bbc.co.uk/af45bf6d6a83f41688f2dbfd18187ce7",
+          "spans": [
+            {
+              "text": "https://genome.ch.bbc.co.uk/af45bf6d6a83f41688f2dbfd18187ce7",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "recorded",
+      "values": [
+        {
+          "text": "10 January 1988 (reported; primary confirmation pending)",
+          "spans": [
+            {
+              "text": "10 January 1988 (reported; primary confirmation pending)",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "type": "boneyard",
+      "content": {
+        "text": "BLACKADDER TRANSCRIPTION SET - SPECIAL 02\nITEM: Blackadder: The Cavalier Years\nSET VERSION: 1.2\nFILE REV: 1.2\nDATE: 3 December 2026\nSTYLE GUIDE: docs/fountain-style-guide.md (version 2.1)\nSTATUS: ASR-assisted editorial review of 00:00-15:00, with targeted OCR and metadata checks; not direct human listening/viewing or full visual/credit verification.",
+        "spans": [
+          {
+            "text": "BLACKADDER TRANSCRIPTION SET - SPECIAL 02\nITEM: Blackadder: The Cavalier Years\nSET VERSION: 1.2\nFILE REV: 1.2\nDATE: 3 December 2026\nSTYLE GUIDE: docs/fountain-style-guide.md (version 2.1)\nSTATUS: ASR-assisted editorial review of 00:00-15:00, with targeted OCR and metadata checks; not direct human listening/viewing or full visual/credit verification.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "label": "BLACKADDER TRANSCRIPTION SET - SPECIAL 02"
+    },
+    {
+      "type": "synopsis",
+      "content": {
+        "text": "In November 1648, after Charles I's defeat in the English Civil War, Sir Edmund Blackadder and his servant Baldrick are the King's last two loyalists. Baldrick inadvertently reveals the King's hiding place to Oliver Cromwell, and Edmund must scheme to save the King and himself.",
+        "spans": [
+          {
+            "text": "In November 1648, after Charles I's defeat in the English Civil War, Sir Edmund Blackadder and his servant Baldrick are the King's last two loyalists. Baldrick inadvertently reveals the King's hiding place to Oliver Cromwell, and Edmund must scheme to save the King and himself.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "boneyard",
+      "content": {
+        "text": "TRANSCRIPTION NOTES - 3 December 2026\n\nSTATUS: ASR-assisted editorial review, not direct human listening/viewing. Dialogue and existing cues were compared with the recording-derived text below; stage business was not exhaustively image-verified.\n\nOFFICIAL METADATA: BBC Programme Index lists A Night of Comic Relief on 5 February 1988 from 21:30 on BBC One London. Its 9.30 Jasper Carrott Meets Blackadder entry calls this \"Blackadder - the Cavalier Years\" and names Rowan Atkinson, Tony Robinson, Warren Clarke and Stephen Fry.\nhttps://genome.ch.bbc.co.uk/af45bf6d6a83f41688f2dbfd18187ce7\nThe live Genome page returned a human-verification response; the same BBC page was read in this archive:\nhttps://web.archive.org/web/20250815113113/https://genome.ch.bbc.co.uk/af45bf6d6a83f41688f2dbfd18187ce7\nThe BBC Blackadder brand page is https://www.bbc.co.uk/programmes/b006xxw3 but has no Cavalier Years episode entry. British Comedy Guide reports a discrete 21:45 start; the exact special start within the BBC listing's 21:30 segment remains unresolved.\nSecondary synopsis/timing/cast cross-check: https://www.comedy.co.uk/tv/blackadder/episodes/1988/1/\n\nRECORDING COVERAGE: The supplied MKV is 15:04.72. Local Whisper base.en ASR covered three clips, 00:00-05:00, 05:00-10:00 and 10:00-15:00; the final 4.72 seconds were not ASR-covered. Targeted OCR only: opening title at 00:02; DVD-subtitle candidates around 02:24, 09:01-09:06 and 10:02; closing-credit candidates at 14:56, 14:59, 15:02 and 15:04. This was not a full subtitle or image OCR pass.\n\nSOURCE COMPARISON: The draft was also checked against Ron O'Dell's archived transcript, revision 30 April 2002:\nhttps://web.archive.org/web/20081218014628/http://www.blackadderhall.com/specials/3.html\nThe opening title and narration were restored from ASR and that archive; its `descendent` spelling is retained. DVD subtitles establish `shall` and `once you've`; ASR supports `they'll`, `haven't they` and the missing article in `a large pumpkin`. `Wolf Scheme` and `metely` are retained without normalisation.\n\nUNVERIFIED FIELDS: The 10 January recording date remains reported only. The BBC listing verifies the four principal cast members, not the crew. Secondary references corroborate the writers and Harry Enfield as narrator; director, producer, music and all screen-credit wording remain unverified. The prior production/copyright wording was not established, so Source now follows the BBC listing and the unsupported Copyright field is omitted. Hugh Laurie and Tim McInnerny are reported in the local cast reference but were not established by this review; neither identification is asserted. Closing-credit status appears after Scene 7.",
+        "spans": [
+          {
+            "text": "TRANSCRIPTION NOTES - 3 December 2026\n\nSTATUS: ASR-assisted editorial review, not direct human listening/viewing. Dialogue and existing cues were compared with the recording-derived text below; stage business was not exhaustively image-verified.\n\nOFFICIAL METADATA: BBC Programme Index lists A Night of Comic Relief on 5 February 1988 from 21:30 on BBC One London. Its 9.30 Jasper Carrott Meets Blackadder entry calls this \"Blackadder - the Cavalier Years\" and names Rowan Atkinson, Tony Robinson, Warren Clarke and Stephen Fry.\nhttps://genome.ch.bbc.co.uk/af45bf6d6a83f41688f2dbfd18187ce7\nThe live Genome page returned a human-verification response; the same BBC page was read in this archive:\nhttps://web.archive.org/web/20250815113113/https://genome.ch.bbc.co.uk/af45bf6d6a83f41688f2dbfd18187ce7\nThe BBC Blackadder brand page is https://www.bbc.co.uk/programmes/b006xxw3 but has no Cavalier Years episode entry. British Comedy Guide reports a discrete 21:45 start; the exact special start within the BBC listing's 21:30 segment remains unresolved.\nSecondary synopsis/timing/cast cross-check: https://www.comedy.co.uk/tv/blackadder/episodes/1988/1/\n\nRECORDING COVERAGE: The supplied MKV is 15:04.72. Local Whisper base.en ASR covered three clips, 00:00-05:00, 05:00-10:00 and 10:00-15:00; the final 4.72 seconds were not ASR-covered. Targeted OCR only: opening title at 00:02; DVD-subtitle candidates around 02:24, 09:01-09:06 and 10:02; closing-credit candidates at 14:56, 14:59, 15:02 and 15:04. This was not a full subtitle or image OCR pass.\n\nSOURCE COMPARISON: The draft was also checked against Ron O'Dell's archived transcript, revision 30 April 2002:\nhttps://web.archive.org/web/20081218014628/http://www.blackadderhall.com/specials/3.html\nThe opening title and narration were restored from ASR and that archive; its `descendent` spelling is retained. DVD subtitles establish `shall` and `once you've`; ASR supports `they'll`, `haven't they` and the missing article in `a large pumpkin`. `Wolf Scheme` and `metely` are retained without normalisation.\n\nUNVERIFIED FIELDS: The 10 January recording date remains reported only. The BBC listing verifies the four principal cast members, not the crew. Secondary references corroborate the writers and Harry Enfield as narrator; director, producer, music and all screen-credit wording remain unverified. The prior production/copyright wording was not established, so Source now follows the BBC listing and the unsupported Copyright field is omitted. Hugh Laurie and Tim McInnerny are reported in the local cast reference but were not established by this review; neither identification is asserted. Closing-credit status appears after Scene 7.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "label": "TRANSCRIPTION NOTES - 3 December 2026"
+    },
+    {
+      "type": "boneyard",
+      "content": {
+        "text": "DRAMATIS PERSONAE\n\nNARRATOR (V.O.): Narrator (Harry Enfield, secondary cast reference; screen credit unverified)\nEDMUND: Sir Edmund Blackadder (Rowan Atkinson)\nBALDRICK: Baldrick (Tony Robinson)\nCROMWELL: Oliver Cromwell (Warren Clarke)\nKING CHARLES: King Charles I of England (Stephen Fry)\nHOODED MAN: Edmund disguised as a priest (Rowan Atkinson)\nGUARD: Guard delivering the jury's verdict; performer unverified\nFOOTMAN: Messenger delivering the execution notice; performer unverified\nROUNDHEAD: Roundhead attending Cromwell; performer unverified\nEDMUND (O.S.): Sir Edmund Blackadder, off screen (Rowan Atkinson)\nCROWD (O.S.): Crowd outside the Tower; performers unverified\nROUNDHEAD (O.S.): Voice outside Blackadder Hall; performer unverified",
+        "spans": [
+          {
+            "text": "DRAMATIS PERSONAE\n\nNARRATOR (V.O.): Narrator (Harry Enfield, secondary cast reference; screen credit unverified)\nEDMUND: Sir Edmund Blackadder (Rowan Atkinson)\nBALDRICK: Baldrick (Tony Robinson)\nCROMWELL: Oliver Cromwell (Warren Clarke)\nKING CHARLES: King Charles I of England (Stephen Fry)\nHOODED MAN: Edmund disguised as a priest (Rowan Atkinson)\nGUARD: Guard delivering the jury's verdict; performer unverified\nFOOTMAN: Messenger delivering the execution notice; performer unverified\nROUNDHEAD: Roundhead attending Cromwell; performer unverified\nEDMUND (O.S.): Sir Edmund Blackadder, off screen (Rowan Atkinson)\nCROWD (O.S.): Crowd outside the Tower; performers unverified\nROUNDHEAD (O.S.): Voice outside Blackadder Hall; performer unverified",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "label": "DRAMATIS PERSONAE"
+    },
+    {
+      "type": "centered",
+      "content": {
+        "text": "BLACKADDER",
+        "spans": [
+          {
+            "text": "BLACKADDER",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "centered",
+      "content": {
+        "text": "THE CAVALIER YEARS",
+        "spans": [
+          {
+            "text": "THE CAVALIER YEARS",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "NARRATOR (V.O.)",
+        "spans": [
+          {
+            "text": "NARRATOR (V.O.)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "In 1648, King Charles was in flight from the wrath of Cromwell and his Roundheads. Only two men remained faithful, risking certain death by their fidelity to the Crown. One was the sole descendent of a great historical English dynasty - his name, Sir Edmund Blackadder. The other was the sole descendent of an unfortunate meeting between a pig-farmer and a bearded lady. History has, quite rightly, forgotten his name.",
+        "spans": [
+          {
+            "text": "In 1648, King Charles was in flight from the wrath of Cromwell and his Roundheads. Only two men remained faithful, risking certain death by their fidelity to the Crown. One was the sole descendent of a great historical English dynasty - his name, Sir Edmund Blackadder. The other was the sole descendent of an unfortunate meeting between a pig-farmer and a bearded lady. History has, quite rightly, forgotten his name.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 1 - KITCHEN, BLACKADDER HALL - 1648",
+        "spans": [
+          {
+            "text": "SCENE 1 - KITCHEN, BLACKADDER HALL - 1648",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BALDRICK IS CUTTING HEADS OFF FISH BY A ROARING FIRE. EDMUND ENTERS.",
+        "spans": [
+          {
+            "text": "BALDRICK IS CUTTING HEADS OFF FISH BY A ROARING FIRE. EDMUND ENTERS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Baldrick!",
+        "spans": [
+          {
+            "text": "Baldrick!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes, sir.",
+        "spans": [
+          {
+            "text": "Yes, sir.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Get me some mulled ale, will you? I'm freezing.",
+        "spans": [
+          {
+            "text": "Get me some mulled ale, will you? I'm freezing.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "How's the King, sir?",
+        "spans": [
+          {
+            "text": "How's the King, sir?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Erm, about as comfortable as can be expected for a man who's spending the winter in a blackcurrant bush.",
+        "spans": [
+          {
+            "text": "Erm, about as comfortable as can be expected for a man who's spending the winter in a blackcurrant bush.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Do you think the Roundheads will find him?",
+        "spans": [
+          {
+            "text": "Do you think the Roundheads will find him?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Certainly not. I've assured him that he is as likely to be caught as a fox being chased by a pack of one-legged hunting tortoises.",
+        "spans": [
+          {
+            "text": "Certainly not. I've assured him that he is as likely to be caught as a fox being chased by a pack of one-legged hunting tortoises.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Is that true?",
+        "spans": [
+          {
+            "text": "Is that true?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes of course it's true. Have you ever known me to lie to the King?",
+        "spans": [
+          {
+            "text": "Yes of course it's true. Have you ever known me to lie to the King?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes.",
+        "spans": [
+          {
+            "text": "Yes.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(changing his mind as Edmund threatens him with a dagger)",
+        "spans": [
+          {
+            "text": "(changing his mind as Edmund threatens him with a dagger)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "No.",
+        "spans": [
+          {
+            "text": "No.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Exactly. He's absolutely safe as long as you keep your fat mouth shut.",
+        "spans": [
+          {
+            "text": "Exactly. He's absolutely safe as long as you keep your fat mouth shut.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "You can trust me, sir.",
+        "spans": [
+          {
+            "text": "You can trust me, sir.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(mocking, sarcastically)",
+        "spans": [
+          {
+            "text": "(mocking, sarcastically)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Hahahaha. Right, Baldrick, I'm off to answer the call of nature. If by any freak chance Oliver Cromwell drops in here for a cup of milk in the next ninety seconds... Remember, the King is not hiding here.",
+        "spans": [
+          {
+            "text": "Hahahaha. Right, Baldrick, I'm off to answer the call of nature. If by any freak chance Oliver Cromwell drops in here for a cup of milk in the next ninety seconds... Remember, the King is not hiding here.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND EXITS.",
+        "spans": [
+          {
+            "text": "EDMUND EXITS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes, sir.",
+        "spans": [
+          {
+            "text": "Yes, sir.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(singing)",
+        "spans": [
+          {
+            "text": "(singing)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "lyrics",
+      "content": {
+        "text": "Greensleeves is...",
+        "spans": [
+          {
+            "text": "Greensleeves is...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BALDRICK IS INTERRUPTED BY CROMWELL AND A ROUNDHEAD.",
+        "spans": [
+          {
+            "text": "BALDRICK IS INTERRUPTED BY CROMWELL AND A ROUNDHEAD.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Good evening, citizen. I am Oliver Cromwell. My men have surrounded your house and I am looking for royalist scum.",
+        "spans": [
+          {
+            "text": "Good evening, citizen. I am Oliver Cromwell. My men have surrounded your house and I am looking for royalist scum.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(drawing a rapier)",
+        "spans": [
+          {
+            "text": "(drawing a rapier)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Is the King hiding here?",
+        "spans": [
+          {
+            "text": "Is the King hiding here?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(confused)",
+        "spans": [
+          {
+            "text": "(confused)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Uhhmm... errr... no!",
+        "spans": [
+          {
+            "text": "Uhhmm... errr... no!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "On pain of death and damnation, are you absolutely sure?",
+        "spans": [
+          {
+            "text": "On pain of death and damnation, are you absolutely sure?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(proud)",
+        "spans": [
+          {
+            "text": "(proud)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes, I am.",
+        "spans": [
+          {
+            "text": "Yes, I am.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I see. Well then my proud beauty.",
+        "spans": [
+          {
+            "text": "I see. Well then my proud beauty.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(sheathing his rapier)",
+        "spans": [
+          {
+            "text": "(sheathing his rapier)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "You won't mind if my men come in from the cold, will you?",
+        "spans": [
+          {
+            "text": "You won't mind if my men come in from the cold, will you?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "ROUNDHEAD",
+        "spans": [
+          {
+            "text": "ROUNDHEAD",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Men! Come in from the cold, will you!",
+        "spans": [
+          {
+            "text": "Men! Come in from the cold, will you!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Now, we shall all have a cup of milk by your fireside.",
+        "spans": [
+          {
+            "text": "Now, we shall all have a cup of milk by your fireside.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "All right, but don't touch the purple cup.",
+        "spans": [
+          {
+            "text": "All right, but don't touch the purple cup.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Why not?",
+        "spans": [
+          {
+            "text": "Why not?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "That's the King's.",
+        "spans": [
+          {
+            "text": "That's the King's.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 2 - KING'S BEDCHAMBER, TOWER OF LONDON - TWO WEEKS LATER",
+        "spans": [
+          {
+            "text": "SCENE 2 - KING'S BEDCHAMBER, TOWER OF LONDON - TWO WEEKS LATER",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE KING KNEELS AT HIS BEDSIDE. CROMWELL ENTERS THE CHAMBER.",
+        "spans": [
+          {
+            "text": "THE KING KNEELS AT HIS BEDSIDE. CROMWELL ENTERS THE CHAMBER.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to a guard)",
+        "spans": [
+          {
+            "text": "(to a guard)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Thank you, citizen; you may leave me alone with King Charles.",
+        "spans": [
+          {
+            "text": "Thank you, citizen; you may leave me alone with King Charles.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Ah! Mr Cromwell, how delightful to see you again. Don't get up, don't get up. Tell me, uhm, have you come far?",
+        "spans": [
+          {
+            "text": "Ah! Mr Cromwell, how delightful to see you again. Don't get up, don't get up. Tell me, uhm, have you come far?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I have, sir. From country squire to Lord Protector of England.",
+        "spans": [
+          {
+            "text": "I have, sir. From country squire to Lord Protector of England.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Fascinating. Absolutely fascinating. Tell me, uh, what exactly does a Lord Protector do?",
+        "spans": [
+          {
+            "text": "Fascinating. Absolutely fascinating. Tell me, uh, what exactly does a Lord Protector do?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "He spells your doom, sir.",
+        "spans": [
+          {
+            "text": "He spells your doom, sir.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "He spells my Doom. Wonderful. Well that's particularly exciting because so many people these days can't spell at all, uh, particularly as you know in the inner cities which is my area of interest.",
+        "spans": [
+          {
+            "text": "He spells my Doom. Wonderful. Well that's particularly exciting because so many people these days can't spell at all, uh, particularly as you know in the inner cities which is my area of interest.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Pretty speech, sir, but all your fine words won't save you from the scaffold.",
+        "spans": [
+          {
+            "text": "Pretty speech, sir, but all your fine words won't save you from the scaffold.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to Cromwell)",
+        "spans": [
+          {
+            "text": "(to Cromwell)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Jolly good. Fascinating. Carry on.",
+        "spans": [
+          {
+            "text": "Jolly good. Fascinating. Carry on.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(gesturing to a hooded man who has entered)",
+        "spans": [
+          {
+            "text": "(gesturing to a hooded man who has entered)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "A priest, sir, to help you make your peace with God before you die.",
+        "spans": [
+          {
+            "text": "A priest, sir, to help you make your peace with God before you die.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "CROMWELL EXITS.",
+        "spans": [
+          {
+            "text": "CROMWELL EXITS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to the hooded man)",
+        "spans": [
+          {
+            "text": "(to the hooded man)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Ah. Hello.",
+        "spans": [
+          {
+            "text": "Ah. Hello.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "HOODED MAN",
+        "spans": [
+          {
+            "text": "HOODED MAN",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Your Majesty, I have arranged for certain monies to be paid to allow you to escape.",
+        "spans": [
+          {
+            "text": "Your Majesty, I have arranged for certain monies to be paid to allow you to escape.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE MAN REMOVES HIS HOOD.",
+        "spans": [
+          {
+            "text": "THE MAN REMOVES HIS HOOD.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Blackadder! You dressed as a priest. How, how dangerous and stupid and, and perverted. It's just like school.",
+        "spans": [
+          {
+            "text": "Blackadder! You dressed as a priest. How, how dangerous and stupid and, and perverted. It's just like school.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Sire, this is a matter of life and death.",
+        "spans": [
+          {
+            "text": "Sire, this is a matter of life and death.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Nonsense, Blackadder. I don't think there's a jury in England that would bring in a verdict of guilty against me.",
+        "spans": [
+          {
+            "text": "Nonsense, Blackadder. I don't think there's a jury in England that would bring in a verdict of guilty against me.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "A GUARD OPENS THE BEDCHAMBER DOOR AND ANNOUNCES.",
+        "spans": [
+          {
+            "text": "A GUARD OPENS THE BEDCHAMBER DOOR AND ANNOUNCES.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "GUARD",
+        "spans": [
+          {
+            "text": "GUARD",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Your Majesty! The verdict of the jury.",
+        "spans": [
+          {
+            "text": "Your Majesty! The verdict of the jury.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE HANDS THE VERDICT TO BLACKADDER.",
+        "spans": [
+          {
+            "text": "HE HANDS THE VERDICT TO BLACKADDER.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Thank you.",
+        "spans": [
+          {
+            "text": "Thank you.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "So what does it say? Guilty or not guilty?",
+        "spans": [
+          {
+            "text": "So what does it say? Guilty or not guilty?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I'll give you two guesses.",
+        "spans": [
+          {
+            "text": "I'll give you two guesses.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Not guilty.",
+        "spans": [
+          {
+            "text": "Not guilty.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "One more guess.",
+        "spans": [
+          {
+            "text": "One more guess.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 3 - KITCHEN, BLACKADDER HALL",
+        "spans": [
+          {
+            "text": "SCENE 3 - KITCHEN, BLACKADDER HALL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BALDRICK IS CUTTING UP A FISH. BLACKADDER ENTERS.",
+        "spans": [
+          {
+            "text": "BALDRICK IS CUTTING UP A FISH. BLACKADDER ENTERS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh damn. One measly Civil War in the entire history of England and I'm on the wrong bloody side.",
+        "spans": [
+          {
+            "text": "Oh damn. One measly Civil War in the entire history of England and I'm on the wrong bloody side.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Something wrong, sir?",
+        "spans": [
+          {
+            "text": "Something wrong, sir?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes, Baldrick. Yes, there is. Don't you realise if the King dies we royalists are doomed. We will enter a hideous age of puritanism; they'll close all the theatres... lace handkerchiefs for men will be illegal, and I won't be able to find a friendly face to sit on this side of Boulogne. If they so much as suspect our loyalties, our property will be forfeit and we'll be for the chop.",
+        "spans": [
+          {
+            "text": "Yes, Baldrick. Yes, there is. Don't you realise if the King dies we royalists are doomed. We will enter a hideous age of puritanism; they'll close all the theatres... lace handkerchiefs for men will be illegal, and I won't be able to find a friendly face to sit on this side of Boulogne. If they so much as suspect our loyalties, our property will be forfeit and we'll be for the chop.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, I love chops.",
+        "spans": [
+          {
+            "text": "Oh, I love chops.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Baldrick, your brain is like the four-headed, man-eating haddock fish-beast of Aberdeen.",
+        "spans": [
+          {
+            "text": "Baldrick, your brain is like the four-headed, man-eating haddock fish-beast of Aberdeen.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "In what way?",
+        "spans": [
+          {
+            "text": "In what way?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "It doesn't exist. Oh God, what are we going to do?",
+        "spans": [
+          {
+            "text": "It doesn't exist. Oh God, what are we going to do?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Don't despair, sir; something will pop up.",
+        "spans": [
+          {
+            "text": "Don't despair, sir; something will pop up.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Not under puritanism, it won't. We must do something, otherwise the Blackadders are as doomed as that ant.",
+        "spans": [
+          {
+            "text": "Not under puritanism, it won't. We must do something, otherwise the Blackadders are as doomed as that ant.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "What ant?",
+        "spans": [
+          {
+            "text": "What ant?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND PICKS UP A MALLET AND BANGS IT ON THE TABLE.",
+        "spans": [
+          {
+            "text": "EDMUND PICKS UP A MALLET AND BANGS IT ON THE TABLE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "That one.",
+        "spans": [
+          {
+            "text": "That one.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "boneyard",
+      "content": {
+        "text": "VARIANT 2 - 29 November 2026 - \"Wolf Scheme\", Scene 4.\n\nRetained. The King is doing an impression of the Prince of Wales: Charles founded the Prince's Trust in 1976, was schooled at Gordonstoun, and Fry was himself a Scout. Scouting takes the Wolf Pack as its model, Cub Scouts being a Wolf Cub pack run by an Akela, so a \"Wolf Scheme\" for youth initiative is exactly the register the King is reaching for. Other transcriptions flag it with a query; that is unfamiliarity, not ambiguity. No emendation.",
+        "spans": [
+          {
+            "text": "VARIANT 2 - 29 November 2026 - \"Wolf Scheme\", Scene 4.\n\nRetained. The King is doing an impression of the Prince of Wales: Charles founded the Prince's Trust in 1976, was schooled at Gordonstoun, and Fry was himself a Scout. Scouting takes the Wolf Pack as its model, Cub Scouts being a Wolf Cub pack run by an Akela, so a \"Wolf Scheme\" for youth initiative is exactly the register the King is reaching for. Other transcriptions flag it with a query; that is unfamiliarity, not ambiguity. No emendation.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "label": "VARIANT 2 - 29 November 2026 - \"Wolf Scheme\", Scene 4."
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 4 - KING'S BEDCHAMBER, TOWER OF LONDON",
+        "spans": [
+          {
+            "text": "SCENE 4 - KING'S BEDCHAMBER, TOWER OF LONDON",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "centered",
+      "content": {
+        "text": "JANUARY 30TH. THE DAY OF THE EXECUTION OF KING CHARLES THE FIRST.",
+        "spans": [
+          {
+            "text": "JANUARY 30TH. THE DAY OF THE EXECUTION OF KING CHARLES THE FIRST.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE KING SITS ON HIS BED.",
+        "spans": [
+          {
+            "text": "THE KING SITS ON HIS BED.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "So this is the day of the execution of Charles the First...",
+        "spans": [
+          {
+            "text": "So this is the day of the execution of Charles the First...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(tossing an orange to himself)",
+        "spans": [
+          {
+            "text": "(tossing an orange to himself)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Absolutely not, Your Majesty! Those Roundhead traitors have one final hurdle that they will never straddle.",
+        "spans": [
+          {
+            "text": "Absolutely not, Your Majesty! Those Roundhead traitors have one final hurdle that they will never straddle.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh fascinating! Erm, what is that, exactly?",
+        "spans": [
+          {
+            "text": "Oh fascinating! Erm, what is that, exactly?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "They will never find a man to behead you. They'd have hundreds of volunteers to cut Cromwell's head off - he's such an ugly devil. He's got so many warts on his face that it's only when he sneezes that you find out which one is his nose. But they will never find a man to execute you.",
+        "spans": [
+          {
+            "text": "They will never find a man to behead you. They'd have hundreds of volunteers to cut Cromwell's head off - he's such an ugly devil. He's got so many warts on his face that it's only when he sneezes that you find out which one is his nose. But they will never find a man to execute you.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(standing)",
+        "spans": [
+          {
+            "text": "(standing)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, you see, I find that absolutely tragic! You know, there are so many young people who would leap at a chance like this. Oh, I don't know... all they need is the initiative, somehow. I suppose, in a sense, that's what my Wolf Scheme is all about.",
+        "spans": [
+          {
+            "text": "Well, you see, I find that absolutely tragic! You know, there are so many young people who would leap at a chance like this. Oh, I don't know... all they need is the initiative, somehow. I suppose, in a sense, that's what my Wolf Scheme is all about.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Really...",
+        "spans": [
+          {
+            "text": "Really...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes. On the other hand, of course, I don't want my head cut off... Er, it's a question of balance, isn't it? Like with so many things.",
+        "spans": [
+          {
+            "text": "Yes. On the other hand, of course, I don't want my head cut off... Er, it's a question of balance, isn't it? Like with so many things.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Shut up - with the greatest respect - Your Majesty.",
+        "spans": [
+          {
+            "text": "Shut up - with the greatest respect - Your Majesty.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Thank you.",
+        "spans": [
+          {
+            "text": "Thank you.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "They will never find an executioner, and if they do, may my conjugal dipstick turn into a tennis racket.",
+        "spans": [
+          {
+            "text": "They will never find an executioner, and if they do, may my conjugal dipstick turn into a tennis racket.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "A KNOCK AT THE DOOR. EDMUND COVERS HIS HEAD. A FOOTMAN DELIVERS A MESSAGE TO EDMUND.",
+        "spans": [
+          {
+            "text": "A KNOCK AT THE DOOR. EDMUND COVERS HIS HEAD. A FOOTMAN DELIVERS A MESSAGE TO EDMUND.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "FOOTMAN",
+        "spans": [
+          {
+            "text": "FOOTMAN",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "A message for the King.",
+        "spans": [
+          {
+            "text": "A message for the King.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE EXITS.",
+        "spans": [
+          {
+            "text": "HE EXITS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(reading)",
+        "spans": [
+          {
+            "text": "(reading)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Ah...",
+        "spans": [
+          {
+            "text": "Ah...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE DROPS HIS ORANGE, WHICH BOUNCES BACK TO HIM. HE CASTS HIS EYES DOWNWARD.",
+        "spans": [
+          {
+            "text": "HE DROPS HIS ORANGE, WHICH BOUNCES BACK TO HIM. HE CASTS HIS EYES DOWNWARD.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "boneyard",
+      "content": {
+        "text": "VARIANT 1 - 29 November 2026 - \"metely\", Scene 5.\n\nRetained. A real word, now rare: \"appropriately\", \"suitably\", \"in due proportion\". The other transcriptions render it \"immediately\", turning a deliberate choice into a flat stage direction. No emendation.",
+        "spans": [
+          {
+            "text": "VARIANT 1 - 29 November 2026 - \"metely\", Scene 5.\n\nRetained. A real word, now rare: \"appropriately\", \"suitably\", \"in due proportion\". The other transcriptions render it \"immediately\", turning a deliberate choice into a flat stage direction. No emendation.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "label": "VARIANT 1 - 29 November 2026 - \"metely\", Scene 5."
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 5 - KITCHEN, BLACKADDER HALL",
+        "spans": [
+          {
+            "text": "SCENE 5 - KITCHEN, BLACKADDER HALL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BALDRICK SINGS; CHOPS AT A FISH HEAD.",
+        "spans": [
+          {
+            "text": "BALDRICK SINGS; CHOPS AT A FISH HEAD.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(shout-singing)",
+        "spans": [
+          {
+            "text": "(shout-singing)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "lyrics",
+      "content": {
+        "text": "There's a tavern in the town - IN THE TOWN!",
+        "spans": [
+          {
+            "text": "There's a tavern in the town - IN THE TOWN!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "For God's sake, stop that, Baldrick! It's bad enough having one's life in utter ruins without being serenaded by a moron with all the entertainment value of a tap-dancing oyster.",
+        "spans": [
+          {
+            "text": "For God's sake, stop that, Baldrick! It's bad enough having one's life in utter ruins without being serenaded by a moron with all the entertainment value of a tap-dancing oyster.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I'm sorry, sir - I can't help it. See, I've just had a little windfall.",
+        "spans": [
+          {
+            "text": "I'm sorry, sir - I can't help it. See, I've just had a little windfall.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Baldrick, I've told you before: If you're going to do that, go into the garden.",
+        "spans": [
+          {
+            "text": "Baldrick, I've told you before: If you're going to do that, go into the garden.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "No, I mean I've come into some money.",
+        "spans": [
+          {
+            "text": "No, I mean I've come into some money.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Really... Family inheritance?",
+        "spans": [
+          {
+            "text": "Really... Family inheritance?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "No. I ate that ages ago.",
+        "spans": [
+          {
+            "text": "No. I ate that ages ago.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh yes, of course - your thoughtful father bequeathed you a turnip.",
+        "spans": [
+          {
+            "text": "Oh yes, of course - your thoughtful father bequeathed you a turnip.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "No, it was fifty pounds, actually; it was delicious. But this is just a little something that fell in my lap.",
+        "spans": [
+          {
+            "text": "No, it was fifty pounds, actually; it was delicious. But this is just a little something that fell in my lap.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Not the first time that there's been a little something in your lap, Baldrick.",
+        "spans": [
+          {
+            "text": "Not the first time that there's been ",
+            "styles": []
+          },
+          {
+            "text": "a little something",
+            "styles": [
+              "italic"
+            ]
+          },
+          {
+            "text": " in your lap, Baldrick.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "No... But this one is a job.",
+        "spans": [
+          {
+            "text": "No... But this one is a job.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Really...\nI just don't understand it. Where on Earth did they find a man so utterly without heart and soul, so low and degraded as to accept the job of beheading the King of England?",
+        "spans": [
+          {
+            "text": "Really...\nI just don't understand it. Where on Earth did they find a man so utterly without heart and soul, so low and degraded as to accept the job of beheading the King of England?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND PAUSES. LOOKS AT CAMERA, THEN BALDRICK.",
+        "spans": [
+          {
+            "text": "EDMUND PAUSES. LOOKS AT CAMERA, THEN BALDRICK.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Baldrick...",
+        "spans": [
+          {
+            "text": "Baldrick...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yeah?",
+        "spans": [
+          {
+            "text": "Yeah?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "That little job that fell into your lap...",
+        "spans": [
+          {
+            "text": "That little job that fell into your lap...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes?",
+        "spans": [
+          {
+            "text": "Yes?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "It wasn't, by any chance, something to do with an axe, a basket, a little black mask, and the King of England...?",
+        "spans": [
+          {
+            "text": "It wasn't, by any chance, something to do with an axe, a basket, a little black mask, and the King of England...?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Nah...",
+        "spans": [
+          {
+            "text": "Nah...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Go on.",
+        "spans": [
+          {
+            "text": "Go on.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I couldn't find a basket.",
+        "spans": [
+          {
+            "text": "I couldn't find a basket.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "You very small total bastard!",
+        "spans": [
+          {
+            "text": "You very small total bastard!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND THREATENS BALDRICK WITH A CLEAVER.",
+        "spans": [
+          {
+            "text": "EDMUND THREATENS BALDRICK WITH A CLEAVER.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, please, sir! Don't kill me! I have a cunning plan to save the King!",
+        "spans": [
+          {
+            "text": "Oh, please, sir! Don't kill me! I have a cunning plan to save the King!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, you'll forgive me if I don't do a cartwheel of joy; your family's record in the department of cunning planning is about as impressive as Stumpy O'Leg McNoleg's personal best in the Market Harborough Marathon. All right... What's the plan?",
+        "spans": [
+          {
+            "text": "Well, you'll forgive me if I don't do a cartwheel of joy; your family's record in the department of cunning planning is about as impressive as Stumpy O'Leg McNoleg's personal best in the Market Harborough Marathon. All right... What's the plan?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BALDRICK PICKS UP A PUMPKIN. HE GRINS.",
+        "spans": [
+          {
+            "text": "BALDRICK PICKS UP A PUMPKIN. HE GRINS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "A pumpkin is going to save the King...",
+        "spans": [
+          {
+            "text": "A pumpkin is going to save the King...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Aah!",
+        "spans": [
+          {
+            "text": "Aah!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE PUTS DOWN THE PUMPKIN.",
+        "spans": [
+          {
+            "text": "HE PUTS DOWN THE PUMPKIN.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "But, over here, I have one that I prepared earlier.",
+        "spans": [
+          {
+            "text": "But, over here, I have one that I prepared earlier.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE PICKS UP ANOTHER, WITH A WIG AND A FACE DRAWN ON IT.",
+        "spans": [
+          {
+            "text": "HE PICKS UP ANOTHER, WITH A WIG AND A FACE DRAWN ON IT.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I will balance it on the King's head, like this.",
+        "spans": [
+          {
+            "text": "I will balance it on the King's head, like this.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE PLACES THE PUMPKIN ON HIS OWN HEAD.",
+        "spans": [
+          {
+            "text": "HE PLACES THE PUMPKIN ON HIS OWN HEAD.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Then, I will cover his real head with a cloak, and then, when I execute him, instead of cutting off his real head, I will cut off the pumpkin, and the King survives!",
+        "spans": [
+          {
+            "text": "Then, I will cover his real head with a cloak, and then, when I execute him, instead of cutting off his real head, I will cut off the pumpkin, and the King survives!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I'm not sure it's going to work, Balders.",
+        "spans": [
+          {
+            "text": "I'm not sure it's going to work, Balders.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Why not?",
+        "spans": [
+          {
+            "text": "Why not?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Because, once you've cut it off, you have to hold it up in front of the crowd and say, \"This is the head of a traitor,\" at which point, they will shout back, \"No, it's not; it's a large pumpkin with a pathetic moustache drawn on it.\"",
+        "spans": [
+          {
+            "text": "Because, once you've cut it off, you have to hold it up in front of the crowd and say, \"This is the head of a traitor,\" at which point, they will shout back, \"No, it's not; it's a large pumpkin with a pathetic moustache drawn on it.\"",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I suppose it's not one hundred percent convincing.",
+        "spans": [
+          {
+            "text": "I suppose it's not one hundred percent convincing.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "It's not one percent convincing, Baldrick. However, I'm a busy man, and I can't be bothered to punch you at the moment.",
+        "spans": [
+          {
+            "text": "It's not ",
+            "styles": []
+          },
+          {
+            "text": "one",
+            "styles": [
+              "italic"
+            ]
+          },
+          {
+            "text": " percent convincing, Baldrick. However, I'm a busy man, and I can't be bothered to punch you at the moment.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(holding out his arm, fist clenched)",
+        "spans": [
+          {
+            "text": "(holding out his arm, fist clenched)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Here is my fist. Kindly run towards it as fast as you can.",
+        "spans": [
+          {
+            "text": "Here is my fist. Kindly run towards it as fast as you can.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes, sir.",
+        "spans": [
+          {
+            "text": "Yes, sir.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BALDRICK RUNS INTO THE FIST.",
+        "spans": [
+          {
+            "text": "BALDRICK RUNS INTO THE FIST.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I just don't understand it! What possessed you to take the job?",
+        "spans": [
+          {
+            "text": "I just don't understand it! What possessed you to take the job?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, I'm sorry, sir - it was just a wild, silly, foolish plan. I thought, with the money I got from executing the King, I could sneak out and buy a brand-new king when no-one was looking, and pop him back on the throne without anyone noticing.",
+        "spans": [
+          {
+            "text": "Oh, I'm sorry, sir - it was just a wild, silly, foolish plan. I thought, with the money I got from executing the King, I could sneak out and buy a brand-new king when no-one was looking, and pop him back on the throne without anyone noticing.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Your head is as empty as a eunuch's underpants. You'd do anything for thirty pieces of silver, wouldn't you?",
+        "spans": [
+          {
+            "text": "Your head is as empty as a eunuch's underpants. You'd do anything for thirty pieces of silver, wouldn't you?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "It was a thousand pounds, actually, sir. Plus tip!",
+        "spans": [
+          {
+            "text": "It was a thousand pounds, actually, sir. Plus tip!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE HOLDS UP A PURSE OF MONEY... WHICH EDMUND TAKES.",
+        "spans": [
+          {
+            "text": "HE HOLDS UP A PURSE OF MONEY... WHICH EDMUND TAKES.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, I suppose somebody's got to do it, haven't they! And if it's going to be done, it's got to be done in a single stroke by someone who actually owns an axe. We don't want you hacking away at it all afternoon with that cheap pen-knife of yours. It would be so embarrassing to have King Charles staggering around Hampton Court tomorrow morning with his neck flapping like a fish's gills.",
+        "spans": [
+          {
+            "text": "Well, I suppose somebody's got to do it, haven't they! And if it's going to be done, it's got to be done in a single stroke by someone who actually owns an axe. We don't want you hacking away at it all afternoon with that cheap pen-knife of yours. It would be so embarrassing to have King Charles staggering around Hampton Court tomorrow morning with his neck flapping like a fish's gills.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Sir, you don't mean...?",
+        "spans": [
+          {
+            "text": "Sir, you don't mean...?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yep - I'm doing it. Lend me your costume, then go metely to the King and inform him that Sir Edmund Blackadder cannot be with him tomorrow.\nAnd make sure you think up a bloody good excuse.",
+        "spans": [
+          {
+            "text": "Yep - I'm doing it. Lend me your costume, then go metely to the King and inform him that Sir Edmund Blackadder cannot be with him tomorrow.\nAnd make sure you think up a ",
+            "styles": []
+          },
+          {
+            "text": "bloody",
+            "styles": [
+              "italic"
+            ]
+          },
+          {
+            "text": " good excuse.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 6 - KING'S BEDCHAMBER, TOWER OF LONDON",
+        "spans": [
+          {
+            "text": "SCENE 6 - KING'S BEDCHAMBER, TOWER OF LONDON",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "... so that's why he can't be here. Sorry.",
+        "spans": [
+          {
+            "text": "... so that's why he can't be here. Sorry.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE EXITS.",
+        "spans": [
+          {
+            "text": "HE EXITS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to himself)",
+        "spans": [
+          {
+            "text": "(to himself)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I see. Well, I quite understand, yes...",
+        "spans": [
+          {
+            "text": "I see. Well, I quite understand, yes...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "CROMWELL AND THE EXECUTIONER ENTER.",
+        "spans": [
+          {
+            "text": "CROMWELL AND THE EXECUTIONER ENTER.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Sir, the moment has arrived! Are you ready to meet your maker?",
+        "spans": [
+          {
+            "text": "Sir, the moment has arrived! Are you ready to meet your maker?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, I'm always absolutely fascinated to meet people from all walks of life, but, er, yes, particularly manufacturing industries.",
+        "spans": [
+          {
+            "text": "Well, I'm always absolutely fascinated to meet people from all walks of life, but, er, yes, particularly manufacturing industries.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well then, have a quick walk and talk with your executioner, and let's get on with it.",
+        "spans": [
+          {
+            "text": "Well then, have a quick walk and talk with your executioner, and let's get on with it.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "CROMWELL EXITS.",
+        "spans": [
+          {
+            "text": "CROMWELL EXITS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Right.",
+        "spans": [
+          {
+            "text": "Right.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND CLOSES THE DOOR BEHIND CROMWELL.",
+        "spans": [
+          {
+            "text": "EDMUND CLOSES THE DOOR BEHIND CROMWELL.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, I'm sorry, my friend, I'm alone here today. I had hoped that my good, loyal chum, Sir Edmund Blackadder, would be here with me, but, unfortunately, his wife's sister's puppy fell into the strawberry patch, so, naturally, he can't be with us.",
+        "spans": [
+          {
+            "text": "Well, I'm sorry, my friend, I'm alone here today. I had hoped that my good, loyal chum, Sir Edmund Blackadder, would be here with me, but, unfortunately, his wife's sister's puppy fell into the strawberry patch, so, naturally, he can't be with us.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(disguising his voice)",
+        "spans": [
+          {
+            "text": "(disguising his voice)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Uh huh...",
+        "spans": [
+          {
+            "text": "Uh huh...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "All I can do is bid you do your duty well.",
+        "spans": [
+          {
+            "text": "All I can do is bid you do your duty well.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, thank you, Your Majesty. And may I say how much I mourn for your lot, and bid you remember others before you who have died unjustly.",
+        "spans": [
+          {
+            "text": "Well, thank you, Your Majesty. And may I say how much I mourn for your lot, and bid you remember others before you who have died unjustly.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Thank you. I take great solace from that.",
+        "spans": [
+          {
+            "text": "Thank you. I take great solace from that.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Sir Thomas More, for instance: A great, generous man to the last. He apparently tipped his executioner handsomely...",
+        "spans": [
+          {
+            "text": "Sir Thomas More, for instance: A great, generous man to the last. He apparently tipped his executioner handsomely...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(extending an open palm)",
+        "spans": [
+          {
+            "text": "(extending an open palm)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, I'm so sorry; I thought service was included. I beg your pardon.",
+        "spans": [
+          {
+            "text": "Oh, I'm so sorry; I thought service was included. I beg your pardon.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE REACHES INTO A PURSE OF COIN.",
+        "spans": [
+          {
+            "text": "HE REACHES INTO A PURSE OF COIN.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Um, here you are.",
+        "spans": [
+          {
+            "text": "Um, here you are.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(looking at the coin)",
+        "spans": [
+          {
+            "text": "(looking at the coin)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Hmm. And then there was the Earl of Essex...",
+        "spans": [
+          {
+            "text": "Hmm. And then there was the Earl of Essex...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Was there...",
+        "spans": [
+          {
+            "text": "Was there...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "A truly great man - they still sing his famous ballad down the Chepstow Arms.",
+        "spans": [
+          {
+            "text": "A truly great man - they still sing his famous ballad down the Chepstow Arms.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "What ballad is that?",
+        "spans": [
+          {
+            "text": "What ballad is that?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "lyrics",
+      "content": {
+        "text": "The Earl he had a thousand sovereigns, hey nonny no!\nHe gave them all away to the man with the axe ... oh!",
+        "spans": [
+          {
+            "text": "The Earl he had a thousand sovereigns, hey nonny no!\nHe gave them all away to the man with the axe ... oh!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(looking at his purse)",
+        "spans": [
+          {
+            "text": "(looking at his purse)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "A thousand sovereigns?",
+        "spans": [
+          {
+            "text": "A thousand sovereigns?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, you can't take it with you, Your Majesty...",
+        "spans": [
+          {
+            "text": "Well, you can't take it with you, Your Majesty...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Very true. Well, there you are.",
+        "spans": [
+          {
+            "text": "Very true. Well, there you are.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE HANDS OVER THE PURSE.",
+        "spans": [
+          {
+            "text": "HE HANDS OVER THE PURSE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Do keep the change.",
+        "spans": [
+          {
+            "text": "Do keep the change.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Thank you, Your Majesty.",
+        "spans": [
+          {
+            "text": "Thank you, Your Majesty.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(his fake voice breaking)",
+        "spans": [
+          {
+            "text": "(his fake voice breaking)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Right. Should we go?",
+        "spans": [
+          {
+            "text": "Right. Should we go?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Just a moment!",
+        "spans": [
+          {
+            "text": "Just a moment!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(grabbing the executioner's arm)",
+        "spans": [
+          {
+            "text": "(grabbing the executioner's arm)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "That voice has a strangely familiar ring ... and so does that finger!",
+        "spans": [
+          {
+            "text": "That voice has a strangely familiar ring ... and so does that finger!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE REMOVES THE EXECUTIONER'S HOOD.",
+        "spans": [
+          {
+            "text": "HE REMOVES THE EXECUTIONER'S HOOD.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Blackadder!",
+        "spans": [
+          {
+            "text": "Blackadder!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(feigning surprise)",
+        "spans": [
+          {
+            "text": "(feigning surprise)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Hello, Your Majesty!",
+        "spans": [
+          {
+            "text": "Hello, Your Majesty!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "You cunning swine!",
+        "spans": [
+          {
+            "text": "You cunning swine!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Er, yes, well, er, er, er...",
+        "spans": [
+          {
+            "text": "Er, yes, well, er, er, er...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Marvellous! Splendid! You duped Cromwell and you've concocted a cunning plan to help me and my infant son escape to France!",
+        "spans": [
+          {
+            "text": "Marvellous! Splendid! You duped Cromwell and you've concocted a cunning plan to help me and my infant son escape to France!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(feigning forgetfulness)",
+        "spans": [
+          {
+            "text": "(feigning forgetfulness)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Ah yes! That's right, yes...",
+        "spans": [
+          {
+            "text": "Ah yes! That's right, yes...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "So, let's put your cunning plan into operation straight away!",
+        "spans": [
+          {
+            "text": "So, let's put your cunning plan into operation straight away!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Yes, let's... Er... Well... You start the ball rolling.",
+        "spans": [
+          {
+            "text": "Yes, let's... Er... Well... You start the ball rolling.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "KING CHARLES",
+        "spans": [
+          {
+            "text": "KING CHARLES",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "No, no. After you.",
+        "spans": [
+          {
+            "text": "No, no. After you.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Er, yeah, right, yes...",
+        "spans": [
+          {
+            "text": "Er, yeah, right, yes...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(thinking)",
+        "spans": [
+          {
+            "text": "(thinking)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Er, oh yes! Yes, right! And it's a very good plan! It's a staggering, bowel-shatteringly good plan!",
+        "spans": [
+          {
+            "text": "Er, oh yes! Yes, right! And it's a very good plan! It's a staggering, bowel-shatteringly good plan!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "centered",
+      "content": {
+        "text": "TEN MINUTES LATER.",
+        "spans": [
+          {
+            "text": "TEN MINUTES LATER.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND IS HOODED. BALDRICK STANDS NEXT TO HIM. CROMWELL ENTERS.",
+        "spans": [
+          {
+            "text": "EDMUND IS HOODED. BALDRICK STANDS NEXT TO HIM. CROMWELL ENTERS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROMWELL",
+        "spans": [
+          {
+            "text": "CROMWELL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Is the King ready?",
+        "spans": [
+          {
+            "text": "Is the King ready?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(fake voice, again)",
+        "spans": [
+          {
+            "text": "(fake voice, again)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "He is.",
+        "spans": [
+          {
+            "text": "He is.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(calling out)",
+        "spans": [
+          {
+            "text": "(calling out)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Come, Your Majesty!",
+        "spans": [
+          {
+            "text": "Come, Your Majesty!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "A CROWD CAN BE HEARD OUTSIDE. THE KING WALKS FORWARD, HEAD HOODED, A PUMPKIN BALANCED ATOP. EXEUNT ALL BUT BALDRICK, WHO LISTENS, STILL INSIDE. THERE IS A DRUMROLL. THE CROWD CHEER, THEN THEY BOO. BALDRICK STOPS SMILING.",
+        "spans": [
+          {
+            "text": "A CROWD CAN BE HEARD OUTSIDE. THE KING WALKS FORWARD, HEAD HOODED, A PUMPKIN BALANCED ATOP. EXEUNT ALL BUT BALDRICK, WHO LISTENS, STILL INSIDE. THERE IS A DRUMROLL. THE CROWD CHEER, THEN THEY BOO. BALDRICK STOPS SMILING.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND (O.S.)",
+        "spans": [
+          {
+            "text": "EDMUND (O.S.)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "This is the head of a traitor!",
+        "spans": [
+          {
+            "text": "This is the head of a traitor!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "CROWD (O.S.)",
+        "spans": [
+          {
+            "text": "CROWD (O.S.)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "No, it's not; it's a huge pumpkin with a pathetic moustache drawn on it!",
+        "spans": [
+          {
+            "text": "No, it's not; it's a huge pumpkin with a pathetic moustache drawn on it!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND (O.S.)",
+        "spans": [
+          {
+            "text": "EDMUND (O.S.)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh yes - so it is! Sorry! I'll try again.",
+        "spans": [
+          {
+            "text": "Oh yes - so it is! Sorry! I'll try again.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "DRUMROLL. IT ENDS WITH A \"CHOP\". THE CROWD CHEERS.",
+        "spans": [
+          {
+            "text": "DRUMROLL. IT ENDS WITH A \"CHOP\". THE CROWD CHEERS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 7 - KITCHEN, BLACKADDER HALL",
+        "spans": [
+          {
+            "text": "SCENE 7 - KITCHEN, BLACKADDER HALL",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND CRADLES A BABY BOY.",
+        "spans": [
+          {
+            "text": "EDMUND CRADLES A BABY BOY.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, sir, they can't say you didn't try. Now the future of the British monarchy lies fast asleep in your arms, in the person of this infant prince. And, with the money you've earned, you and he can escape to France.",
+        "spans": [
+          {
+            "text": "Well, sir, they can't say you didn't try. Now the future of the British monarchy lies fast asleep in your arms, in the person of this infant prince. And, with the money you've earned, you and he can escape to France.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(wiping his hand on his shirt with disgust)",
+        "spans": [
+          {
+            "text": "(wiping his hand on his shirt with disgust)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, quite.",
+        "spans": [
+          {
+            "text": "Well, quite.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "On the other hand, you can stay here, and, as a known loyalist, the Roundheads will come and cut your head off.",
+        "spans": [
+          {
+            "text": "On the other hand, you can stay here, and, as a known loyalist, the Roundheads will come and cut your head off.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(standing)",
+        "spans": [
+          {
+            "text": "(standing)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Exactly, Baldrick!",
+        "spans": [
+          {
+            "text": "Exactly, Baldrick!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THERE IS A POUNDING AT THE DOOR.",
+        "spans": [
+          {
+            "text": "THERE IS A POUNDING AT THE DOOR.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh my God!",
+        "spans": [
+          {
+            "text": "Oh my God!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "A VOICE OUTSIDE SHOUTS.",
+        "spans": [
+          {
+            "text": "A VOICE OUTSIDE SHOUTS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "ROUNDHEAD (O.S.)",
+        "spans": [
+          {
+            "text": "ROUNDHEAD (O.S.)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Do you want the house burned?",
+        "spans": [
+          {
+            "text": "Do you want the house burned?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK",
+        "spans": [
+          {
+            "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh no! We're surrounded! What'll we do?",
+        "spans": [
+          {
+            "text": "Oh no! We're surrounded! What'll we do?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Well, at times like this, Baldrick, there is no choice for a man of honour. He must stand and fight, and die in defence of his...",
+        "spans": [
+          {
+            "text": "Well, at times like this, Baldrick, there is no choice for a man of honour. He must stand and fight, and die in defence of his...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(looking at the baby)",
+        "spans": [
+          {
+            "text": "(looking at the baby)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "... future sovereign.",
+        "spans": [
+          {
+            "text": "... future sovereign.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE POUNDING CONTINUES.",
+        "spans": [
+          {
+            "text": "THE POUNDING CONTINUES.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Fortunately, I'm not a man of honour.",
+        "spans": [
+          {
+            "text": "Fortunately, I'm not a man of honour.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND TOSSES THE BABY TO BALDRICK; PULLS OFF HIS LONG BLACK HAIR TO REVEAL SHORT BLOND HAIR; REMOVES HIS MOUSTACHE AND BEARD.",
+        "spans": [
+          {
+            "text": "EDMUND TOSSES THE BABY TO BALDRICK; PULLS OFF HIS LONG BLACK HAIR TO REVEAL SHORT BLOND HAIR; REMOVES HIS MOUSTACHE AND BEARD.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "A ROUNDHEAD BREAKS IN AND ENTERS.",
+        "spans": [
+          {
+            "text": "A ROUNDHEAD BREAKS IN AND ENTERS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to Roundhead)",
+        "spans": [
+          {
+            "text": "(to Roundhead)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Thank God you've come!",
+        "spans": [
+          {
+            "text": "Thank God you've come!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(pointing at Baldrick)",
+        "spans": [
+          {
+            "text": "(pointing at Baldrick)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Seize the royalist scum!",
+        "spans": [
+          {
+            "text": "Seize the royalist scum!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE ROUNDHEAD, RAPIER DRAWN, MENACES BALDRICK, WITH THE BABY DANGLING FROM ITS SWADDLING.",
+        "spans": [
+          {
+            "text": "THE ROUNDHEAD, RAPIER DRAWN, MENACES BALDRICK, WITH THE BABY DANGLING FROM ITS SWADDLING.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "transition",
+      "content": {
+        "text": "FADE TO SEPIA.",
+        "spans": [
+          {
+            "text": "FADE TO SEPIA.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "ENDING THEME TUNE.",
+        "spans": [
+          {
+            "text": "ENDING THEME TUNE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "boneyard",
+      "content": {
+        "text": "CLOSING CREDITS - 3 December 2026\nSTATUS: UNVERIFIED / NOT TRANSCRIBED\n\nTargeted OCR at 14:56, 14:59, 15:02 and 15:04 found no reliable closing-credit text in the supplied MKV. The archived Ron O'Dell transcript has no closing-credit block. No credits have been invented; the title-page production names are not verified screen credits.",
+        "spans": [
+          {
+            "text": "CLOSING CREDITS - 3 December 2026\nSTATUS: UNVERIFIED / NOT TRANSCRIBED\n\nTargeted OCR at 14:56, 14:59, 15:02 and 15:04 found no reliable closing-credit text in the supplied MKV. The archived Ron O'Dell transcript has no closing-credit block. No credits have been invented; the title-page production names are not verified screen credits.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "label": "CLOSING CREDITS - 3 December 2026"
+    }
+  ],
+  "warnings": []
+}

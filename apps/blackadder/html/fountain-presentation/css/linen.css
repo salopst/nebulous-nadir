@@ -1,0 +1,60 @@
+:root {
+  --ink: #2b2620;
+  --paper: #f4efe4;
+  --paper-edge: #e6dfd0;
+}
+
+body.linen {
+  background-color: var(--paper);
+  /* Subtle woven texture: two repeating linear gradients crossed,
+     plus a very faint radial vignette for age. */
+  background-image:
+    repeating-linear-gradient(0deg,
+      rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px,
+      transparent 1px, transparent 3px),
+    repeating-linear-gradient(90deg,
+      rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px,
+      transparent 1px, transparent 3px),
+    radial-gradient(ellipse at center,
+      rgba(255,255,255,0.4) 0%, rgba(0,0,0,0.04) 100%);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: 'Special Elite', 'Courier New', monospace;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+body.linen .screenplay {
+  background-color: var(--paper);
+  /* Soft paper edge: slight inner shadow to suggest a sheet on a desk */
+  box-shadow:
+    inset 0 0 40px rgba(0,0,0,0.04),
+    0 0 0 1px var(--paper-edge),
+    0 12px 30px rgba(0,0,0,0.08);
+  border-radius: 2px;
+}
+
+/* Special Elite for the apparatus, Courier Prime for body dialogue */
+body.linen .dialogue,
+body.linen .action {
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: 15px;
+}
+
+body.linen .scene-heading,
+body.linen .character,
+body.linen .transition {
+  font-family: 'Special Elite', 'Courier New', monospace;
+}
+
+/* Transcript apparatus: the VARIANT notes, rendered small and grey */
+.variant {
+  display: block;
+  margin: 0.5em 0 1em 1.2em;
+  padding-left: 0.8em;
+  border-left: 2px solid rgba(0,0,0,0.15);
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.8em;
+  color: #6b5f4e;
+  font-style: italic;
+}

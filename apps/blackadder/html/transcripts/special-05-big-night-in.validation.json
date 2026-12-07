@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "special-05-big-night-in.fountain",
+    "sha256": "499cc4313cdc12360f5dd5ec04c8204b18b578764fd763e082a64faf6c2099c6"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

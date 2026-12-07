@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s04e05-general-hospital.fountain",
+    "sha256": "b4d60f3bd3fe654ca443cfc3b388e983dcd456d0af625c61a5e5d47a8bf619da"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

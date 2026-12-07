@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s03e03-nob-and-nobility.fountain",
+    "sha256": "a13501ecda8e9fd81d966024fbdc55939187d1a851f53401661f7cd6eb70e85c"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

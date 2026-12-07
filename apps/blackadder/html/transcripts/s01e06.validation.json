@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s01e06-the-black-seal.fountain",
+    "sha256": "8d817c2c9a359095a12eb29c98a70a84b4c2b6cb51edd5263e779075e8b347c4"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

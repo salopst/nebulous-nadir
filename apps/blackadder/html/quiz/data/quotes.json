@@ -1,0 +1,72 @@
+{
+  "quiz_id": "quotes",
+  "title": "Who Said It? Blackadder Putdowns & Quotes",
+  "description": "Identify the characters behind the sharpest wit and dimmest observations in British comedy history.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Who delivered the classic putdown: 'The eyes are open, the mouth moves, but Mr. Brain has long since departed, hasn't he, Percy?'",
+      "options": [
+        "Queenie",
+        "Lord Edmund Blackadder",
+        "Dr. Samuel Johnson",
+        "General Melchett"
+      ],
+      "correct_index": 1,
+      "explanation": "Lord Edmund Blackadder delivered this insult to Lord Percy in Series 2 ('Head').",
+      "series": "s02"
+    },
+    {
+      "id": "q2",
+      "question": "Which character famously declared: 'I have a cunning plan' in almost every single episode?",
+      "options": [
+        "Lord Percy",
+        "Prince George",
+        "Baldrick",
+        "Captain Darling"
+      ],
+      "correct_index": 2,
+      "explanation": "Baldrick's 'cunning plans' grew progressively worse and more turnip-oriented as the centuries progressed.",
+      "series": "all"
+    },
+    {
+      "id": "q3",
+      "question": "Who complained: 'Treat your kite like you treat your woman... get inside her five times a day and take her to heaven and back!'",
+      "options": [
+        "Lord Flashheart",
+        "General Melchett",
+        "Lieutenant George",
+        "The Red Baron"
+      ],
+      "correct_index": 0,
+      "explanation": "Squadron Commander Lord Flashheart dispensed this high-octane advice to the RFC rookies in Series 4.",
+      "series": "s04"
+    },
+    {
+      "id": "q4",
+      "question": "Who boasted: 'To you, it's a potato. To me, it's a potato... but to Sir Walter Raleigh, it's a fine cigar!'",
+      "options": [
+        "Baldrick",
+        "Captain Redbeard Rum",
+        "Lord Blackadder",
+        "Queenie"
+      ],
+      "correct_index": 0,
+      "explanation": "Baldrick got slightly confused about Raleigh's new discoveries brought back from the New World.",
+      "series": "s02"
+    },
+    {
+      "id": "q5",
+      "question": "Which character famously shrieked: 'I want to be loved! I want to be adored! I want to be given a tiny little dog and called Tiddles!'",
+      "options": [
+        "Queen Elizabeth I (Queenie)",
+        "Nursie",
+        "Prince George",
+        "Amy Hardwood"
+      ],
+      "correct_index": 0,
+      "explanation": "Queenie expressed her royal desires in Blackadder II.",
+      "series": "s02"
+    }
+  ]
+}

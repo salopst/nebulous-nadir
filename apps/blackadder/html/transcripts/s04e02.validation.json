@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s04e02-corporal-punishment.fountain",
+    "sha256": "12813669c2199106c7d3740218caa56a1dd0345aba4ae25e3ea4306b384f3f72"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

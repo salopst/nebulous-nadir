@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beer | Blackadder Transcripts</title>
+  <link rel="stylesheet" href="../styles/site.css">
+  <link rel="stylesheet" href="../styles/fountain.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="site-logo" href="../index.html">Blackadder <span>Transcripts</span></a>
+    <nav class="site-links" aria-label="Main navigation">
+      <a href="../index.html">Episodes</a><a href="../characters/characters.html">Characters</a>
+      <a href="../quiz/index.html">Quizzes</a><a href="../search/index.html">Search</a>
+    </nav>
+  </div></header>
+  <main class="container transcript-page">
+    <p><a href="../index.html">← Episode catalogue</a></p>
+    <h1>Beer</h1>
+    <p class="draft-label">Transcript in progress</p>
+
+
+    <article class="script"><p>This episode does not have a Fountain draft yet.</p></article>
+  </main>
+  <script>
+    (() => {
+      const button = document.getElementById('toggle-notes');
+      if (!button) return;
+      button.addEventListener('click', () => {
+        const script = document.querySelector('.script');
+        const visible = script.classList.toggle('show-notes');
+        button.setAttribute('aria-pressed', String(visible));
+        button.textContent = visible ? 'Hide notes' : 'Show notes';
+      });
+    })();
+  </script>
+</body>
+</html>

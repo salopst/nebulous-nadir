@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "special-02-the-cavalier-years.fountain",
+    "sha256": "9c1e3ea94d522ebba150528016f945b035df9ca14ae0957579cebc35de6246e5"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

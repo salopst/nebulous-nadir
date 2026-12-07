@@ -1,0 +1,76 @@
+@font-face {
+  font-family: 'Special Elite';
+  src: url('../fonts/special-elite-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Courier Prime';
+  src: url('../fonts/courier-prime-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Courier Prime';
+  src: url('../fonts/courier-prime-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Courier Prime';
+  src: url('../fonts/courier-prime-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Courier Prime';
+  src: url('../fonts/courier-prime-bold-italic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+.page-break {
+  page-break-before: always;
+  break-before: page;
+  border: none;
+  height: 0;
+  margin: 0;
+}
+
+.dual { display: flex; gap: 2em; }
+.dual > .dialogue { flex: 1; margin-left: 0; }
+.boneyard { display: none; }
+.lyrics { font-style: italic; margin: 0 0 1em 1.6em; }
+.title-page { text-align: center; margin-bottom: 3em; }
+
+/* Screenplay layout: standard 1.5" left margin, 1" elsewhere */
+.screenplay {
+  max-width: 6.5in;
+  margin: 0 auto;
+  padding: 1in 1in 1in 1.5in;
+  box-sizing: border-box;
+}
+
+/* Fountain-conventional indents (in em, scaled to font size) */
+.scene-heading { margin: 2em 0 1em; text-transform: uppercase; font-weight: 700; }
+.action        { margin: 1em 0; }
+.character     { margin: 1em 0 0 2.2em; text-transform: uppercase; }
+.dialogue      { margin: 0 0 1em 1.2em; }
+.parenthetical { margin: 0 0 0 1.6em; font-style: italic; }
+.transition    { margin: 1em 0; text-align: right; text-transform: uppercase; }
+.centered      { text-align: center; margin: 1em 0; }
+
+/* Print: drop the paper texture and shadows, keep the type */
+@media print {
+  body { background: #fff !important; }
+  .screenplay { padding: 0; max-width: none; box-shadow: none; }
+}

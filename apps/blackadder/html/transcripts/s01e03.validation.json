@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s01e03-the-archbishop.fountain",
+    "sha256": "cf8fa9ef0f016f526b17644819fcd186af31d74669eda19f6c7f81f932cb02a9"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

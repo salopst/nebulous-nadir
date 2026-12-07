@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s02e01-bells.fountain",
+    "sha256": "a1be1f47c706c52be495632b7bfbd40084e1a342c3dc6cdbacd211c37fba15f9"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

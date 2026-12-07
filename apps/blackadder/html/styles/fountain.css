@@ -1,0 +1,154 @@
+/*
+styles/fountain.css
+2026-11-29T10:36:12Z
+A generic stylesheet for rendering .fountain files
+
+Modified: 2026-11-29T10:37:00Z
+Added .note styling (hidden by default; revealed when parent .script has .show-notes)
+and box-sizing/responsive guardrails for narrow viewports.
+*/
+
+.script,
+.script * {
+  box-sizing: border-box;
+}
+
+.script {
+  max-width: 72ch;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.scene-heading {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.action {
+  margin: 0.75rem 0;
+}
+
+.character {
+  margin-top: 1.1rem;
+  margin-left: 35%;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.parenthetical {
+  margin-left: 28%;
+  max-width: 28ch;
+}
+
+.dialogue {
+  margin-top: 0.1rem;
+  margin-left: 20%;
+  max-width: 38ch;
+}
+
+.transition {
+  margin: 1.25rem 0;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.note {
+  display: none;
+  margin: 0.75rem 0;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid currentColor;
+  opacity: 0.75;
+  font-style: italic;
+}
+
+.script.show-notes .note {
+  display: block;
+}
+
+.centered {
+  text-align: center;
+}
+
+.lyrics {
+  font-style: italic;
+}
+
+.synopsis,
+.section {
+  margin: 1rem 0;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.dual-dialogue {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0;
+}
+
+.dual-column {
+  min-width: 0;
+}
+
+.boneyard {
+  margin: 1rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid currentColor;
+}
+
+.boneyard summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.boneyard pre {
+  overflow-x: auto;
+  white-space: pre-wrap;
+  font: inherit;
+}
+
+.page-break {
+  margin: 2rem 0;
+  border: 0;
+  border-top: 1px dashed currentColor;
+}
+
+.transcript-formats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.transcript-formats button {
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .character,
+  .parenthetical,
+  .dialogue {
+    margin-left: 0;
+    max-width: none;
+  }
+
+  .character {
+    margin-top: 1rem;
+  }
+
+  .parenthetical {
+    padding-left: 1rem;
+  }
+
+  .dual-dialogue {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}

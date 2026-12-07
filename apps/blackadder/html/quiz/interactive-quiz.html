@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="broadsheet">
+  <title>The Blackadder Inquisition — Interactive Dynasty Quiz</title>
+  <link rel="stylesheet" href="../styles/site.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500..800;1,400..700&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/interactive-quiz.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="site-logo" href="../index.html">Blackadder <span>Transcripts</span></a>
+    <nav class="site-links" aria-label="Main navigation"><a href="../index.html">Episodes</a><a href="index.html">Quiz hub</a><a href="../characters/characters.html">Characters</a><a href="../search/index.html">Search</a></nav>
+  </div></header>
+  <div class="page-grid" id="app-root" data-era="all">
+    <header>
+      <div class="masthead-line">
+        <span class="label-caps masthead-desk">Royal Dynasty Examination Desk · Vol. I–IV</span>
+        <span class="label-caps masthead-date">1485 – 1917 · Complete BBC Archive</span>
+      </div>
+      <div class="masthead">
+        <div class="masthead-copy">
+          <h1>The Complete Blackadder Inquisition</h1>
+          <p class="lede">
+            A rigorously unsentimental examination of royal treachery, Elizabethan courtly peril, Regency sock-larceny, and trench-warfare despair across the four chronicles.
+          </p>
+        </div>
+        <div class="masthead-emblem">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="24" cy="24" r="20"/>
+            <path d="M16 32c2-7 5-14 8-14s6 7 8 14"/>
+            <path d="M24 10v8M19 13h10"/>
+            <circle cx="24" cy="26" r="2.5" fill="currentColor"/>
+          </svg>
+          <span class="emblem-caption">Certified by the Melchett &amp; Darling Board of Cunning</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- VIEW 1: DASHBOARD & TOPIC SELECTION -->
+    <main id="dashboard-view">
+      <!-- Persistent Career Ledger -->
+      <section aria-label="Career examination statistics">
+        <div class="columns">
+          <div>
+            <span class="label-caps stat-label">Sittings Completed</span>
+            <div class="stat-value" id="stat-sittings">0</div>
+            <div class="stat-sub" id="stat-sittings-sub">Fresh parchment</div>
+          </div>
+          <div>
+            <span class="label-caps stat-label">Lifetime Accuracy</span>
+            <div class="stat-value" id="stat-accuracy">—</div>
+            <div class="stat-sub" id="stat-correct-total">0 of 0 answered</div>
+          </div>
+          <div>
+            <span class="label-caps stat-label">Highest Standing</span>
+            <div class="stat-value" id="stat-rank">Untested</div>
+            <div class="stat-sub" id="stat-best-score">Complete a sitting</div>
+          </div>
+          <div>
+            <span class="label-caps stat-label">Archive Coverage</span>
+            <div class="stat-value" id="stat-coverage">0 / 36</div>
+            <div class="stat-sub">Unique questions solved</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 1: Season Filter Tabs -->
+      <section class="section-open section-spaced">
+        <div class="section-header-row">
+          <div>
+            <span class="label-caps section-label">I. Historical Period</span>
+            <h2>Select Dynasty Era</h2>
+          </div>
+          <span class="tag" id="active-era-note">All Four Series (1485–1917)</span>
+        </div>
+
+        <div class="era-tabs" role="group" aria-label="Filter questions by Blackadder series">
+          <button type="button" class="era-tab" data-era="all" id="tab-all" aria-pressed="true" data-action="selectEra" data-value="all">
+            <span class="era-tab-kicker">All Eras</span>
+            <span class="era-tab-title">The Whole Dynasty</span>
+            <span class="era-tab-meta">36 questions · 1485–1917</span>
+          </button>
+          <button type="button" class="era-tab" data-era="s1" id="tab-s1" aria-pressed="false" data-action="selectEra" data-value="s1">
+            <span class="era-tab-kicker">Series 1 · Red</span>
+            <span class="era-tab-title">Middle Ages</span>
+            <span class="era-tab-meta">9 questions · 1485</span>
+          </button>
+          <button type="button" class="era-tab" data-era="s2" id="tab-s2" aria-pressed="false" data-action="selectEra" data-value="s2">
+            <span class="era-tab-kicker">Series 2 · Green</span>
+            <span class="era-tab-title">Elizabethan</span>
+            <span class="era-tab-meta">9 questions · 1558–1603</span>
+          </button>
+          <button type="button" class="era-tab" data-era="s3" id="tab-s3" aria-pressed="false" data-action="selectEra" data-value="s3">
+            <span class="era-tab-kicker">Series 3 · Blue</span>
+            <span class="era-tab-title">Regency</span>
+            <span class="era-tab-meta">9 questions · Late 18th–19th c.</span>
+          </button>
+          <button type="button" class="era-tab" data-era="s4" id="tab-s4" aria-pressed="false" data-action="selectEra" data-value="s4">
+            <span class="era-tab-kicker">Series 4 · Ochre</span>
+            <span class="era-tab-title">Great War</span>
+            <span class="era-tab-meta">9 questions · 1917</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Step 2: Category Filters -->
+      <section class="section-open">
+        <div class="section-header-row">
+          <div>
+            <span class="label-caps section-label">II. Paper Discipline</span>
+            <h2>Choose Examination Topic</h2>
+          </div>
+          <span class="tag" id="pool-summary-tag">36 Questions Available</span>
+        </div>
+
+        <div class="category-grid" role="group" aria-label="Filter questions by category">
+          <button type="button" class="cat-btn" id="cat-all" aria-pressed="true" data-action="selectCategory" data-value="all">
+            <div class="cat-head">
+              <span class="cat-title">General Paper</span>
+              <span class="cat-count" id="count-cat-all">36 Qs</span>
+            </div>
+            <span class="cat-desc">A complete cross-examination drawing from characters, insults, and historical lore.</span>
+          </button>
+          <button type="button" class="cat-btn" id="cat-dramatis" aria-pressed="false" data-action="selectCategory" data-value="dramatis">
+            <div class="cat-head">
+              <span class="cat-title">Dramatis Personae</span>
+              <span class="cat-count" id="count-cat-dramatis">12 Qs</span>
+            </div>
+            <span class="cat-desc">Character knowledge, bloodlines, disguises, and recurring cast incarnations.</span>
+          </button>
+          <button type="button" class="cat-btn" id="cat-quotes" aria-pressed="false" data-action="selectCategory" data-value="quotes">
+            <div class="cat-head">
+              <span class="cat-title">Who Said It?</span>
+              <span class="cat-count" id="count-cat-quotes">12 Qs</span>
+            </div>
+            <span class="cat-desc">Memorable quotes, cutting putdowns, royal threats, and immortal bluster.</span>
+          </button>
+          <button type="button" class="cat-btn" id="cat-lore" aria-pressed="false" data-action="selectCategory" data-value="lore">
+            <div class="cat-head">
+              <span class="cat-title">World &amp; Historical Lore</span>
+              <span class="cat-count" id="count-cat-lore">12 Qs</span>
+            </div>
+            <span class="cat-desc">Rotten boroughs, cunning plans, trench recipes, anachronisms, and BBC production lore.</span>
+          </button>
+        </div>
+
+        <!-- Step 3: Session Controls -->
+        <div class="setup-bar">
+          <div class="setup-fields">
+            <div class="field-group">
+              <label class="field-label" for="select-length">Questions in Sitting</label>
+              <select id="select-length" data-change-action="updateSetupPreview">
+                <option value="6">6 Questions (Brief Skirmish)</option>
+                <option value="12" selected>12 Questions (Standard Dossier)</option>
+                <option value="all">All Matching Questions</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="select-order">Question Order</label>
+              <select id="select-order" data-change-action="updateSetupPreview">
+                <option value="shuffled" selected>Shuffled (Unpredictable)</option>
+                <option value="chronological">Chronological (1485 → 1917)</option>
+              </select>
+            </div>
+          </div>
+          <div class="setup-actions">
+            <span class="matching-readout" id="setup-readout">12 of 36 matching questions queued</span>
+            <button type="button" class="btn-primary" id="btn-start-quiz" data-action="startQuiz">
+              Commence Examination
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Series Reference Dossier -->
+      <section class="section-open section-spaced">
+        <div class="section-header-row">
+          <div>
+            <span class="label-caps section-label">III. Chronological Almanac</span>
+            <h2>The Four Series at a Glance</h2>
+          </div>
+          <button type="button" class="btn-ghost" id="btn-reset-ledger" data-action="handleResetLedger">
+            Clear Career Ledger
+          </button>
+        </div>
+
+        <div class="dossier-grid" id="era-almanac-grid">
+          <article class="era-brief" data-era="s1">
+            <div class="era-brief-head">
+              <h3 class="era-brief-title">The Black Adder</h3>
+              <span class="era-brief-years">1983 · 1485</span>
+            </div>
+            <p class="era-brief-desc">Richard IV reigns after Bosworth. Prince Edmund is dim and cowardly; squire Baldrick is the brains.</p>
+            <div class="era-brief-progress" id="mastery-s1">0 / 9 Solved</div>
+          </article>
+          <article class="era-brief" data-era="s2">
+            <div class="era-brief-head">
+              <h3 class="era-brief-title">Blackadder II</h3>
+              <span class="era-brief-years">1986 · Elizabethan</span>
+            </div>
+            <p class="era-brief-desc">Ben Elton joins Richard Curtis. Lord Edmund turns sharp and cunning; Queenie and Melchett scheme.</p>
+            <div class="era-brief-progress" id="mastery-s2">0 / 9 Solved</div>
+          </article>
+          <article class="era-brief" data-era="s3">
+            <div class="era-brief-head">
+              <h3 class="era-brief-title">Blackadder the Third</h3>
+              <span class="era-brief-years">1987 · Regency</span>
+            </div>
+            <p class="era-brief-desc">Butler Mr. E. Blackadder manages the foppish Prince Regent while stealing his socks and dodging Wellington.</p>
+            <div class="era-brief-progress" id="mastery-s3">0 / 9 Solved</div>
+          </article>
+          <article class="era-brief" data-era="s4">
+            <div class="era-brief-head">
+              <h3 class="era-brief-title">Blackadder Goes Forth</h3>
+              <span class="era-brief-years">1989 · 1917</span>
+            </div>
+            <p class="era-brief-desc">Captain Blackadder schemes to avoid going over the top under General Melchett and Captain Darling.</p>
+            <div class="era-brief-progress" id="mastery-s4">0 / 9 Solved</div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- VIEW 2: ACTIVE QUIZ ENGINE -->
+    <section id="quiz-view" class="quiz-workspace hidden" aria-label="Active quiz session">
+      <div class="quiz-topbar">
+        <div>
+          <span class="label-caps section-label" id="quiz-desk-label">Active Examination</span>
+          <h2 id="quiz-topic-heading">The Whole Dynasty · General Paper</h2>
+        </div>
+        <button type="button" class="btn-secondary" data-action="abandonQuiz">
+          Return to Desk
+        </button>
+      </div>
+
+      <div class="quiz-telemetry" aria-live="polite">
+        <div>
+          <span class="label-caps stat-label">Progress</span>
+          <div class="telemetry-val" id="q-progress">1 / 12</div>
+        </div>
+        <div>
+          <span class="label-caps stat-label">Score</span>
+          <div class="telemetry-val" id="q-score">0 pts</div>
+        </div>
+        <div>
+          <span class="label-caps stat-label">Streak</span>
+          <div class="telemetry-val" id="q-streak">0</div>
+        </div>
+        <div>
+          <span class="label-caps stat-label">Elapsed</span>
+          <div class="telemetry-val" id="q-timer">00:00</div>
+        </div>
+      </div>
+
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="q-progress-bar"></div>
+      </div>
+
+      <article class="question-stage" id="question-stage" data-era="all">
+        <div class="question-meta">
+          <span class="era-tag" id="q-era-badge">Series 2 · Elizabethan</span>
+          <span class="tag" id="q-cat-badge">Who Said It?</span>
+        </div>
+
+        <div id="q-quote-box" class="quote-callout hidden"></div>
+        <h3 class="question-prompt" id="q-prompt">Question prompt renders here.</h3>
+
+        <div class="options-grid" id="q-options" role="group" aria-label="Answer choices"></div>
+
+        <div id="q-feedback" class="feedback-panel hidden" aria-live="polite">
+          <div class="feedback-header">
+            <span class="feedback-verdict" id="feedback-verdict">Verdict</span>
+            <span class="feedback-citation" id="feedback-citation">Source</span>
+          </div>
+          <p class="feedback-explanation" id="feedback-explanation"></p>
+          <div class="feedback-actions">
+            <span class="kbd-hint">Keys 1–4 to answer · Enter to proceed</span>
+            <button type="button" class="btn-primary" id="btn-next-question" data-action="nextQuestion">
+              Next Dispatch →
+            </button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- VIEW 3: FINAL SUMMARY & RANK EVALUATION -->
+    <section id="summary-view" class="summary-workspace hidden" aria-label="Examination summary">
+      <div class="quiz-topbar">
+        <div>
+          <span class="label-caps section-label">Final Dispatch</span>
+          <h2>Examination Verdict &amp; Dossier</h2>
+        </div>
+        <button type="button" class="btn-secondary" data-action="returnToDashboard">
+          Return to Desk
+        </button>
+      </div>
+
+      <div class="rank-proclamation">
+        <div>
+          <span class="label-caps rank-kicker">Official Standing Awarded</span>
+          <h2 class="rank-title" id="sum-rank-title">Lord Blackadder Mastermind</h2>
+          <p class="rank-verdict" id="sum-rank-verdict">Verdict prose.</p>
+        </div>
+        <div class="rank-seal">
+          <span class="rank-seal-pct" id="sum-seal-pct">100%</span>
+          <span class="rank-seal-lbl">Accuracy</span>
+        </div>
+      </div>
+
+      <div class="columns">
+        <div>
+          <span class="label-caps stat-label">Final Score</span>
+          <div class="stat-value" id="sum-score">12 / 12</div>
+          <div class="stat-sub">Correct answers</div>
+        </div>
+        <div>
+          <span class="label-caps stat-label">Sitting Duration</span>
+          <div class="stat-value" id="sum-time">01:24</div>
+          <div class="stat-sub" id="sum-pace">7.0s per question</div>
+        </div>
+        <div>
+          <span class="label-caps stat-label">Peak Streak</span>
+          <div class="stat-value" id="sum-streak">6</div>
+          <div class="stat-sub">Consecutive hits</div>
+        </div>
+        <div>
+          <span class="label-caps stat-label">Rank Tier</span>
+          <div class="stat-value" id="sum-tier">Tier VI</div>
+          <div class="stat-sub">Of 6 dynasty ranks</div>
+        </div>
+      </div>
+
+      <div class="setup-bar">
+        <div class="setup-actions">
+          <button type="button" class="btn-primary" data-action="retakeSameSetup">
+            Sit Another Examination
+          </button>
+          <button type="button" class="btn-secondary hidden" id="btn-retry-missed" data-action="retryMissedQuestions">
+            Review Missed Only
+          </button>
+          <button type="button" class="btn-secondary" data-action="exportSummaryCsv">
+            Export Dossier (CSV)
+          </button>
+        </div>
+        <button type="button" class="btn-ghost" data-action="returnToDashboard">
+          Change Era or Topic
+        </button>
+      </div>
+
+      <!-- Breakdown Table -->
+      <section class="section-open">
+        <span class="label-caps section-label">Performance Breakdown</span>
+        <h3 class="accuracy-heading">Accuracy by Series &amp; Discipline</h3>
+        <div class="broadsheet-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Segment</th>
+                <th class="num-col">Correct</th>
+                <th class="num-col">Asked</th>
+                <th class="num-col">Accuracy</th>
+                <th>Bar</th>
+              </tr>
+            </thead>
+            <tbody id="sum-breakdown-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Full Transcript Review -->
+      <section class="section-open">
+        <div class="review-controls">
+          <div>
+            <span class="label-caps section-label">Question-by-Question Ledger</span>
+            <h3>Annotated Answer Transcript</h3>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="review-filter">Filter Transcript</label>
+            <select id="review-filter" data-change-action="renderTranscriptReview">
+              <option value="all">All Questions</option>
+              <option value="missed">Missed Questions Only</option>
+            </select>
+          </div>
+        </div>
+        <div class="review-list" id="sum-review-list"></div>
+      </section>
+    </section>
+
+    <footer class="colophon">
+      <span>Sources: Wikipedia (“Blackadder”, “List of Blackadder characters”) &amp; These transcripts</span>
+      <span>JSON Question Engine · 36 Verified Entries · Self-Contained Archive</span>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script src="../scripts/interactive-quiz.js" defer></script>
+</body>
+</html>

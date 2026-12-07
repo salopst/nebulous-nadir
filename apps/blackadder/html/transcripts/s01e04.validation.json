@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s01e04-the-queen-of-spains-beard.fountain",
+    "sha256": "4ca1bf92f16526e12377359d381fe19f16a7e24e3b561f36ae2d6fee835d9c8a"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

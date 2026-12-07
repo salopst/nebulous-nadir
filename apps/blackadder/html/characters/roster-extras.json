@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Bob (Kate)",
+    "series": "s02",
+    "era": "elizabethan",
+    "period": "Elizabethan",
+    "role": [
+      "Disguised servant",
+      "Manservant"
+    ],
+    "nickname": "Bob",
+    "actor": "Gabrielle Glaister",
+    "image": "../images/s02-bob-and-lord-percy.png",
+    "draft": false,
+    "summary": "Kate disguises herself as a boy named Bob to find work in London and becomes Blackadder’s manservant. Her engagement to him lasts only until Flashheart arrives."
+  },
+  {
+    "name": "Lord & Lady Whiteadder",
+    "series": "s02",
+    "era": "elizabethan",
+    "period": "Elizabethan",
+    "role": [
+      "Puritan relatives",
+      "Heirs"
+    ],
+    "nickname": "The Whiteadders",
+    "actor": "Miriam Margolyes and Daniel Thorndike",
+    "image": "../assets/ba-2.png",
+    "draft": false,
+    "summary": "Blackadder’s fanatical Puritan aunt and uncle visit to discuss his inheritance. Their dinner collides with a drinking contest, a phallic turnip, and a very drunk Percy."
+  },
+  {
+    "name": "King Richard III",
+    "series": "s01",
+    "era": "medieval",
+    "period": "Late Middle Ages",
+    "role": [
+      "King",
+      "Uncle"
+    ],
+    "nickname": "Richard",
+    "actor": "Peter Cook",
+    "image": "../assets/ba-1.png",
+    "draft": false,
+    "summary": "A kind, thoughtful uncle in this comic retelling of the Wars of the Roses. Edmund accidentally kills him at Bosworth, and the former king returns as a ghost."
+  },
+  {
+    "name": "King Richard IV",
+    "series": "s01",
+    "era": "medieval",
+    "period": "Late Middle Ages",
+    "role": [
+      "King",
+      "Father"
+    ],
+    "nickname": "Richard",
+    "actor": "Brian Blessed",
+    "image": "../assets/ba-1.png",
+    "draft": false,
+    "summary": "Edmund and Harry’s bellowing, hot-tempered father. He slowly warms to Edmund before sharing the court’s poisoned wine."
+  },
+  {
+    "name": "Prince Harry",
+    "series": "s01",
+    "era": "medieval",
+    "period": "Late Middle Ages",
+    "role": [
+      "Prince of Wales",
+      "Heir"
+    ],
+    "nickname": "Harry",
+    "actor": "Robert East",
+    "image": "../assets/ba-1.png",
+    "draft": false,
+    "summary": "Edmund’s favoured elder brother, Prince of Wales, whose many titles include Chief Lunatic of the Duchy of Gloucester and Harbinger of the Doomed Rat."
+  },
+  {
+    "name": "The Spanish Infanta",
+    "series": "s01",
+    "era": "medieval",
+    "period": "Late Middle Ages",
+    "role": [
+      "Princess",
+      "Fiancée"
+    ],
+    "nickname": "Maria Escalosa",
+    "actor": "Miriam Margolyes",
+    "image": "../assets/ba-1.png",
+    "draft": false,
+    "summary": "Maria Escalosa is briefly engaged to Edmund. He expects a ravishing royal princess; his mental picture does not survive their meeting."
+  },
+  {
+    "name": "Lord Byron",
+    "series": "s03",
+    "era": "regency",
+    "period": "Regency",
+    "role": [
+      "Poet",
+      "Guest"
+    ],
+    "nickname": "Byron",
+    "actor": "Steve Steen",
+    "image": "../assets/ba-3.png",
+    "draft": false,
+    "summary": "A Romantic poet at Mrs. Miggins’ literary salon. The episode places him alongside Shelley and Coleridge despite the historical timeline."
+  },
+  {
+    "name": "The Scarlet Pimpernel",
+    "series": "s03",
+    "era": "regency",
+    "period": "Regency",
+    "role": [
+      "Disguise",
+      "Rescue identity"
+    ],
+    "nickname": "The Scarlet Pimpernel",
+    "actor": "Tim McInnerny and Nigel Planer",
+    "image": "../images/s03-comte-de-frou-frou.png",
+    "draft": false,
+    "summary": "A shared heroic identity used by Lord Topper and Lord Smedley. Blackadder’s rescue mission in France brings their escapades to an abrupt end."
+  },
+  {
+    "name": "General Melchett",
+    "series": "s04",
+    "era": "ww1",
+    "period": "First World War",
+    "role": [
+      "General",
+      "Commanding officer"
+    ],
+    "nickname": "Melchett",
+    "actor": "Stephen Fry",
+    "image": "../images/s04-melchett.png",
+    "draft": false,
+    "summary": "General Sir Anthony Cecil Hogmanay Melchett is loud, childish, and pompous. He remains cheerfully detached from the realities of trench warfare."
+  },
+  {
+    "name": "Captain Darling",
+    "series": "s04",
+    "era": "ww1",
+    "period": "First World War",
+    "role": [
+      "Staff officer",
+      "Adjutant"
+    ],
+    "nickname": "Darling",
+    "actor": "Tim McInnerny",
+    "image": "../images/s04-captain-darling.png",
+    "draft": false,
+    "summary": "Blackadder’s intellectual peer and rival, serving as Melchett’s sycophantic adjutant safely away from the front."
+  },
+  {
+    "name": "Bob Parkhurst",
+    "series": "s04",
+    "era": "ww1",
+    "period": "First World War",
+    "role": [
+      "Driver",
+      "Impersonator"
+    ],
+    "nickname": "Bob",
+    "actor": "Gabrielle Glaister",
+    "image": "../images/s04-bob.png",
+    "draft": false,
+    "summary": "Melchett’s driver, a woman posing as a man to see how the war is fought. Blackadder spots the disguise immediately; George does not."
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s03e04-sense-and-senility.fountain",
+    "sha256": "9cd0522a7f453bd8288d84626dba3ddc050a347061133ada6b1463a18fb7b96a"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

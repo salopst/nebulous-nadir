@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s04e04-private-plane.fountain",
+    "sha256": "062eccd4e425cd703285f3fe9bbcddd67f5e0eee589364024fdae28374e8a99b"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

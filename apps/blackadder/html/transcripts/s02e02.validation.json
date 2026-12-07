@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s02e02-head.fountain",
+    "sha256": "f8e50183fef9583690521e5176a29371f2c4fdf91420cde005fbf9059ded6ab5"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

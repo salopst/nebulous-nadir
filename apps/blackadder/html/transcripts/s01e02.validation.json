@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s01e02-born-to-be-king.fountain",
+    "sha256": "107dac22fad5a5c8331655d8eb1a60229eb75b297bf0706e36aba151dbff035d"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

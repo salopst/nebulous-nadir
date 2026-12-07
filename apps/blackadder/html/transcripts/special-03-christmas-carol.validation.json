@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "special-03-blackadders-christmas-carol.fountain",
+    "sha256": "51b0aaf6e2a460eccc4e29402888edfd43090cb43eb0bef2f5f5e5db92b69083"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

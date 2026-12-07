@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s03e01-dish-and-dishonesty.fountain",
+    "sha256": "09435d63901726dcb9742d7bad1f0f188de61485858809ea9dea5e57f297ab6b"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s03e06-duel-and-duality.fountain",
+    "sha256": "999eb3c4e1b5643babce999c70cdaa63ef132f47792b8e5925dbfc1dbdb07251"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s01e01-the-foretelling.fountain",
+    "sha256": "89071670ace7249cee33c38549a2449af5de855bf9b8c2324db9225ed4aa32ca"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s03e02-ink-and-incapability.fountain",
+    "sha256": "7c163b780ed28a971b98e9768e8db42d0c04e255aea12b3cd8e8c45c1e65284c"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}

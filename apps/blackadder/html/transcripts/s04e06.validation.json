@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "s04e06-goodbyeee.fountain",
+    "sha256": "ce447590a79e61268a928b032ad9662d6729e2beb3b2656492b1bc74c46b94a9"
+  },
+  "parser": {
+    "name": "/home/salopst/Projects/fountain-js/dist/index.js",
+    "version": "1.2.4"
+  },
+  "valid": true,
+  "issues": []
+}
