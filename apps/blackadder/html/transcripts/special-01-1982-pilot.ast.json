@@ -142,10 +142,40 @@
       "key": "source",
       "values": [
         {
-          "text": "BBC Television (supported by the shooting-script cover and recording credits)",
+          "text": "BBC Television (supported by shooting-script cover and recording closing credits)",
           "spans": [
             {
-              "text": "BBC Television (supported by the shooting-script cover and recording credits)",
+              "text": "BBC Television (supported by shooting-script cover and recording closing credits)",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "assembled from",
+      "values": [
+        {
+          "text": "archived-originals/online/addic7ed-91001-version-0-en.srt; archived-originals/online/addic7ed-91001-version-4-en.srt; archived-originals/online/springfield-springfield-blackadder-s01e00-2026-12-04.html; archived-originals/special-01-the-black-adder-pilot-whisper-base.srt; archived-originals/online/source-ledger.md",
+          "spans": [
+            {
+              "text": "archived-originals/online/addic7ed-91001-version-0-en.srt; archived-originals/online/addic7ed-91001-version-4-en.srt; archived-originals/online/springfield-springfield-blackadder-s01e00-2026-12-04.html; archived-originals/special-01-the-black-adder-pilot-whisper-base.srt; archived-originals/online/source-ledger.md",
+              "styles": []
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "verified against",
+      "values": [
+        {
+          "text": "S00E01 - The Black Adder (Pilot).mp4 (2026-12-06, human pass)",
+          "spans": [
+            {
+              "text": "S00E01 - The Black Adder (Pilot).mp4 (2026-12-06, human pass)",
               "styles": []
             }
           ],
@@ -157,10 +187,10 @@
       "key": "notes",
       "values": [
         {
-          "text": "UNOFFICIAL SOURCE-ASSEMBLED TRANSCRIPTION\nRecorded 20 June 1982 (shooting-script cover); no original UK broadcast established.\nGold's separate documentary Blackadder: The Lost Pilot was first shown 15 June 2023 at 21:00 and is not the pilot's original broadcast.",
+          "text": "UNOFFICIAL TRANSCRIPTION",
           "spans": [
             {
-              "text": "UNOFFICIAL SOURCE-ASSEMBLED TRANSCRIPTION\nRecorded 20 June 1982 (shooting-script cover); no original UK broadcast established.\nGold's separate documentary Blackadder: The Lost Pilot was first shown 15 June 2023 at 21:00 and is not the pilot's original broadcast.",
+              "text": "UNOFFICIAL TRANSCRIPTION",
               "styles": []
             }
           ],
@@ -169,13 +199,13 @@
       ]
     },
     {
-      "key": "local recording",
+      "key": "status",
       "values": [
         {
-          "text": "special-01-1982-Pilot/S00E01 - The Black Adder (Pilot).mp4",
+          "text": "recording-verified; broadcast date unestablished (unaired 1982 pilot)",
           "spans": [
             {
-              "text": "special-01-1982-Pilot/S00E01 - The Black Adder (Pilot).mp4",
+              "text": "recording-verified; broadcast date unestablished (unaired 1982 pilot)",
               "styles": []
             }
           ],
@@ -184,13 +214,13 @@
       ]
     },
     {
-      "key": "addic7ed srt",
+      "key": "history",
       "values": [
         {
-          "text": "special-01-1982-Pilot/archived-originals/online/addic7ed-91001-version-0-en.srt and special-01-1982-Pilot/archived-originals/online/addic7ed-91001-version-4-en.srt",
+          "text": "special-01-the-black-adder-pilot.history.md",
           "spans": [
             {
-              "text": "special-01-1982-Pilot/archived-originals/online/addic7ed-91001-version-0-en.srt and special-01-1982-Pilot/archived-originals/online/addic7ed-91001-version-4-en.srt",
+              "text": "special-01-the-black-adder-pilot.history.md",
               "styles": []
             }
           ],
@@ -199,13 +229,13 @@
       ]
     },
     {
-      "key": "springfield html",
+      "key": "source ledger",
       "values": [
         {
-          "text": "special-01-1982-Pilot/archived-originals/online/springfield-springfield-blackadder-s01e00-2026-12-04.html",
+          "text": "archived-originals/online/source-ledger.md",
           "spans": [
             {
-              "text": "special-01-1982-Pilot/archived-originals/online/springfield-springfield-blackadder-s01e00-2026-12-04.html",
+              "text": "archived-originals/online/source-ledger.md",
               "styles": []
             }
           ],
@@ -214,28 +244,13 @@
       ]
     },
     {
-      "key": "fresh whisper base srt",
+      "key": "copyright",
       "values": [
         {
-          "text": "special-01-1982-Pilot/archived-originals/special-01-the-black-adder-pilot-whisper-base.srt",
+          "text": "BBC MCMLXXXII",
           "spans": [
             {
-              "text": "special-01-1982-Pilot/archived-originals/special-01-the-black-adder-pilot-whisper-base.srt",
-              "styles": []
-            }
-          ],
-          "notes": []
-        }
-      ]
-    },
-    {
-      "key": "shooting script cover",
-      "values": [
-        {
-          "text": "special-01-1982-Pilot/archived-originals/online/blackadderhall-shooting-script-cover-2007-09-28-wayback.jpg",
-          "spans": [
-            {
-              "text": "special-01-1982-Pilot/archived-originals/online/blackadderhall-shooting-script-cover-2007-09-28-wayback.jpg",
+              "text": "BBC MCMLXXXII",
               "styles": []
             }
           ],
@@ -248,16 +263,16 @@
     {
       "type": "boneyard",
       "content": {
-        "text": "BLACKADDER TRANSCRIPTION SET - SPECIAL 01\nITEM: The Black Adder: Pilot Episode\nSET VERSION: 1.2\nFILE REV: 0.2\nDATE: 4 December 2026\nSTYLE GUIDE: docs/fountain-style-guide.md (version 2.1)\nSTATUS: SOURCE-ASSEMBLED RECORDING-GUIDED; NOT HUMAN-EDITED OR FULLY RECORDING-VERIFIED.",
+        "text": "SET HEADER\nset: Blackadder Transcription Set (Specials)\nfile: 1 of 5\nitem: special-01 - The Black Adder (1982 Pilot)\nset version: 2.4\nfile rev: r3\nrevision date: 2026-12-06\nguide: docs/fountain-style-guide.md",
         "spans": [
           {
-            "text": "BLACKADDER TRANSCRIPTION SET - SPECIAL 01\nITEM: The Black Adder: Pilot Episode\nSET VERSION: 1.2\nFILE REV: 0.2\nDATE: 4 December 2026\nSTYLE GUIDE: docs/fountain-style-guide.md (version 2.1)\nSTATUS: SOURCE-ASSEMBLED RECORDING-GUIDED; NOT HUMAN-EDITED OR FULLY RECORDING-VERIFIED.",
+            "text": "SET HEADER\nset: Blackadder Transcription Set (Specials)\nfile: 1 of 5\nitem: special-01 - The Black Adder (1982 Pilot)\nset version: 2.4\nfile rev: r3\nrevision date: 2026-12-06\nguide: docs/fountain-style-guide.md",
             "styles": []
           }
         ],
         "notes": []
       },
-      "label": "BLACKADDER TRANSCRIPTION SET - SPECIAL 01"
+      "label": "SET HEADER"
     },
     {
       "type": "synopsis",
@@ -275,43 +290,16 @@
     {
       "type": "boneyard",
       "content": {
-        "text": "TRANSCRIPTION NOTES - 4 DECEMBER 2026\n- LOCAL RECORDING AND ASR: The local MP4 is 32:05 with video and audio only and no subtitle stream. Fresh local Whisper base transcription produced 298 timed cues in special-01-1982-Pilot/archived-originals/special-01-the-black-adder-pilot-whisper-base.srt and .json; it is used for comparison, not as sole authority, and retains recognition gaps and name errors.\n- PRODUCTION EVIDENCE: The shooting-script cover records Sunday 20 June 1982, writers Richard Curtis and Rowan Atkinson, director Geoff Posner, executive producer John Howard and production manager Michael Leggo. The cover and recording credits support Geoff Posner as director/producer and Howard Goodall for music. The final copyright wording and year are not reliably legible and are not asserted.\n- DIALOGUE SOURCES: Addic7ed versions 0 and 4 provide complete timed English dialogue from the warriors' return through the final scenes; they are user-contributed, have no speaker names and have no guaranteed production review. Springfield provides a complete scene/dialogue scaffold with action context, but contains HTML/entity and character-encoding artefacts. Wording is compared across these sources and ASR rather than copied blindly.\n- BLACKADDER HALL: The pilot page supplies plot and opening-text guidance only. Its reported production association with John Lloyd and content credited to Mad Gerald and other fans do not themselves validate any reading; individual claims require recording or stronger documentary support.\n- BROADCAST: No original UK transmission of the 1982 pilot has been established. Gold's Blackadder: The Lost Pilot documentary, first shown 15 June 2023 at 21:00, is a separate programme and is not the pilot's original broadcast.\n- ACTION: No mechanism or off-screen outcome is inferred for the final accident.\n- CAST CROSS-CHECK: The Dramatis Personae reference identifications for Henry (Philip Fox), Percy (Alex Norton), McAngus (Alexei Sayle) and Jesuit (Patrick Godfrey) differ from the recording-OCR closing credits, which respectively name Robert Bathurst, Tim McInnerny, Alex Norton and Oengus Macnamara. This discrepancy is unresolved; neither set of attributions is silently rewritten.\n- UNRESOLVED: The reading or vocalisation of \"Open!\"; the JESUIT speaker assignment; the archaic \"thy\" reading; the written spelling \"Hairy-wairy\"; brief reaction speakers; the complete wording of McAngus's final remark; and the final copyright wording/year remain unresolved or not independently recording-confirmed. Inline variants retain the supporting evidence and qualifications.",
+        "text": "DRAMATIS PERSONAE\nEDMUND: Prince Edmund, Duke of York (Rowan Atkinson)\nKING: The King (John Savident)\nQUEEN: The Queen (Elspet Gray)\nHENRY: Prince Henry (Robert Bathurst)\nPERCY: Percy (Tim McInnerny)\nPERCY (O.S.): Percy, off-screen (Tim McInnerny)\nBALDRICK: Baldrick (Philip Fox)\nBALDRICK (O.S.): Baldrick, off-screen (Philip Fox)\nBALDRICK AND PERCY: Baldrick and Percy speaking together (Philip Fox and Tim McInnerny)\nMCANGUS: Lord Dougal McAngus (Alex Norton)\nRUDKIN: Rudkin (Simon Gipps-Kent)\nJESUIT: Jesuit (Oengus Macnamara)",
         "spans": [
           {
-            "text": "TRANSCRIPTION NOTES - 4 DECEMBER 2026\n- LOCAL RECORDING AND ASR: The local MP4 is 32:05 with video and audio only and no subtitle stream. Fresh local Whisper base transcription produced 298 timed cues in special-01-1982-Pilot/archived-originals/special-01-the-black-adder-pilot-whisper-base.srt and .json; it is used for comparison, not as sole authority, and retains recognition gaps and name errors.\n- PRODUCTION EVIDENCE: The shooting-script cover records Sunday 20 June 1982, writers Richard Curtis and Rowan Atkinson, director Geoff Posner, executive producer John Howard and production manager Michael Leggo. The cover and recording credits support Geoff Posner as director/producer and Howard Goodall for music. The final copyright wording and year are not reliably legible and are not asserted.\n- DIALOGUE SOURCES: Addic7ed versions 0 and 4 provide complete timed English dialogue from the warriors' return through the final scenes; they are user-contributed, have no speaker names and have no guaranteed production review. Springfield provides a complete scene/dialogue scaffold with action context, but contains HTML/entity and character-encoding artefacts. Wording is compared across these sources and ASR rather than copied blindly.\n- BLACKADDER HALL: The pilot page supplies plot and opening-text guidance only. Its reported production association with John Lloyd and content credited to Mad Gerald and other fans do not themselves validate any reading; individual claims require recording or stronger documentary support.\n- BROADCAST: No original UK transmission of the 1982 pilot has been established. Gold's Blackadder: The Lost Pilot documentary, first shown 15 June 2023 at 21:00, is a separate programme and is not the pilot's original broadcast.\n- ACTION: No mechanism or off-screen outcome is inferred for the final accident.\n- CAST CROSS-CHECK: The Dramatis Personae reference identifications for Henry (Philip Fox), Percy (Alex Norton), McAngus (Alexei Sayle) and Jesuit (Patrick Godfrey) differ from the recording-OCR closing credits, which respectively name Robert Bathurst, Tim McInnerny, Alex Norton and Oengus Macnamara. This discrepancy is unresolved; neither set of attributions is silently rewritten.\n- UNRESOLVED: The reading or vocalisation of \"Open!\"; the JESUIT speaker assignment; the archaic \"thy\" reading; the written spelling \"Hairy-wairy\"; brief reaction speakers; the complete wording of McAngus's final remark; and the final copyright wording/year remain unresolved or not independently recording-confirmed. Inline variants retain the supporting evidence and qualifications.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      },
-      "label": "TRANSCRIPTION NOTES - 4 DECEMBER 2026"
-    },
-    {
-      "type": "boneyard",
-      "content": {
-        "text": "DRAMATIS PERSONAE\nBase speaking cues are indexed below. Henry and Baldrick are distinct roles. INFANTA is a supplied cast-reference entry and has no speaking cue in this assembled pilot body.\n\nKING: The King (John Savident)\nQUEEN: The Queen (Elspet Gray)\nHENRY: Prince Henry (Philip Fox)\nEDMUND: Prince Edmund, Duke of York (Rowan Atkinson)\nPERCY: Percy (Alex Norton)\nBALDRICK: Baldrick (Philip Fox; distinct role from Henry)\nMCANGUS: Lord Dougal McAngus (Alexei Sayle)\nRUDKIN: Rudkin (Simon Gipps-Kent)\nJESUIT: Jesuit (Patrick Godfrey)\nReference-only cast entry: INFANTA (Salo Gardner); no speaking cue in this draft.",
-        "spans": [
-          {
-            "text": "DRAMATIS PERSONAE\nBase speaking cues are indexed below. Henry and Baldrick are distinct roles. INFANTA is a supplied cast-reference entry and has no speaking cue in this assembled pilot body.\n\nKING: The King (John Savident)\nQUEEN: The Queen (Elspet Gray)\nHENRY: Prince Henry (Philip Fox)\nEDMUND: Prince Edmund, Duke of York (Rowan Atkinson)\nPERCY: Percy (Alex Norton)\nBALDRICK: Baldrick (Philip Fox; distinct role from Henry)\nMCANGUS: Lord Dougal McAngus (Alexei Sayle)\nRUDKIN: Rudkin (Simon Gipps-Kent)\nJESUIT: Jesuit (Patrick Godfrey)\nReference-only cast entry: INFANTA (Salo Gardner); no speaking cue in this draft.",
+            "text": "DRAMATIS PERSONAE\nEDMUND: Prince Edmund, Duke of York (Rowan Atkinson)\nKING: The King (John Savident)\nQUEEN: The Queen (Elspet Gray)\nHENRY: Prince Henry (Robert Bathurst)\nPERCY: Percy (Tim McInnerny)\nPERCY (O.S.): Percy, off-screen (Tim McInnerny)\nBALDRICK: Baldrick (Philip Fox)\nBALDRICK (O.S.): Baldrick, off-screen (Philip Fox)\nBALDRICK AND PERCY: Baldrick and Percy speaking together (Philip Fox and Tim McInnerny)\nMCANGUS: Lord Dougal McAngus (Alex Norton)\nRUDKIN: Rudkin (Simon Gipps-Kent)\nJESUIT: Jesuit (Oengus Macnamara)",
             "styles": []
           }
         ],
         "notes": []
       },
       "label": "DRAMATIS PERSONAE"
-    },
-    {
-      "type": "scene_heading",
-      "content": {
-        "text": "SCENE 1 - ROYAL COURT",
-        "spans": [
-          {
-            "text": "SCENE 1 - ROYAL COURT",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
     },
     {
       "type": "action",
@@ -342,10 +330,10 @@
     {
       "type": "centered",
       "content": {
-        "text": "It is Europe, 400 years ago. In Spain, war rages, as Christians from every land fight off the threatening terror of Turkish invasion.",
+        "text": "It is Europe, 400 years ago.\nIn Spain, War rages, as\nChristians from every land\nfight off the threatening\nterror of Turkish Invasion.\nThe French... are in uneasy\npeace. But in England, under\nthe tutelage of a powerful\nKing, the Ship of State ploughs\na steady course, as the Court\nawaits the Queen's Birthday\nand the return of a Scottish\nHero from the war...",
         "spans": [
           {
-            "text": "It is Europe, 400 years ago. In Spain, war rages, as Christians from every land fight off the threatening terror of Turkish invasion.",
+            "text": "It is Europe, 400 years ago.\nIn Spain, War rages, as\nChristians from every land\nfight off the threatening\nterror of Turkish Invasion.\nThe French... are in uneasy\npeace. But in England, under\nthe tutelage of a powerful\nKing, the Ship of State ploughs\na steady course, as the Court\nawaits the Queen's Birthday\nand the return of a Scottish\nHero from the war...",
             "styles": []
           }
         ],
@@ -353,12 +341,12 @@
       }
     },
     {
-      "type": "centered",
+      "type": "scene_heading",
       "content": {
-        "text": "The French... are in uneasy peace.",
+        "text": "SCENE 1 - INT. A DRAWING ROOM - ROYAL COURT - DAY",
         "spans": [
           {
-            "text": "The French... are in uneasy peace.",
+            "text": "SCENE 1 - INT. A DRAWING ROOM - ROYAL COURT - DAY",
             "styles": []
           }
         ],
@@ -366,31 +354,17 @@
       }
     },
     {
-      "type": "centered",
+      "type": "action",
       "content": {
-        "text": "But in England, under the tutelage of a powerful King, the Ship of State ploughs a steady course as the Court awaits the Queen's birthday and the return of a Scottish hero from the war...",
+        "text": "ZOOM OUT FROM AN APPLE TO A PRINCE, PAINTING, AND A KING AT HIS DESK. THE QUEEN ATTENDS TO HER NEEDLEPOINT.",
         "spans": [
           {
-            "text": "But in England, under the tutelage of a powerful King, the Ship of State ploughs a steady course as the Court awaits the Queen's birthday and the return of a Scottish hero from the war...",
+            "text": "ZOOM OUT FROM AN APPLE TO A PRINCE, PAINTING, AND A KING AT HIS DESK. THE QUEEN ATTENDS TO HER NEEDLEPOINT.",
             "styles": []
           }
         ],
         "notes": []
       }
-    },
-    {
-      "type": "note",
-      "content": {
-        "text": "VARIANT 1 - 4 December 2026: Recording OCR supports the title and scroll fragments; Blackadder Hall and Blackadder Quotes corroborate the full opening wording. The on-screen scroll is rendered as cards, not spoken narration.",
-        "spans": [
-          {
-            "text": "VARIANT 1 - 4 December 2026: Recording OCR supports the title and scroll fragments; Blackadder Hall and Blackadder Quotes corroborate the full opening wording. The on-screen scroll is rendered as cards, not spoken narration.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      },
-      "standalone": true
     },
     {
       "type": "character",
@@ -434,10 +408,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Those Spaniards are just warmongers, aren't they?",
+        "text": "Those Spanish are just warmongers, aren't they?",
         "spans": [
           {
-            "text": "Those Spaniards are just warmongers, aren't they?",
+            "text": "Those Spanish are just warmongers, aren't they?",
             "styles": []
           }
         ],
@@ -486,10 +460,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Problems, problems, hey Father?",
+        "text": "Problems, problems, hey, Father?",
         "spans": [
           {
-            "text": "Problems, problems, hey Father?",
+            "text": "Problems, problems, hey, Father?",
             "styles": []
           }
         ],
@@ -497,25 +471,12 @@
       }
     },
     {
-      "type": "character",
+      "type": "action",
       "content": {
-        "text": "KING",
+        "text": "KING EXITS THE DRAWING ROOM.",
         "spans": [
           {
-            "text": "KING",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "Where is young Edmund?",
-        "spans": [
-          {
-            "text": "Where is young Edmund?",
+            "text": "KING EXITS THE DRAWING ROOM.",
             "styles": []
           }
         ],
@@ -538,62 +499,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "He's organising the entertainment for the party tonight. He seemed to do it so well last year.",
+        "text": "Where's young Edmund?",
         "spans": [
           {
-            "text": "He's organising the entertainment for the party tonight. He seemed to do it so well last year.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "character",
-      "content": {
-        "text": "KING",
-        "spans": [
-          {
-            "text": "KING",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "Ah good, that should keep him out of mischief for a while. I never know what that boy gets up to.",
-        "spans": [
-          {
-            "text": "Ah good, that should keep him out of mischief for a while. I never know what that boy gets up to.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "character",
-      "content": {
-        "text": "QUEEN",
-        "spans": [
-          {
-            "text": "QUEEN",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "I do hope we get the morris dancers again this year. I must say I love them.",
-        "spans": [
-          {
-            "text": "I do hope we get the morris dancers again this year. I must say I love them.",
+            "text": "Where's young Edmund?",
             "styles": []
           }
         ],
@@ -616,10 +525,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Don't you find them a little boisterous?",
+        "text": "He's organising the entertainment for the party tonight. He seemed to do it so well last year.",
         "spans": [
           {
-            "text": "Don't you find them a little boisterous?",
+            "text": "He's organising the entertainment for the party tonight. He seemed to do it so well last year.",
             "styles": []
           }
         ],
@@ -642,10 +551,101 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh no, no I love a good dance.",
+        "text": "Ah good, that should keep him out of mischief for a while. I never know what that boy gets up to.",
         "spans": [
           {
-            "text": "Oh no, no I love a good dance.",
+            "text": "Ah good, that should keep him out of mischief for a while. I never know what that boy gets up to.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE KING RE-ENTERS THE ROOM.",
+        "spans": [
+          {
+            "text": "THE KING RE-ENTERS THE ROOM.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "HENRY",
+        "spans": [
+          {
+            "text": "HENRY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I do hope we get the morris dancers again this year. I must say I love them.",
+        "spans": [
+          {
+            "text": "I do hope we get the morris dancers again this year. I must say I love them.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "QUEEN",
+        "spans": [
+          {
+            "text": "QUEEN",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Hmm. Don't you find them a little boisterous?",
+        "spans": [
+          {
+            "text": "Hmm. Don't you find them a little boisterous?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "HENRY",
+        "spans": [
+          {
+            "text": "HENRY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, no. No. I love a good dance.",
+        "spans": [
+          {
+            "text": "Oh, no. No. I love a good dance.",
             "styles": []
           }
         ],
@@ -746,10 +746,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes. Now I enjoyed the eunuchs.",
+        "text": "Yes.",
         "spans": [
           {
-            "text": "Yes. Now I enjoyed the eunuchs.",
+            "text": "Yes.",
             "styles": []
           }
         ],
@@ -772,10 +772,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Ah yes, the eunuchs, wonderful stuff.",
+        "text": "Now, I enjoyed the eunuchs.",
         "spans": [
           {
-            "text": "Ah yes, the eunuchs, wonderful stuff.",
+            "text": "Now, I enjoyed the eunuchs.",
             "styles": []
           }
         ],
@@ -798,10 +798,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I believe that Edmund was thinking of placing them top of the bill.",
+        "text": "Ah yes, the eunuchs. Wonderful stuff!\nI believe that Edmund was thinking of placing them top of the bill.",
         "spans": [
           {
-            "text": "I believe that Edmund was thinking of placing them top of the bill.",
+            "text": "Ah yes, the eunuchs. Wonderful stuff!\nI believe that Edmund was thinking of placing them top of the bill.",
             "styles": []
           }
         ],
@@ -824,10 +824,23 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh good, oh I do like them. I think I like them most of all.",
+        "text": "Oh good. Oh I do like them. I think I like them most of all.",
         "spans": [
           {
-            "text": "Oh good, oh I do like them. I think I like them most of all.",
+            "text": "Oh good. Oh I do like them. I think I like them most of all.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE KING, RISING AND ABOUT TO LEAVE, TURNS.",
+        "spans": [
+          {
+            "text": "THE KING, RISING AND ABOUT TO LEAVE, TURNS.",
             "styles": []
           }
         ],
@@ -902,10 +915,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "What's father giving you for a present, mama?",
+        "text": "What's father giving you for a present, Mama?",
         "spans": [
           {
-            "text": "What's father giving you for a present, mama?",
+            "text": "What's father giving you for a present, Mama?",
             "styles": []
           }
         ],
@@ -928,10 +941,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Ah. Now it's something rather nice.",
+        "text": "Aah. Now it's something rather nice.",
         "spans": [
           {
-            "text": "Ah. Now it's something rather nice.",
+            "text": "Aah. Now it's something rather nice.",
             "styles": []
           }
         ],
@@ -1006,10 +1019,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "A coach perhaps?",
+        "text": "A coach, perhaps?",
         "spans": [
           {
-            "text": "A coach perhaps?",
+            "text": "A coach, perhaps?",
             "styles": []
           }
         ],
@@ -1162,10 +1175,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "How delightful.",
+        "text": "Oh. How delightful.",
         "spans": [
           {
-            "text": "How delightful.",
+            "text": "Oh. How delightful.",
             "styles": []
           }
         ],
@@ -1188,10 +1201,49 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I know, I've always wanted Shropshire, it's a lovely county. Now I must get ready. Come.",
+        "text": "I know. I've always wanted Shropshire, it's a lovely county. Now, I must get ready.",
         "spans": [
           {
-            "text": "I know, I've always wanted Shropshire, it's a lovely county. Now I must get ready. Come.",
+            "text": "I know. I've always wanted Shropshire, it's a lovely county. Now, I must get ready.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THERE IS A KNOCK AT THE DOOR.",
+        "spans": [
+          {
+            "text": "THERE IS A KNOCK AT THE DOOR.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "QUEEN",
+        "spans": [
+          {
+            "text": "QUEEN",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Come!",
+        "spans": [
+          {
+            "text": "Come!",
             "styles": []
           }
         ],
@@ -1227,10 +1279,23 @@
     {
       "type": "character",
       "content": {
-        "text": "KING",
+        "text": "QUEEN",
         "spans": [
           {
-            "text": "KING",
+            "text": "QUEEN",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(brushing dirt from his shoulder)",
+        "spans": [
+          {
+            "text": "(brushing dirt from his shoulder)",
             "styles": []
           }
         ],
@@ -1244,6 +1309,19 @@
         "spans": [
           {
             "text": "I think you'll find him in his rooms, Rudkin.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE QUEEN LEAVES. RUDKIN WALKS TO ADDRESS PRINCE HENRY.",
+        "spans": [
+          {
+            "text": "THE QUEEN LEAVES. RUDKIN WALKS TO ADDRESS PRINCE HENRY.",
             "styles": []
           }
         ],
@@ -1266,10 +1344,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh and Your Highness, my Lord Thomas says the problem that you spoke of earlier has now been solved.",
+        "text": "Oh, and, Your Highness, my Lord Thomas says the problem that you spoke of earlier has now been solved.",
         "spans": [
           {
-            "text": "Oh and Your Highness, my Lord Thomas says the problem that you spoke of earlier has now been solved.",
+            "text": "Oh, and, Your Highness, my Lord Thomas says the problem that you spoke of earlier has now been solved.",
             "styles": []
           }
         ],
@@ -1292,23 +1370,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh that's wonderful news, thank you very much indeed. I wonder which problem that was?",
+        "text": "Oh, that's wonderful news; thank you very much indeed. I wonder which problem that was?",
         "spans": [
           {
-            "text": "Oh that's wonderful news, thank you very much indeed. I wonder which problem that was?",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "scene_heading",
-      "content": {
-        "text": "SCENE 2 - EDMUND'S CHAMBERS",
-        "spans": [
-          {
-            "text": "SCENE 2 - EDMUND'S CHAMBERS",
+            "text": "Oh, that's wonderful news; thank you very much indeed. I wonder which problem that was?",
             "styles": []
           }
         ],
@@ -1318,10 +1383,10 @@
     {
       "type": "action",
       "content": {
-        "text": "RUDKIN DELIVERS HIS MESSAGE.",
+        "text": "RUDKIN BOWS AND EXITS BACKWARDS.",
         "spans": [
           {
-            "text": "RUDKIN DELIVERS HIS MESSAGE.",
+            "text": "RUDKIN BOWS AND EXITS BACKWARDS.",
             "styles": []
           }
         ],
@@ -1331,10 +1396,114 @@
     {
       "type": "character",
       "content": {
-        "text": "RUDKIN",
+        "text": "HENRY",
         "spans": [
           {
-            "text": "RUDKIN",
+            "text": "HENRY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to himself)",
+        "spans": [
+          {
+            "text": "(to himself)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I wonder which problem that was.",
+        "spans": [
+          {
+            "text": "I wonder which problem that was.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "transition",
+      "content": {
+        "text": ">CUT TO:",
+        "spans": [
+          {
+            "text": ">CUT TO:",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "RUDKIN, RUNNING UP STAIRS.",
+        "spans": [
+          {
+            "text": "RUDKIN, RUNNING UP STAIRS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 2 - INT. EDMUND'S CHAMBERS - DAY",
+        "spans": [
+          {
+            "text": "SCENE 2 - INT. EDMUND'S CHAMBERS - DAY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THREE GENTLEMEN IN VARIOUS STATES OF REPOSE. A KNOCK AT THE DOOR. A GENTLEMAN SNATCHES THE MESSAGE FROM RUDKIN AND HANDS IT TO A SEATED GENTLEMAN, PRINCE EDMUND.",
+        "spans": [
+          {
+            "text": "THREE GENTLEMEN IN VARIOUS STATES OF REPOSE. A KNOCK AT THE DOOR. A GENTLEMAN SNATCHES THE MESSAGE FROM RUDKIN AND HANDS IT TO A SEATED GENTLEMAN, PRINCE EDMUND.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(annoyed)",
+        "spans": [
+          {
+            "text": "(annoyed)",
             "styles": []
           }
         ],
@@ -1357,10 +1526,10 @@
     {
       "type": "character",
       "content": {
-        "text": "PERCY",
+        "text": "BALDRICK",
         "spans": [
           {
-            "text": "PERCY",
+            "text": "BALDRICK",
             "styles": []
           }
         ],
@@ -1396,10 +1565,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Ha. I should have known, never trust a eunuch.",
+        "text": "Ha! I should have known, never trust a eunuch.",
         "spans": [
           {
-            "text": "Ha. I should have known, never trust a eunuch.",
+            "text": "Ha! I should have known, never trust a eunuch.",
             "styles": []
           }
         ],
@@ -1465,6 +1634,19 @@
         "spans": [
           {
             "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(handing over the order)",
+        "spans": [
+          {
+            "text": "(handing over the order)",
             "styles": []
           }
         ],
@@ -1565,10 +1747,10 @@
     {
       "type": "character",
       "content": {
-        "text": "BALDRICK",
+        "text": "PERCY",
         "spans": [
           {
-            "text": "BALDRICK",
+            "text": "PERCY",
             "styles": []
           }
         ],
@@ -1604,29 +1786,15 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Now look, let's make one thing clear. This is a royal command performance. There are only two options: either you do it or you don't do it. If you do it, you don't get paid. If you don't do it, you get beheaded. It's that simple. And these damned eunuchs aren't going to get away with it. I'm going to remove whatever extraneous parts of their body still remain.",
+        "text": "Now look, let's make one thing clear. This is a royal command performance. There are only two options: either you do it, or you don't do it.\nIf you do it, you don't get paid. If you don't do it, you get beheaded. It's that simple. And these damned eunuchs aren't going to get away with it. I'm going to remove whatever extraneous parts of their body still remain.",
         "spans": [
           {
-            "text": "Now look, let's make one thing clear. This is a royal command performance. There are only two options: either you do it or you don't do it. If you do it, you don't get paid. If you don't do it, you get beheaded. It's that simple. And these damned eunuchs aren't going to get away with it. I'm going to remove whatever extraneous parts of their body still remain.",
+            "text": "Now look, let's make one thing clear. This is a royal command performance. There are only two options: either you do it, or you don't do it.\nIf you do it, you don't get paid. If you don't do it, you get beheaded. It's that simple. And these damned eunuchs aren't going to get away with it. I'm going to remove whatever extraneous parts of their body still remain.",
             "styles": []
           }
         ],
         "notes": []
       }
-    },
-    {
-      "type": "note",
-      "content": {
-        "text": "VARIANT 2 - 4 December 2026: Corrected the Addic7ed and Springfield subtitle typo \"ma'ke\" to \"make\"; the Whisper base transcript supports the intended word.",
-        "spans": [
-          {
-            "text": "VARIANT 2 - 4 December 2026: Corrected the Addic7ed and Springfield subtitle typo \"ma'ke\" to \"make\"; the Whisper base transcript supports the intended word.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      },
-      "standalone": true
     },
     {
       "type": "character",
@@ -1655,12 +1823,38 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "EDMUND FINISHES WRITING AND HANDS BALDRICK A SHEET OF PAPER.",
+        "spans": [
+          {
+            "text": "EDMUND FINISHES WRITING AND HANDS BALDRICK A SHEET OF PAPER.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "BALDRICK",
         "spans": [
           {
             "text": "BALDRICK",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(takes the paper, and leaves)",
+        "spans": [
+          {
+            "text": "(takes the paper, and leaves)",
             "styles": []
           }
         ],
@@ -1956,10 +2150,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "And then there's the morris dancers of course.",
+        "text": "And then there's the morris dancers, of course.",
         "spans": [
           {
-            "text": "And then there's the morris dancers of course.",
+            "text": "And then there's the morris dancers, of course.",
             "styles": []
           }
         ],
@@ -1982,10 +2176,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Now look, we're not having them. Morris dancing... is the most despicable, fatuous, 10th rate entertainment I've ever seen. A load of effeminate blacksmiths waving bits of white cloth... they've been wiping their noses on. It's a positive health hazard. Go away!",
+        "text": "Now look, we're not having them. Morris dancing is the most despicable, fatuous, tenth rate entertainment I've ever seen. A load of effeminate blacksmiths waving bits of white cloth they've been wiping their noses on. It's a positive health hazard.",
         "spans": [
           {
-            "text": "Now look, we're not having them. Morris dancing... is the most despicable, fatuous, 10th rate entertainment I've ever seen. A load of effeminate blacksmiths waving bits of white cloth... they've been wiping their noses on. It's a positive health hazard. Go away!",
+            "text": "Now look, we're not having them. Morris dancing is the most despicable, fatuous, tenth rate entertainment I've ever seen. A load of effeminate blacksmiths waving bits of white cloth they've been wiping their noses on. It's a positive health hazard.",
             "styles": []
           }
         ],
@@ -1995,10 +2189,36 @@
     {
       "type": "action",
       "content": {
-        "text": "HENRY ENTERS.",
+        "text": "A KNOCK AT THE DOOR.",
         "spans": [
           {
-            "text": "HENRY ENTERS.",
+            "text": "A KNOCK AT THE DOOR.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PERCY",
+        "spans": [
+          {
+            "text": "PERCY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Go away!",
+        "spans": [
+          {
+            "text": "Go away!",
             "styles": []
           }
         ],
@@ -2012,6 +2232,19 @@
         "spans": [
           {
             "text": "HENRY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(letting himself in)",
+        "spans": [
+          {
+            "text": "(letting himself in)",
             "styles": []
           }
         ],
@@ -2047,29 +2280,15 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oooh... so so.",
+        "text": "Oooh... so-so.",
         "spans": [
           {
-            "text": "Oooh... so so.",
+            "text": "Oooh... so-so.",
             "styles": []
           }
         ],
         "notes": []
       }
-    },
-    {
-      "type": "note",
-      "content": {
-        "text": "VARIANT 3 - 4 December 2026: Normalised the obvious Springfield joining errors \"theythey\" and \"Ooohso so\" against Addic7ed's separated wording and the Whisper base transcript.",
-        "spans": [
-          {
-            "text": "VARIANT 3 - 4 December 2026: Normalised the obvious Springfield joining errors \"theythey\" and \"Ooohso so\" against Addic7ed's separated wording and the Whisper base transcript.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      },
-      "standalone": true
     },
     {
       "type": "character",
@@ -2113,10 +2332,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes, aren't we all.",
+        "text": "Yes, yes. Aren't we all.",
         "spans": [
           {
-            "text": "Yes, aren't we all.",
+            "text": "Yes, yes. Aren't we all.",
             "styles": []
           }
         ],
@@ -2143,6 +2362,19 @@
         "spans": [
           {
             "text": "Splendid.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "AS HENRY EXITS, BALDRICK ENTERS.",
+        "spans": [
+          {
+            "text": "AS HENRY EXITS, BALDRICK ENTERS.",
             "styles": []
           }
         ],
@@ -2269,10 +2501,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes, I would be king. And then what?",
+        "text": "Ah, yes. I would be king.",
         "spans": [
           {
-            "text": "Yes, I would be king. And then what?",
+            "text": "Ah, yes. I would be king.",
             "styles": []
           }
         ],
@@ -2280,12 +2512,12 @@
       }
     },
     {
-      "type": "character",
+      "type": "parenthetical",
       "content": {
-        "text": "BALDRICK",
+        "text": "(exclaiming loudly)",
         "spans": [
           {
-            "text": "BALDRICK",
+            "text": "(exclaiming loudly)",
             "styles": []
           }
         ],
@@ -2295,10 +2527,41 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "You'd rule the world my Lord.",
+        "text": "And then what? ",
         "spans": [
           {
-            "text": "You'd rule the world my Lord.",
+            "text": "And then what? ",
+            "styles": []
+          }
+        ],
+        "notes": [
+          {
+            "text": "NOTE: Edmund is not asking.",
+            "offset": 15
+          }
+        ]
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK AND PERCY",
+        "spans": [
+          {
+            "text": "BALDRICK AND PERCY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "You'd rule the world, my Lord!",
+        "spans": [
+          {
+            "text": "You'd rule the world, my Lord!",
             "styles": []
           }
         ],
@@ -2321,10 +2584,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "And that's only half of it. It's just not fair, y'know. Every other woman in the world has bastard sons, but not my mother. Oh no, she's just so damn pure. She daren't even look downwards, in case she notices her own breasts. The injustice of it sears my heart to the core.",
+        "text": "And that's only half of it. It's just not fair, y'know. Every other woman in the world has bastard sons, but not my mother. Oh no, she's just too damn pure. She daren't even look downwards, in case she notices her own breasts. The injustice of it sears my heart to the core.",
         "spans": [
           {
-            "text": "And that's only half of it. It's just not fair, y'know. Every other woman in the world has bastard sons, but not my mother. Oh no, she's just so damn pure. She daren't even look downwards, in case she notices her own breasts. The injustice of it sears my heart to the core.",
+            "text": "And that's only half of it. It's just not fair, y'know. Every other woman in the world has bastard sons, but not my mother. Oh no, she's just too damn pure. She daren't even look downwards, in case she notices her own breasts. The injustice of it sears my heart to the core.",
             "styles": []
           }
         ],
@@ -2347,10 +2610,36 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh, and you won't forget to come and meet this Scots chap, will you, Edmund?",
+        "text": "Oh, and err...",
         "spans": [
           {
-            "text": "Oh, and you won't forget to come and meet this Scots chap, will you, Edmund?",
+            "text": "Oh, and err...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(leaning in through the left-open doorway)",
+        "spans": [
+          {
+            "text": "(leaning in through the left-open doorway)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "You won't forget to come and meet this Scots chap, will you, Edmund?",
+        "spans": [
+          {
+            "text": "You won't forget to come and meet this Scots chap, will you, Edmund?",
             "styles": []
           }
         ],
@@ -2403,6 +2692,19 @@
         "spans": [
           {
             "text": "Jolly good.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HENRY WITHDRAWS.",
+        "spans": [
+          {
+            "text": "HENRY WITHDRAWS.",
             "styles": []
           }
         ],
@@ -2503,10 +2805,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "He has won great victories apparently.",
+        "text": "He has won great victories, apparently.",
         "spans": [
           {
-            "text": "He has won great victories apparently.",
+            "text": "He has won great victories, apparently.",
             "styles": []
           }
         ],
@@ -2529,10 +2831,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh, yes, that's what they all say. They should be back here, fighting the peasants. Particularly the Scottish peasants, half of them can't even speak English.",
+        "text": "Oh, yes, that's what they all say. They should be back here, fighting the peasants. Particularly as Scottish peasants, half of them can't even speak English.",
         "spans": [
           {
-            "text": "Oh, yes, that's what they all say. They should be back here, fighting the peasants. Particularly the Scottish peasants, half of them can't even speak English.",
+            "text": "Oh, yes, that's what they all say. They should be back here, fighting the peasants. Particularly as Scottish peasants, half of them can't even speak English.",
             "styles": []
           }
         ],
@@ -2581,10 +2883,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I don't know. It's all Greek to me.",
+        "text": "Hahah. I don't know. It's all Greek to me.",
         "spans": [
           {
-            "text": "I don't know. It's all Greek to me.",
+            "text": "Hahah. I don't know. It's all Greek to me.",
             "styles": []
           }
         ],
@@ -2711,10 +3013,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "But it sounds like Greek. What's not Greek, but sounds like Greek? That's a good one, sir.",
+        "text": "But it sounds like Greek. What's not Greek, but sounds like Greek? That's a good one, Sir.",
         "spans": [
           {
-            "text": "But it sounds like Greek. What's not Greek, but sounds like Greek? That's a good one, sir.",
+            "text": "But it sounds like Greek. What's not Greek, but sounds like Greek? That's a good one, Sir.",
             "styles": []
           }
         ],
@@ -2763,10 +3065,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "No wonder sir. Well you've never learned Greek of course.",
+        "text": "Well, no wonder Sir. Well you've never learned Greek of course.",
         "spans": [
           {
-            "text": "No wonder sir. Well you've never learned Greek of course.",
+            "text": "Well, no wonder Sir. Well you've never learned Greek of course.",
             "styles": []
           }
         ],
@@ -2815,10 +3117,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Sometimes, sir, yes.",
+        "text": "Sometimes, Sir, yes.",
         "spans": [
           {
-            "text": "Sometimes, sir, yes.",
+            "text": "Sometimes, Sir, yes.",
             "styles": []
           }
         ],
@@ -2839,12 +3141,38 @@
       }
     },
     {
-      "type": "dialogue",
+      "type": "parenthetical",
       "content": {
-        "text": "Then I'd be perfectly willing to satisfy your curiosity. Now get out, both of you, and leave me to sort out this mincing rabble.",
+        "text": "(drawing a dagger from his waistband)",
         "spans": [
           {
-            "text": "Then I'd be perfectly willing to satisfy your curiosity. Now get out, both of you, and leave me to sort out this mincing rabble.",
+            "text": "(drawing a dagger from his waistband)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Then I'd be perfectly willing to satisfy your curiosity. Now get out. Both of you, and leave me to sort out this... mincing rabble.",
+        "spans": [
+          {
+            "text": "Then I'd be perfectly willing to satisfy your curiosity. Now get out. Both of you, and leave me to sort out this... mincing rabble.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "PERCY LEAVES IN HASTE. BALDRICK HANGS BACK.",
+        "spans": [
+          {
+            "text": "PERCY LEAVES IN HASTE. BALDRICK HANGS BACK.",
             "styles": []
           }
         ],
@@ -2893,10 +3221,62 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "No I won't, go on out. Oh but Baldrick.",
+        "text": "No I won't, I won't. Go on out.",
         "spans": [
           {
-            "text": "No I won't, go on out. Oh but Baldrick.",
+            "text": "No I won't, I won't. Go on out.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BALDRICK LEAVES.",
+        "spans": [
+          {
+            "text": "BALDRICK LEAVES.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(calling after him)",
+        "spans": [
+          {
+            "text": "(calling after him)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, but, Baldrick.",
+        "spans": [
+          {
+            "text": "Oh, but, Baldrick.",
             "styles": []
           }
         ],
@@ -2945,10 +3325,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "You'd better go and get Bernard the Bear Baiter, looks like we'll be needing him.",
+        "text": "You'd better go and get... 'Bernard the Bear Baiter'; looks like we'll be needing him.",
         "spans": [
           {
-            "text": "You'd better go and get Bernard the Bear Baiter, looks like we'll be needing him.",
+            "text": "You'd better go and get... 'Bernard the Bear Baiter'; looks like we'll be needing him.",
             "styles": []
           }
         ],
@@ -3010,10 +3390,23 @@
     {
       "type": "scene_heading",
       "content": {
-        "text": "SCENE 3 - GREAT HALL",
+        "text": "SCENE 3 - INT. GREAT HALL - DAY",
         "spans": [
           {
-            "text": "SCENE 3 - GREAT HALL",
+            "text": "SCENE 3 - INT. GREAT HALL - DAY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE GREAT HALL IS BUZZING WITH COURTIERS. THE KING AND QUEEN ARE SEATED ON THEIR THRONES. PRINCE HENRY STANDS BESIDE THE QUEEN.",
+        "spans": [
+          {
+            "text": "THE GREAT HALL IS BUZZING WITH COURTIERS. THE KING AND QUEEN ARE SEATED ON THEIR THRONES. PRINCE HENRY STANDS BESIDE THE QUEEN.",
             "styles": []
           }
         ],
@@ -3062,10 +3455,23 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes father, I did.",
+        "text": "Yes, Father. I did.",
         "spans": [
           {
-            "text": "Yes father, I did.",
+            "text": "Yes, Father. I did.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND ENTERS TO FANFARE, PUTTING ON HIS CROWN. BALDRICK AND PERCY FOLLOW BEHIND.",
+        "spans": [
+          {
+            "text": "EDMUND ENTERS TO FANFARE, PUTTING ON HIS CROWN. BALDRICK AND PERCY FOLLOW BEHIND.",
             "styles": []
           }
         ],
@@ -3101,10 +3507,33 @@
     {
       "type": "character",
       "content": {
-        "text": "HENRY",
+        "text": "KING",
         "spans": [
           {
-            "text": "HENRY",
+            "text": "KING",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(putting on his crown)",
+        "spans": [
+          {
+            "text": "(putting on ",
+            "styles": []
+          },
+          {
+            "text": "his",
+            "styles": [
+              "italic"
+            ]
+          },
+          {
+            "text": " crown)",
             "styles": []
           }
         ],
@@ -3153,10 +3582,10 @@
     {
       "type": "character",
       "content": {
-        "text": "QUEEN",
+        "text": "HENRY",
         "spans": [
           {
-            "text": "QUEEN",
+            "text": "HENRY",
             "styles": []
           }
         ],
@@ -3270,10 +3699,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh dear.",
+        "text": "Oh, dear.",
         "spans": [
           {
-            "text": "Oh dear.",
+            "text": "Oh, dear.",
             "styles": []
           }
         ],
@@ -3296,10 +3725,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "They are in Chester and dare not make the journey... in this inclement weather, apparently.",
+        "text": "They are in Chester and dare not make the journey in this inclement weather, apparently.",
         "spans": [
           {
-            "text": "They are in Chester and dare not make the journey... in this inclement weather, apparently.",
+            "text": "They are in Chester and dare not make the journey in this inclement weather, apparently.",
             "styles": []
           }
         ],
@@ -3391,6 +3820,19 @@
         "spans": [
           {
             "text": "My liege. Dougal McAngus places at your feet the spoils of an enemy at war.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "MCANGUS DROPS THE SPOILS AND THEN KNEELS HIMSELF.",
+        "spans": [
+          {
+            "text": "MCANGUS DROPS THE SPOILS AND THEN KNEELS HIMSELF.",
             "styles": []
           }
         ],
@@ -3491,10 +3933,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "My lady.",
+        "text": "My Lady.",
         "spans": [
           {
-            "text": "My lady.",
+            "text": "My Lady.",
             "styles": []
           }
         ],
@@ -3751,10 +4193,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Fitter for a minor Scottish lord, I'd have thought... but you were away collecting carpets.",
+        "text": "Fitter for a minor Scottish lord, I'd have thought, but you were away collecting carpets.",
         "spans": [
           {
-            "text": "Fitter for a minor Scottish lord, I'd have thought... but you were away collecting carpets.",
+            "text": "Fitter for a minor Scottish lord, I'd have thought, but you were away collecting carpets.",
             "styles": []
           }
         ],
@@ -3777,10 +4219,36 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Enough of this friendly banter. McAngus.",
+        "text": "Enough of this friendly banter.",
         "spans": [
           {
-            "text": "Enough of this friendly banter. McAngus.",
+            "text": "Enough of this friendly banter.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(waving McAngus forward)",
+        "spans": [
+          {
+            "text": "(waving McAngus forward)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "McAngus.",
+        "spans": [
+          {
+            "text": "McAngus.",
             "styles": []
           }
         ],
@@ -3868,6 +4336,45 @@
     {
       "type": "character",
       "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(eyes rolling)",
+        "spans": [
+          {
+            "text": "(eyes rolling)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Tsk.",
+        "spans": [
+          {
+            "text": "Tsk.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
         "text": "KING",
         "spans": [
           {
@@ -3881,10 +4388,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "As you know, my son Edmund owns many lands in your native Scotland.",
+        "text": "As you know, my son, Edmund, owns many lands in your native Scotland.",
         "spans": [
           {
-            "text": "As you know, my son Edmund owns many lands in your native Scotland.",
+            "text": "As you know, my son, Edmund, owns many lands in your native Scotland.",
             "styles": []
           }
         ],
@@ -3907,10 +4414,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Aye, they are some of the finest and the most fertile.",
+        "text": "Aye. They are some of the finest and the most fertile.",
         "spans": [
           {
-            "text": "Aye, they are some of the finest and the most fertile.",
+            "text": "Aye. They are some of the finest and the most fertile.",
             "styles": []
           }
         ],
@@ -3933,10 +4440,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "So let me tell you what I have decided. In recompense for your great service against the Spaniards, I have resolved to give to you... those very lands till now administered by my son, to have and to treat as your own, the taxes collected from them to be yours.",
+        "text": "So let me tell you what I have decided. In recompense for your great service against the Spaniards...  I have resolved to give to you those very lands till now administered by my son, to have and to treat as your own, the taxes collected from them to be yours.",
         "spans": [
           {
-            "text": "So let me tell you what I have decided. In recompense for your great service against the Spaniards, I have resolved to give to you... those very lands till now administered by my son, to have and to treat as your own, the taxes collected from them to be yours.",
+            "text": "So let me tell you what I have decided. In recompense for your great service against the Spaniards...  I have resolved to give to you those very lands till now administered by my son, to have and to treat as your own, the taxes collected from them to be yours.",
             "styles": []
           }
         ],
@@ -3976,6 +4483,19 @@
         "spans": [
           {
             "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(squeaks)",
+        "spans": [
+          {
+            "text": "(squeaks)",
             "styles": []
           }
         ],
@@ -4035,6 +4555,19 @@
       }
     },
     {
+      "type": "parenthetical",
+      "content": {
+        "text": "(squeaks)",
+        "spans": [
+          {
+            "text": "(squeaks)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "dialogue",
       "content": {
         "text": "No.",
@@ -4087,12 +4620,51 @@
       }
     },
     {
-      "type": "dialogue",
+      "type": "parenthetical",
       "content": {
-        "text": "Er... No. No, that's fine. I mean, I think I've administered the land pretty well, but if you think that some bearded Gallic warthog, ought to be handed them on a platter for slaughtering a couple of syphilitic Spaniards, then that's fine by me, obviously.",
+        "text": "(squeaks)",
         "spans": [
           {
-            "text": "Er... No. No, that's fine. I mean, I think I've administered the land pretty well, but if you think that some bearded Gallic warthog, ought to be handed them on a platter for slaughtering a couple of syphilitic Spaniards, then that's fine by me, obviously.",
+            "text": "(squeaks)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Er... No. Oh, no, that's fine.",
+        "spans": [
+          {
+            "text": "Er... No. Oh, no, that's fine.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(angry)",
+        "spans": [
+          {
+            "text": "(angry)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I mean, I think I've administered the land pretty well, but if you think that some bearded Gallic warthog, ought to be handed them on a platter for slaughtering a couple of syphilitic Spaniards, then that's fine by me, obviously.",
+        "spans": [
+          {
+            "text": "I mean, I think I've administered the land pretty well, but if you think that some bearded Gallic warthog, ought to be handed them on a platter for slaughtering a couple of syphilitic Spaniards, then that's fine by me, obviously.",
             "styles": []
           }
         ],
@@ -4128,6 +4700,71 @@
     {
       "type": "character",
       "content": {
+        "text": "PERCY (O.S.)",
+        "spans": [
+          {
+            "text": "PERCY (O.S.)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oo-ooh.",
+        "spans": [
+          {
+            "text": "Oo-ooh.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Damn! Damn!",
+        "spans": [
+          {
+            "text": "Damn! Damn!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND STORMS OUT. HIS FRIENDS PERCY AND BALDRICK FOLLOW.",
+        "spans": [
+          {
+            "text": "EDMUND STORMS OUT. HIS FRIENDS PERCY AND BALDRICK FOLLOW.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
         "text": "MCANGUS",
         "spans": [
           {
@@ -4154,10 +4791,10 @@
     {
       "type": "character",
       "content": {
-        "text": "QUEEN",
+        "text": "KING",
         "spans": [
           {
-            "text": "QUEEN",
+            "text": "KING",
             "styles": []
           }
         ],
@@ -4193,10 +4830,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I would be delighted. I hope your son recovers his good humour for tonight.",
+        "text": "I would be delighted. And I hope your son recovers his good humour for tonight.",
         "spans": [
           {
-            "text": "I would be delighted. I hope your son recovers his good humour for tonight.",
+            "text": "I would be delighted. And I hope your son recovers his good humour for tonight.",
             "styles": []
           }
         ],
@@ -4206,10 +4843,10 @@
     {
       "type": "character",
       "content": {
-        "text": "KING",
+        "text": "QUEEN",
         "spans": [
           {
-            "text": "KING",
+            "text": "QUEEN",
             "styles": []
           }
         ],
@@ -4232,10 +4869,23 @@
     {
       "type": "scene_heading",
       "content": {
-        "text": "SCENE 4 - EDMUND'S CHAMBERS",
+        "text": "SCENE 4 - INT. EDMUND'S CHAMBERS - DAY",
         "spans": [
           {
-            "text": "SCENE 4 - EDMUND'S CHAMBERS",
+            "text": "SCENE 4 - INT. EDMUND'S CHAMBERS - DAY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND AND HIS FRIENDS ENTER. EDMUND GOES IMMEDIATELY TO A CHEST AND RUMMAGES THROUGH WEAPONS.",
+        "spans": [
+          {
+            "text": "EDMUND AND HIS FRIENDS ENTER. EDMUND GOES IMMEDIATELY TO A CHEST AND RUMMAGES THROUGH WEAPONS.",
             "styles": []
           }
         ],
@@ -4271,10 +4921,10 @@
     {
       "type": "character",
       "content": {
-        "text": "PERCY",
+        "text": "BALDRICK",
         "spans": [
           {
-            "text": "PERCY",
+            "text": "BALDRICK",
             "styles": []
           }
         ],
@@ -4336,10 +4986,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Where?",
+        "text": "Uh. Where?",
         "spans": [
           {
-            "text": "Where?",
+            "text": "Uh. Where?",
             "styles": []
           }
         ],
@@ -4362,10 +5012,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "In the great hall, and in the bladder.",
+        "text": "In the Great Hall, and in the bladder.",
         "spans": [
           {
-            "text": "In the great hall, and in the bladder.",
+            "text": "In the Great Hall, and in the bladder.",
             "styles": []
           }
         ],
@@ -4596,10 +5246,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Well, it depends how cunning you mean, sir.",
+        "text": "It depends how cunning you mean, my Lord.",
         "spans": [
           {
-            "text": "Well, it depends how cunning you mean, sir.",
+            "text": "It depends how cunning you mean, my Lord.",
             "styles": []
           }
         ],
@@ -4752,10 +5402,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "No my Lord, you get a cannon and...",
+        "text": "No my Lord, you get a cannon...",
         "spans": [
           {
-            "text": "No my Lord, you get a cannon and...",
+            "text": "No my Lord, you get a cannon...",
             "styles": []
           }
         ],
@@ -4778,10 +5428,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh I see, take him outside... get him to stick his head down a cannon, then blow it off. Oh yes, Baldrick, that's a wonderful idea. Percy, give me your glove.",
+        "text": "Oh, I see. Take him outside... get him to stick his head down a cannon, then blow it off. Oh yes, Baldrick, that's a wonderful idea. Percy, give me your glove.",
         "spans": [
           {
-            "text": "Oh I see, take him outside... get him to stick his head down a cannon, then blow it off. Oh yes, Baldrick, that's a wonderful idea. Percy, give me your glove.",
+            "text": "Oh, I see. Take him outside... get him to stick his head down a cannon, then blow it off. Oh yes, Baldrick, that's a wonderful idea. Percy, give me your glove.",
             "styles": []
           }
         ],
@@ -4815,18 +5465,17 @@
       }
     },
     {
-      "type": "note",
+      "type": "action",
       "content": {
-        "text": "VARIANT 4 - 4 December 2026: Retained \"Open!\" from both Addic7ed versions and Springfield; Whisper base has only the unclear reading \"hope\" here, so no alternative wording or vocalisation is inferred.",
+        "text": "EDMUND STUFFS PERCY'S GLOVE INTO BALDRICK'S MOUTH.",
         "spans": [
           {
-            "text": "VARIANT 4 - 4 December 2026: Retained \"Open!\" from both Addic7ed versions and Springfield; Whisper base has only the unclear reading \"hope\" here, so no alternative wording or vocalisation is inferred.",
+            "text": "EDMUND STUFFS PERCY'S GLOVE INTO BALDRICK'S MOUTH.",
             "styles": []
           }
         ],
         "notes": []
-      },
-      "standalone": true
+      }
     },
     {
       "type": "character",
@@ -4844,36 +5493,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Shut up! No, I think I may have a plan, that will give us a little more... entertainment...",
+        "text": "Now, shut up!\nNo, I think I may have a plan, that will give us a little more... entertainment... Ahahaha...",
         "spans": [
           {
-            "text": "Shut up! No, I think I may have a plan, that will give us a little more... entertainment...",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "scene_heading",
-      "content": {
-        "text": "SCENE 5 - MCANGUS'S ROOM",
-        "spans": [
-          {
-            "text": "SCENE 5 - MCANGUS'S ROOM",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "action",
-      "content": {
-        "text": "EDMUND TRIES ON A SPIKED HELMET AND CANNOT REMOVE IT. MCANGUS AND THE QUEEN APPROACH.",
-        "spans": [
-          {
-            "text": "EDMUND TRIES ON A SPIKED HELMET AND CANNOT REMOVE IT. MCANGUS AND THE QUEEN APPROACH.",
+            "text": "Now, shut up!\nNo, I think I may have a plan, that will give us a little more... entertainment... Ahahaha...",
             "styles": []
           }
         ],
@@ -4883,10 +5506,114 @@
     {
       "type": "character",
       "content": {
-        "text": "QUEEN",
+        "text": "BALDRICK AND PERCY",
         "spans": [
           {
-            "text": "QUEEN",
+            "text": "BALDRICK AND PERCY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(echoing Edmund)",
+        "spans": [
+          {
+            "text": "(echoing Edmund)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Ahahaha...",
+        "spans": [
+          {
+            "text": "Ahahaha...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 5 - INT. MCANGUS'S ROOM - DAY",
+        "spans": [
+          {
+            "text": "SCENE 5 - INT. MCANGUS'S ROOM - DAY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "AN UNANSWERED KNOCK AT THE DOOR. EDMUND SNEAKS INSIDE.",
+        "spans": [
+          {
+            "text": "AN UNANSWERED KNOCK AT THE DOOR. EDMUND SNEAKS INSIDE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "FINDING A SPIKED HELMET ON A DESK BESIDES OTHER LOOT, HE TRIES IT ON. HE CANNOT GET IT OFF.",
+        "spans": [
+          {
+            "text": "FINDING A SPIKED HELMET ON A DESK BESIDES OTHER LOOT, HE TRIES IT ON. HE CANNOT GET IT OFF.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE HIDES AS MCANGUS ENTERS HIS ROOM. MCANGUS SITS AND POURS HIMSELF A DRINK.",
+        "spans": [
+          {
+            "text": "HE HIDES AS MCANGUS ENTERS HIS ROOM. MCANGUS SITS AND POURS HIMSELF A DRINK.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THERE IS A KNOCK AT THE DOOR.",
+        "spans": [
+          {
+            "text": "THERE IS A KNOCK AT THE DOOR.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MCANGUS",
+        "spans": [
+          {
+            "text": "MCANGUS",
             "styles": []
           }
         ],
@@ -4900,6 +5627,19 @@
         "spans": [
           {
             "text": "Come in.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "IT'S THE QUEEN. SHE BUMPS EDMUND, HIDDEN, WITH THE DOOR. HE SQUEALS.",
+        "spans": [
+          {
+            "text": "IT'S THE QUEEN. SHE BUMPS EDMUND, HIDDEN, WITH THE DOOR. HE SQUEALS.",
             "styles": []
           }
         ],
@@ -4974,10 +5714,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Thank you, Your Majesty. Oh, by the way, I met my father on the way home through France, he sends his kindest regards to you.",
+        "text": "Aah! Thank you, Your Majesty. Oh, by the way, err... I met my father on the way home through France, he sends his kindest regards to you.",
         "spans": [
           {
-            "text": "Thank you, Your Majesty. Oh, by the way, I met my father on the way home through France, he sends his kindest regards to you.",
+            "text": "Aah! Thank you, Your Majesty. Oh, by the way, err... I met my father on the way home through France, he sends his kindest regards to you.",
             "styles": []
           }
         ],
@@ -5050,12 +5790,25 @@
       }
     },
     {
-      "type": "dialogue",
+      "type": "parenthetical",
       "content": {
-        "text": "Oh, yes, of course, yes.",
+        "text": "(alarmed)",
         "spans": [
           {
-            "text": "Oh, yes, of course, yes.",
+            "text": "(alarmed)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Oh, yes, of course. Yes.",
+        "spans": [
+          {
+            "text": "Oh, yes, of course. Yes.",
             "styles": []
           }
         ],
@@ -5102,6 +5855,19 @@
       }
     },
     {
+      "type": "parenthetical",
+      "content": {
+        "text": "(snaps)",
+        "spans": [
+          {
+            "text": "(snaps)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "dialogue",
       "content": {
         "text": "I beg your pardon?",
@@ -5115,12 +5881,12 @@
       }
     },
     {
-      "type": "character",
+      "type": "parenthetical",
       "content": {
-        "text": "QUEEN",
+        "text": "(innocently)",
         "spans": [
           {
-            "text": "QUEEN",
+            "text": "(innocently)",
             "styles": []
           }
         ],
@@ -5130,10 +5896,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh yes, we did.",
+        "text": "Oh, oh yes, we did.\nHmmm.",
         "spans": [
           {
-            "text": "Oh yes, we did.",
+            "text": "Oh, oh yes, we did.\nHmmm.",
             "styles": []
           }
         ],
@@ -5141,12 +5907,12 @@
       }
     },
     {
-      "type": "character",
+      "type": "parenthetical",
       "content": {
-        "text": "QUEEN",
+        "text": "(curtly)",
         "spans": [
           {
-            "text": "QUEEN",
+            "text": "(curtly)",
             "styles": []
           }
         ],
@@ -5160,6 +5926,19 @@
         "spans": [
           {
             "text": "Yes well I'm sorry, I have a lot to see to. If you will excuse me.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE QUEEN HURRIES TO LEAVE.",
+        "spans": [
+          {
+            "text": "THE QUEEN HURRIES TO LEAVE.",
             "styles": []
           }
         ],
@@ -5195,10 +5974,10 @@
     {
       "type": "action",
       "content": {
-        "text": "THE QUEEN LEAVES. MCANGUS DISCOVERS EDMUND.",
+        "text": "THE QUEEN LEAVES. MCANGUS DISCOVERS EDMUND AND DRAWS HIS DAGGER.",
         "spans": [
           {
-            "text": "THE QUEEN LEAVES. MCANGUS DISCOVERS EDMUND.",
+            "text": "THE QUEEN LEAVES. MCANGUS DISCOVERS EDMUND AND DRAWS HIS DAGGER.",
             "styles": []
           }
         ],
@@ -5221,10 +6000,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Bloody fool, what the hell do you think you're doing?",
+        "text": "Aww! Aww! You bloody fool, what the hell do you think you're doing?",
         "spans": [
           {
-            "text": "Bloody fool, what the hell do you think you're doing?",
+            "text": "Aww! Aww! You bloody fool, what the hell do you think you're doing?",
             "styles": []
           }
         ],
@@ -5247,10 +6026,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I might ask you the same question Your Royal Highness.",
+        "text": "I might ask you the same question, Your Royal Highness.",
         "spans": [
           {
-            "text": "I might ask you the same question Your Royal Highness.",
+            "text": "I might ask you the same question, Your Royal Highness.",
             "styles": []
           }
         ],
@@ -5273,29 +6052,15 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Well I was looking for a hand off with this helmet, wasn't I? When I heard you slime around my mother like some kilted anaconda, I didn't like to disturb in case I came between you and a dukedom.",
+        "text": "Well, I was wanting a, a hand off with this helmet, wasn't I? When I heard you slime around my mother like some kilted anaconda, I didn't like to disturb in case I came between you and a dukedom.",
         "spans": [
           {
-            "text": "Well I was looking for a hand off with this helmet, wasn't I? When I heard you slime around my mother like some kilted anaconda, I didn't like to disturb in case I came between you and a dukedom.",
+            "text": "Well, I was wanting a, a hand off with this helmet, wasn't I? When I heard you slime around my mother like some kilted anaconda, I didn't like to disturb in case I came between you and a dukedom.",
             "styles": []
           }
         ],
         "notes": []
       }
-    },
-    {
-      "type": "note",
-      "content": {
-        "text": "VARIANT 5 - 4 December 2026: Retained Addic7ed and Springfield's \"hand off\" and \"slime\"; the garbled Whisper base readings do not support emendation to \"slamming\" or any alternative helmet wording.",
-        "spans": [
-          {
-            "text": "VARIANT 5 - 4 December 2026: Retained Addic7ed and Springfield's \"hand off\" and \"slime\"; the garbled Whisper base readings do not support emendation to \"slamming\" or any alternative helmet wording.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      },
-      "standalone": true
     },
     {
       "type": "character",
@@ -5324,25 +6089,12 @@
       }
     },
     {
-      "type": "character",
+      "type": "action",
       "content": {
-        "text": "EDMUND",
+        "text": "MCANGUS USES HIS DAGGER TO RELEASE EDMUND. THE SPIKED HELMET REMAINS STUCK IN THE DOOR.",
         "spans": [
           {
-            "text": "EDMUND",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "No, no, you're right, I'm sorry. Besides, the... the reason I'm here is... is to ask a favour of you.",
-        "spans": [
-          {
-            "text": "No, no, you're right, I'm sorry. Besides, the... the reason I'm here is... is to ask a favour of you.",
+            "text": "MCANGUS USES HIS DAGGER TO RELEASE EDMUND. THE SPIKED HELMET REMAINS STUCK IN THE DOOR.",
             "styles": []
           }
         ],
@@ -5365,10 +6117,101 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I was wondering if you'd like to help with the party tonight.",
+        "text": "Ow. Ow.",
         "spans": [
           {
-            "text": "I was wondering if you'd like to help with the party tonight.",
+            "text": "Ow. Ow.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "FINALLY FREE.",
+        "spans": [
+          {
+            "text": "FINALLY FREE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND (CONT'D)",
+        "spans": [
+          {
+            "text": "EDMUND (CONT'D)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "No. No, you're right, I'm sorry. Besides, err, the reason I'm here is... is to ask a favour of you.",
+        "spans": [
+          {
+            "text": "No. No, you're right, I'm sorry. Besides, err, the reason I'm here is... is to ask a favour of you.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MCANGUS",
+        "spans": [
+          {
+            "text": "MCANGUS",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Aha.",
+        "spans": [
+          {
+            "text": "Aha.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Ahm. I was wondering if you'd like to help... with the party... tonight.",
+        "spans": [
+          {
+            "text": "Ahm. I was wondering if you'd like to help... with the party... tonight.",
             "styles": []
           }
         ],
@@ -5415,12 +6258,25 @@
       }
     },
     {
-      "type": "dialogue",
+      "type": "parenthetical",
       "content": {
-        "text": "No, no I thought I might devise a little loyal tribute to my mother... in the form of a play, a drama or something. And I was wondering if you'd like to partake at all.",
+        "text": "(giggles)",
         "spans": [
           {
-            "text": "No, no I thought I might devise a little loyal tribute to my mother... in the form of a play, a drama or something. And I was wondering if you'd like to partake at all.",
+            "text": "(giggles)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Hahah.\nNo, no, I thought I might devise a little loyal tribute to my mother, in the form of a play... a drama or something. And I was wondering if you'd like to partake at all.",
+        "spans": [
+          {
+            "text": "Hahah.\nNo, no, I thought I might devise a little loyal tribute to my mother, in the form of a play... a drama or something. And I was wondering if you'd like to partake at all.",
             "styles": []
           }
         ],
@@ -5443,10 +6299,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Well I warn you, I'm no actor. But aye, I'll help if you like.",
+        "text": "Well, I warn you, I'm no actor. But aye, I'll help if you like.",
         "spans": [
           {
-            "text": "Well I warn you, I'm no actor. But aye, I'll help if you like.",
+            "text": "Well, I warn you, I'm no actor. But aye, I'll help if you like.",
             "styles": []
           }
         ],
@@ -5469,10 +6325,49 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Well, there shouldn't be much acting required. The play is called \"The Death of the Scotsman\". You, you can play the Scotsman, who dies at the end of the play.",
+        "text": "Well, there shouldn't be much acting required, err. The play is called \"The Death of the Scotsman\". You can... you can play the Scotsman, ahm... who dies at the end of the play.",
         "spans": [
           {
-            "text": "Well, there shouldn't be much acting required. The play is called \"The Death of the Scotsman\". You, you can play the Scotsman, who dies at the end of the play.",
+            "text": "Well, there shouldn't be much acting required, err. The play is called \"The Death of the Scotsman\". You can... you can play the Scotsman, ahm... who dies at the end of the play.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "MCANGUS HANDS EDMUND A DRINK.",
+        "spans": [
+          {
+            "text": "MCANGUS HANDS EDMUND A DRINK.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Ah. Thank you.",
+        "spans": [
+          {
+            "text": "Ah. Thank you.",
             "styles": []
           }
         ],
@@ -5532,12 +6427,38 @@
       }
     },
     {
-      "type": "action",
+      "type": "transition",
       "content": {
-        "text": "LATER, MCANGUS IS DRUNK.",
+        "text": ">CUT TO:",
         "spans": [
           {
-            "text": "LATER, MCANGUS IS DRUNK.",
+            "text": ">CUT TO:",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 6 - INT. THE GREAT HALL - NIGHT",
+        "spans": [
+          {
+            "text": "SCENE 6 - INT. THE GREAT HALL - NIGHT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE PARTY. THE JUMPING JESUITS ARE JUMPING THEIR JUMP. MCANGUS ASLEEP, DRUNK. EDMUND THROWS WATER IN HIS FACE.",
+        "spans": [
+          {
+            "text": "THE PARTY. THE JUMPING JESUITS ARE JUMPING THEIR JUMP. MCANGUS ASLEEP, DRUNK. EDMUND THROWS WATER IN HIS FACE.",
             "styles": []
           }
         ],
@@ -5560,10 +6481,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "You fool, McAngus, what the devil do you think you're doing?",
+        "text": "You fool, McAngus. What the devil do you think you're doing?",
         "spans": [
           {
-            "text": "You fool, McAngus, what the devil do you think you're doing?",
+            "text": "You fool, McAngus. What the devil do you think you're doing?",
             "styles": []
           }
         ],
@@ -5586,10 +6507,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I enjoy the juice of a few grapes, Your Highness.",
+        "text": "Agh, I... I enjoyed the juice of a few grapes, Your Highness.",
         "spans": [
           {
-            "text": "I enjoy the juice of a few grapes, Your Highness.",
+            "text": "Agh, I... I enjoyed the juice of a few grapes, Your Highness.",
             "styles": []
           }
         ],
@@ -5612,10 +6533,49 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes, I think a few vineyards have slipped down your gullet tonight. How did it go?",
+        "text": "Yes, I think a few vineyards have slipped down your gullet tonight.",
         "spans": [
           {
-            "text": "Yes, I think a few vineyards have slipped down your gullet tonight. How did it go?",
+            "text": "Yes, I think a few vineyards have slipped down your gullet tonight.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "PERCY STOPS ONE OF THE JUMPING JESUITS.",
+        "spans": [
+          {
+            "text": "PERCY STOPS ONE OF THE JUMPING JESUITS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PERCY",
+        "spans": [
+          {
+            "text": "PERCY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "How did it go?",
+        "spans": [
+          {
+            "text": "How did it go?",
             "styles": []
           }
         ],
@@ -5638,29 +6598,15 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "It was alright. I don't think they really understand it, you know.",
+        "text": "Oh, err... It was alright. I don't think they really understood it, you know.",
         "spans": [
           {
-            "text": "It was alright. I don't think they really understand it, you know.",
+            "text": "Oh, err... It was alright. I don't think they really understood it, you know.",
             "styles": []
           }
         ],
         "notes": []
       }
-    },
-    {
-      "type": "note",
-      "content": {
-        "text": "VARIANT 6 - 4 December 2026: The post-performance response is assigned to JESUIT from the pilot's credited role and dramatic context; Addic7ed has no speaker labels. Its \"understand\" is retained over Whisper base's \"understood\".",
-        "spans": [
-          {
-            "text": "VARIANT 6 - 4 December 2026: The post-performance response is assigned to JESUIT from the pilot's credited role and dramatic context; Addic7ed has no speaker labels. Its \"understand\" is retained over Whisper base's \"understood\".",
-            "styles": []
-          }
-        ],
-        "notes": []
-      },
-      "standalone": true
     },
     {
       "type": "character",
@@ -5669,6 +6615,19 @@
         "spans": [
           {
             "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to McAngus)",
+        "spans": [
+          {
+            "text": "(to McAngus)",
             "styles": []
           }
         ],
@@ -5715,6 +6674,19 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "MCANGUS COLLAPSES AGAIN TO THE TABLE.",
+        "spans": [
+          {
+            "text": "MCANGUS COLLAPSES AGAIN TO THE TABLE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "EDMUND",
@@ -5730,10 +6702,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "O my god, if he doesn't do his part, the whole plan goes out the window. You two, you'd better get out there and start the play. I'll stay and get this animal awake. Go on, off you go. Oh and Baldrick, I wouldn't be too funny if I were you.",
+        "text": "Oh, my God! If he doesn't do his part, the whole plan goes out the window. You two, you'd better get out there and start the play. I'll stay and get this animal awake.\nGo on, off you go. Oh, and Baldrick, I wouldn't be too funny if I were you.",
         "spans": [
           {
-            "text": "O my god, if he doesn't do his part, the whole plan goes out the window. You two, you'd better get out there and start the play. I'll stay and get this animal awake. Go on, off you go. Oh and Baldrick, I wouldn't be too funny if I were you.",
+            "text": "Oh, my God! If he doesn't do his part, the whole plan goes out the window. You two, you'd better get out there and start the play. I'll stay and get this animal awake.\nGo on, off you go. Oh, and Baldrick, I wouldn't be too funny if I were you.",
             "styles": []
           }
         ],
@@ -5743,10 +6715,10 @@
     {
       "type": "scene_heading",
       "content": {
-        "text": "SCENE 6 - GREAT HALL - NIGHT",
+        "text": "SCENE 7 - INT. THE STAGE - NIGHT",
         "spans": [
           {
-            "text": "SCENE 6 - GREAT HALL - NIGHT",
+            "text": "SCENE 7 - INT. THE STAGE - NIGHT",
             "styles": []
           }
         ],
@@ -5756,10 +6728,10 @@
     {
       "type": "action",
       "content": {
-        "text": "THE COURT WATCHES THE DEATH OF THE SCOTSMAN.",
+        "text": "EDMUND'S PLAY, \"THE DEATH OF THE SCOTSMAN\" BEGINS. PERCY AND BALDRICK ARE ON STAGE. COURTIERS CLAP.",
         "spans": [
           {
-            "text": "THE COURT WATCHES THE DEATH OF THE SCOTSMAN.",
+            "text": "EDMUND'S PLAY, \"THE DEATH OF THE SCOTSMAN\" BEGINS. PERCY AND BALDRICK ARE ON STAGE. COURTIERS CLAP.",
             "styles": []
           }
         ],
@@ -5808,10 +6780,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "'Tis so, my lord. The land is full of great rejoicing.",
+        "text": "'Tis so, my Lord. The land is full of great rejoicing.",
         "spans": [
           {
-            "text": "'Tis so, my lord. The land is full of great rejoicing.",
+            "text": "'Tis so, my Lord. The land is full of great rejoicing.",
             "styles": []
           }
         ],
@@ -5897,25 +6869,12 @@
       }
     },
     {
-      "type": "character",
+      "type": "action",
       "content": {
-        "text": "EDMUND",
+        "text": "ENTER EDMUND.",
         "spans": [
           {
-            "text": "EDMUND",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "Hail my lord, hast thou heard a Scotsman is about the town, who curses thy mother and calls thee a clown?",
-        "spans": [
-          {
-            "text": "Hail my lord, hast thou heard a Scotsman is about the town, who curses thy mother and calls thee a clown?",
+            "text": "ENTER EDMUND.",
             "styles": []
           }
         ],
@@ -5938,36 +6897,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes, I have.",
+        "text": "Hail my Lord, hast thou heard a Scotsman is about the town, who curses thy mother and calls thee a clown?",
         "spans": [
           {
-            "text": "Yes, I have.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "character",
-      "content": {
-        "text": "BALDRICK",
-        "spans": [
-          {
-            "text": "BALDRICK",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "My lord, it is he.",
-        "spans": [
-          {
-            "text": "My lord, it is he.",
+            "text": "Hail my Lord, hast thou heard a Scotsman is about the town, who curses thy mother and calls thee a clown?",
             "styles": []
           }
         ],
@@ -5990,10 +6923,62 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Hail to thee Scotsman.\nHail to thee, Scotsman, and when I say, \"I am the prince and today the birthday is of my mother the queen\", dost thou say, \"I care not\"?",
+        "text": "Yes, I have.",
         "spans": [
           {
-            "text": "Hail to thee Scotsman.\nHail to thee, Scotsman, and when I say, \"I am the prince and today the birthday is of my mother the queen\", dost thou say, \"I care not\"?",
+            "text": "Yes, I have.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PERCY",
+        "spans": [
+          {
+            "text": "PERCY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(pointing)",
+        "spans": [
+          {
+            "text": "(pointing)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "My Lord, it is he.",
+        "spans": [
+          {
+            "text": "My Lord, it is he.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "MCANGUS STAGGERS ONTO STAGE.",
+        "spans": [
+          {
+            "text": "MCANGUS STAGGERS ONTO STAGE.",
             "styles": []
           }
         ],
@@ -6007,6 +6992,149 @@
         "spans": [
           {
             "text": "MCANGUS",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(drunk)",
+        "spans": [
+          {
+            "text": "(drunk)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "What in the name of God -",
+        "spans": [
+          {
+            "text": "What in the name of God -",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Ah. Ah - Hail to thee, Scotsman.",
+        "spans": [
+          {
+            "text": "Ah. Ah - Hail to thee, Scotsman.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MCANGUS",
+        "spans": [
+          {
+            "text": "MCANGUS",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Huh?",
+        "spans": [
+          {
+            "text": "Huh?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(dragging McAngus)",
+        "spans": [
+          {
+            "text": "(dragging McAngus)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Hail to thee, Scotsman, and when I say, \"I am the prince and today the birthday is of my mother the queen\", dost thou say, \"I care not\"?",
+        "spans": [
+          {
+            "text": "Hail to thee, Scotsman, and when I say, \"I am the prince and today the birthday is of my mother the queen\", dost thou say, \"I care not\"?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MCANGUS",
+        "spans": [
+          {
+            "text": "MCANGUS",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(waves Edmund away)",
+        "spans": [
+          {
+            "text": "(waves Edmund away)",
             "styles": []
           }
         ],
@@ -6042,10 +7170,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Then I do challenge thee to a fight, and dost thou accept the challenge?",
+        "text": "Ah! Then I do challenge thee to a fight, and dost thou accept the challenge?",
         "spans": [
           {
-            "text": "Then I do challenge thee to a fight, and dost thou accept the challenge?",
+            "text": "Ah! Then I do challenge thee to a fight, and dost thou accept the challenge?",
             "styles": []
           }
         ],
@@ -6079,12 +7207,38 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "MCANGUS RUNS EDMUND THROUGH.",
+        "spans": [
+          {
+            "text": "MCANGUS RUNS EDMUND THROUGH.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "EDMUND",
         "spans": [
           {
             "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(falling backwards)",
+        "spans": [
+          {
+            "text": "(falling backwards)",
             "styles": []
           }
         ],
@@ -6107,10 +7261,10 @@
     {
       "type": "character",
       "content": {
-        "text": "PERCY",
+        "text": "BALDRICK",
         "spans": [
           {
-            "text": "PERCY",
+            "text": "BALDRICK",
             "styles": []
           }
         ],
@@ -6120,10 +7274,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes my lord.",
+        "text": "Yes my Lord.",
         "spans": [
           {
-            "text": "Yes my lord.",
+            "text": "Yes my Lord.",
             "styles": []
           }
         ],
@@ -6159,10 +7313,10 @@
     {
       "type": "character",
       "content": {
-        "text": "MCANGUS",
+        "text": "EDMUND",
         "spans": [
           {
-            "text": "MCANGUS",
+            "text": "EDMUND",
             "styles": []
           }
         ],
@@ -6172,10 +7326,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Ah, I am dead, curses be upon thy head.\nTake him away and let him be hung, as for me, my life is done.\nTo the gallows.\nNow what are you doing?",
+        "text": "Ah! I am dead, curses be upon thy head.\nTake him away and let him be hung, as for me, my life is done.",
         "spans": [
           {
-            "text": "Ah, I am dead, curses be upon thy head.\nTake him away and let him be hung, as for me, my life is done.\nTo the gallows.\nNow what are you doing?",
+            "text": "Ah! I am dead, curses be upon thy head.\nTake him away and let him be hung, as for me, my life is done.",
             "styles": []
           }
         ],
@@ -6198,10 +7352,101 @@
     {
       "type": "dialogue",
       "content": {
+        "text": "To the gallows!",
+        "spans": [
+          {
+            "text": "To the gallows!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "MCANGUS",
+        "spans": [
+          {
+            "text": "MCANGUS",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Now what are you doing?",
+        "spans": [
+          {
+            "text": "Now what are you doing?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
         "text": "Shut up and get off.",
         "spans": [
           {
             "text": "Shut up and get off.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EXEUNT.",
+        "spans": [
+          {
+            "text": "EXEUNT.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 8 - INT. BACKSTAGE - NIGHT",
+        "spans": [
+          {
+            "text": "SCENE 8 - INT. BACKSTAGE - NIGHT",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "MCANGUS SLUMPS INTO A CHAIR.",
+        "spans": [
+          {
+            "text": "MCANGUS SLUMPS INTO A CHAIR.",
             "styles": []
           }
         ],
@@ -6228,6 +7473,19 @@
         "spans": [
           {
             "text": "Now remember: I want him dead. Whatever happens, kill him.\nWhen we get to the hanging, the noose has a safety hook attached to McAngus' clothing. You must remove it, and then he will hang like the rat that he is.\nIf he survives, you both die, tonight!\nGo on.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 9 - INT. THE STAGE - NIGHT",
+        "spans": [
+          {
+            "text": "SCENE 9 - INT. THE STAGE - NIGHT",
             "styles": []
           }
         ],
@@ -6287,6 +7545,89 @@
       }
     },
     {
+      "type": "transition",
+      "content": {
+        "text": ">CUT TO:",
+        "spans": [
+          {
+            "text": ">CUT TO:",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE QUEEN WHISPERS TO A GENTLEMAN OF THE COURT BESIDE HER.",
+        "spans": [
+          {
+            "text": "THE QUEEN WHISPERS TO A GENTLEMAN OF THE COURT BESIDE HER.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "BALDRICK (O.S.)",
+        "spans": [
+          {
+            "text": "BALDRICK (O.S.)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Then let us this nefere begin. Scourge him.\n",
+        "spans": [
+          {
+            "text": "Then let us this nefere begin. Scourge him.\n",
+            "styles": []
+          }
+        ],
+        "notes": [
+          {
+            "text": "VARIATION: this is phonetically sound, and \"nefere\" is an attested form of 'never'; instead of being hanged McAngus is to be scourged, a mercy. Alt. Whisper ASR reads \"Then, there was this affair, we can't have to scourge him.\"",
+            "offset": 44
+          }
+        ]
+      }
+    },
+    {
+      "type": "transition",
+      "content": {
+        "text": ">CUT TO:",
+        "spans": [
+          {
+            "text": ">CUT TO:",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BACKSTAGE. EDMUND LOOKS OUT AT THE SHOW. MCANGUS SITS AT A TABLE.",
+        "spans": [
+          {
+            "text": "BACKSTAGE. EDMUND LOOKS OUT AT THE SHOW. MCANGUS SITS AT A TABLE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "EDMUND",
@@ -6328,10 +7669,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I gave her a wee surprise this afternoon.",
+        "text": "Ah. I gave her a wee surprise this afternoon.",
         "spans": [
           {
-            "text": "I gave her a wee surprise this afternoon.",
+            "text": "Ah. I gave her a wee surprise this afternoon.",
             "styles": []
           }
         ],
@@ -6380,10 +7721,36 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I met my father on the way back through France, apparently, he and your mother used to whey hey...",
+        "text": "I met my father on the way back through France. Apparently, he and your mother used to",
         "spans": [
           {
-            "text": "I met my father on the way back through France, apparently, he and your mother used to whey hey...",
+            "text": "I met my father on the way back through France. Apparently, he and your mother used to",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(obscene gesture)",
+        "spans": [
+          {
+            "text": "(obscene gesture)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "PHWOAR!",
+        "spans": [
+          {
+            "text": "PHWOAR!",
             "styles": []
           }
         ],
@@ -6484,19 +7851,14 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I've got some letters I took from my father's tent before I left.\nThey're from your mother, and by god they're hot stuff.\nThey certainly cast a wee shadow of doubt over the parenthood of young Henry for a start.",
+        "text": "I've got some letters I took from my father's tent before I left.\nThey're from your mother, and by God they're hot stuff.\nThey certainly cast a wee shadow of doubt over the parenthood of young Henry for a start.",
         "spans": [
           {
-            "text": "I've got some letters I took from my father's tent before I left.\nThey're from your mother, and by god they're hot stuff.\nThey certainly cast a wee shadow of doubt over the parenthood of young Henry for a start.",
+            "text": "I've got some letters I took from my father's tent before I left.\nThey're from your mother, and by God they're hot stuff.\nThey certainly cast a wee shadow of doubt over the parenthood of young Henry for a start.",
             "styles": []
           }
         ],
-        "notes": [
-          {
-            "text": "VARIANT 7 - 4 December 2026: Recording ASR supports \"father's tent\" without the subtitles' stray second \"the\". In the hanging sentence below, their \"they time\" is rendered as \"thy\": targeted ASR rejects \"they\" but hears \"My time\" uncertainly, so the archaic pronoun remains not independently audio-confirmed.",
-            "offset": 65
-          }
-        ]
+        "notes": []
       }
     },
     {
@@ -6515,10 +7877,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Look, don't be so absu...",
+        "text": "Look, don't be so absu... What?",
         "spans": [
           {
-            "text": "Look, don't be so absu...",
+            "text": "Look, don't be so absu... What?",
             "styles": []
           }
         ],
@@ -6541,10 +7903,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "What?",
+        "text": "You heard.",
         "spans": [
           {
-            "text": "What?",
+            "text": "You heard.",
             "styles": []
           }
         ],
@@ -6567,10 +7929,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "You heard. Letters? Letters? Where are these letters? Where are they?",
+        "text": "Letters? Letters? Where are these letters? Where are they?",
         "spans": [
           {
-            "text": "You heard. Letters? Letters? Where are these letters? Where are they?",
+            "text": "Letters? Letters? Where are these letters? Where are they?",
             "styles": []
           }
         ],
@@ -6606,10 +7968,10 @@
     {
       "type": "character",
       "content": {
-        "text": "BALDRICK",
+        "text": "PERCY (O.S.)",
         "spans": [
           {
-            "text": "BALDRICK",
+            "text": "PERCY (O.S.)",
             "styles": []
           }
         ],
@@ -6734,38 +8096,25 @@
       }
     },
     {
+      "type": "transition",
+      "content": {
+        "text": ">CUT TO:",
+        "spans": [
+          {
+            "text": ">CUT TO:",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "action",
       "content": {
-        "text": "THE PLAY REACHES THE HANGING.",
+        "text": "MCANGUS STANDS AT THE GALLOWS. PERCY AND BALDRICK ATTEND. AS THE NOOSE IS SECURED... EDMUND PEERS THROUGH THE CURTAIN.",
         "spans": [
           {
-            "text": "THE PLAY REACHES THE HANGING.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "character",
-      "content": {
-        "text": "PERCY",
-        "spans": [
-          {
-            "text": "PERCY",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "Thou hast committed the vilest crime, and now must die before thy time.\nPrepare thy neck for the deadly rope, and forthwith abandon hope.\nHere on earth thy time is done. By the laws of god thou art hung.",
-        "spans": [
-          {
-            "text": "Thou hast committed the vilest crime, and now must die before thy time.\nPrepare thy neck for the deadly rope, and forthwith abandon hope.\nHere on earth thy time is done. By the laws of god thou art hung.",
+            "text": "MCANGUS STANDS AT THE GALLOWS. PERCY AND BALDRICK ATTEND. AS THE NOOSE IS SECURED... EDMUND PEERS THROUGH THE CURTAIN.",
             "styles": []
           }
         ],
@@ -6788,10 +8137,127 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Stop the hanging.\nI am the ghost of the dead prince, come to plead the mercy of the Scot.",
+        "text": "Psst! Psssst!",
         "spans": [
           {
-            "text": "Stop the hanging.\nI am the ghost of the dead prince, come to plead the mercy of the Scot.",
+            "text": "Psst! Psssst!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE MAKES SIGNALS TO BALDRICK TO ABORT, AND IS IGNORED.",
+        "spans": [
+          {
+            "text": "HE MAKES SIGNALS TO BALDRICK TO ABORT, AND IS IGNORED.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PERCY",
+        "spans": [
+          {
+            "text": "PERCY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Thou hast committed the vilest crime, and now must die before thy time.\nPrepare thy neck for the deadly rope, and forthwith abandon hope.",
+        "spans": [
+          {
+            "text": "Thou hast committed the vilest crime, and now must die before thy time.\nPrepare thy neck for the deadly rope, and forthwith abandon hope.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND ATTEMPTS TO CUT THE ROPE WITH A PIKE FROM BEHIND THE CURTAIN. HE FAILS. AND SEEKS ANOTHER SOLUTION. HE FINDS A SHEET.",
+        "spans": [
+          {
+            "text": "EDMUND ATTEMPTS TO CUT THE ROPE WITH A PIKE FROM BEHIND THE CURTAIN. HE FAILS. AND SEEKS ANOTHER SOLUTION. HE FINDS A SHEET.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PERCY (O.S.) (CONT'D)",
+        "spans": [
+          {
+            "text": "PERCY (O.S.) (CONT'D)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Here on earth thy time is done. By the laws of god thou art hung.",
+        "spans": [
+          {
+            "text": "Here on earth thy time is done. By the laws of god thou art hung.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND ENTERS, COVERED WITH THE SHEET.",
+        "spans": [
+          {
+            "text": "EDMUND ENTERS, COVERED WITH THE SHEET.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Woooooh!\nStop the hanging.\nWoooooh!\nI am the ghost of the dead prince, come to plead the mercy of the Scot.\nWooooooh!",
+        "spans": [
+          {
+            "text": "Woooooh!\nStop the hanging.\nWoooooh!\nI am the ghost of the dead prince, come to plead the mercy of the Scot.\nWooooooh!",
             "styles": []
           }
         ],
@@ -6866,10 +8332,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Fair Buttock, we must not let this ghost stop us from our purpose, remember what thy prince said earlier.",
+        "text": "Uh. Fair Buttock, we must not let this ghost stop us from our purpose, remember what thy prince said earlier.",
         "spans": [
           {
-            "text": "Fair Buttock, we must not let this ghost stop us from our purpose, remember what thy prince said earlier.",
+            "text": "Uh. Fair Buttock, we must not let this ghost stop us from our purpose, remember what thy prince said earlier.",
             "styles": []
           }
         ],
@@ -6892,10 +8358,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "There's been a change of plan!",
+        "text": "No, no! There's been a change of plan!",
         "spans": [
           {
-            "text": "There's been a change of plan!",
+            "text": "No, no! There's been a change of plan!",
             "styles": []
           }
         ],
@@ -6929,12 +8395,38 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "EXIT IN THE CHAOS. MCANGUS SLIPS PAST THE CURTAIN.",
+        "spans": [
+          {
+            "text": "EXIT IN THE CHAOS. MCANGUS SLIPS PAST THE CURTAIN.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "EDMUND",
         "spans": [
           {
             "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(removing the sheet)",
+        "spans": [
+          {
+            "text": "(removing the sheet)",
             "styles": []
           }
         ],
@@ -7087,10 +8579,10 @@
     {
       "type": "action",
       "content": {
-        "text": "THE HANGING DEGENERATES INTO A COMIC STRUGGLE.",
+        "text": "EDMUND PUSHES BALDRICK THROUGH THE CURTAIN. HE WANDERS OFF, RETURNING WITH A CHAIR THAT HE SMASHES OVER MCANGUS, NEWLY APPEARED ONSTAGE.",
         "spans": [
           {
-            "text": "THE HANGING DEGENERATES INTO A COMIC STRUGGLE.",
+            "text": "EDMUND PUSHES BALDRICK THROUGH THE CURTAIN. HE WANDERS OFF, RETURNING WITH A CHAIR THAT HE SMASHES OVER MCANGUS, NEWLY APPEARED ONSTAGE.",
             "styles": []
           }
         ],
@@ -7113,10 +8605,23 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh my god, are you alright?",
+        "text": "Oh my God, are you alright?!",
         "spans": [
           {
-            "text": "Oh my god, are you alright?",
+            "text": "Oh my God, are you alright?!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE HANGING DEGENERATES INTO A COMIC STRUGGLE.",
+        "spans": [
+          {
+            "text": "THE HANGING DEGENERATES INTO A COMIC STRUGGLE.",
             "styles": []
           }
         ],
@@ -7126,10 +8631,10 @@
     {
       "type": "character",
       "content": {
-        "text": "MCANGUS",
+        "text": "EDMUND",
         "spans": [
           {
-            "text": "MCANGUS",
+            "text": "EDMUND",
             "styles": []
           }
         ],
@@ -7176,6 +8681,123 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "MCANGUS ASCENDS THE SCAFFOLD.",
+        "spans": [
+          {
+            "text": "MCANGUS ASCENDS THE SCAFFOLD.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to McAngus)",
+        "spans": [
+          {
+            "text": "(to McAngus)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Now look get down.",
+        "spans": [
+          {
+            "text": "Now look get down.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to Percy)",
+        "spans": [
+          {
+            "text": "(to Percy)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "We've changed the plan.",
+        "spans": [
+          {
+            "text": "We've changed the plan.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PERCY",
+        "spans": [
+          {
+            "text": "PERCY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "No, we... Yes!",
+        "spans": [
+          {
+            "text": "No, we... Yes!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE PLACES A STOOL UNDER THE NOOSE.",
+        "spans": [
+          {
+            "text": "HE PLACES A STOOL UNDER THE NOOSE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "EDMUND",
@@ -7191,10 +8813,23 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Now look get down. We've changed the plan.",
+        "text": "NO.",
         "spans": [
           {
-            "text": "Now look get down. We've changed the plan.",
+            "text": "NO.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE REMOVES THE STOOL.",
+        "spans": [
+          {
+            "text": "HE REMOVES THE STOOL.",
             "styles": []
           }
         ],
@@ -7204,36 +8839,10 @@
     {
       "type": "character",
       "content": {
-        "text": "BALDRICK",
+        "text": "PERCY",
         "spans": [
           {
-            "text": "BALDRICK",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "No.",
-        "spans": [
-          {
-            "text": "No.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "character",
-      "content": {
-        "text": "EDMUND",
-        "spans": [
-          {
-            "text": "EDMUND",
+            "text": "PERCY",
             "styles": []
           }
         ],
@@ -7256,10 +8865,10 @@
     {
       "type": "character",
       "content": {
-        "text": "BALDRICK",
+        "text": "EDMUND",
         "spans": [
           {
-            "text": "BALDRICK",
+            "text": "EDMUND",
             "styles": []
           }
         ],
@@ -7282,10 +8891,10 @@
     {
       "type": "character",
       "content": {
-        "text": "EDMUND",
+        "text": "PERCY",
         "spans": [
           {
-            "text": "EDMUND",
+            "text": "PERCY",
             "styles": []
           }
         ],
@@ -7308,10 +8917,10 @@
     {
       "type": "character",
       "content": {
-        "text": "BALDRICK",
+        "text": "EDMUND",
         "spans": [
           {
-            "text": "BALDRICK",
+            "text": "EDMUND",
             "styles": []
           }
         ],
@@ -7334,10 +8943,10 @@
     {
       "type": "character",
       "content": {
-        "text": "EDMUND",
+        "text": "PERCY",
         "spans": [
           {
-            "text": "EDMUND",
+            "text": "PERCY",
             "styles": []
           }
         ],
@@ -7358,12 +8967,25 @@
       }
     },
     {
-      "type": "character",
+      "type": "action",
       "content": {
-        "text": "BALDRICK",
+        "text": "THE STOOL IS FINALLY UNDER THE GALLOWS.",
         "spans": [
           {
-            "text": "BALDRICK",
+            "text": "THE STOOL IS FINALLY UNDER THE GALLOWS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
             "styles": []
           }
         ],
@@ -7384,12 +9006,168 @@
       }
     },
     {
-      "type": "character",
+      "type": "action",
       "content": {
-        "text": "MCANGUS",
+        "text": "PERCY STEPS ON THE STOOL.",
         "spans": [
           {
-            "text": "MCANGUS",
+            "text": "PERCY STEPS ON THE STOOL.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(placing the noose around Percy)",
+        "spans": [
+          {
+            "text": "(placing the noose around Percy)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Gotcha!",
+        "spans": [
+          {
+            "text": "Gotcha!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "PERCY HANGS.",
+        "spans": [
+          {
+            "text": "PERCY HANGS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "PERCY",
+        "spans": [
+          {
+            "text": "PERCY",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Agh! Agh!",
+        "spans": [
+          {
+            "text": "Agh! Agh!",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "PERCY ESCAPES. EDMUND AND BALDRICK SLAP EACH OTHER, TAKING TURNS. UNTIL EDMUND KICKS HIM IN THE CODPIECE.",
+        "spans": [
+          {
+            "text": "PERCY ESCAPES. EDMUND AND BALDRICK SLAP EACH OTHER, TAKING TURNS. UNTIL EDMUND KICKS HIM IN THE CODPIECE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE RETRIEVES A CHAIR FROM AN AUDIENCE MEMBER, AND SMASHES IT OVER BALDRICK.",
+        "spans": [
+          {
+            "text": "HE RETRIEVES A CHAIR FROM AN AUDIENCE MEMBER, AND SMASHES IT OVER BALDRICK.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "transition",
+      "content": {
+        "text": ">CUT TO:",
+        "spans": [
+          {
+            "text": ">CUT TO:",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE KING AND QUEEN, HORRIFIED.",
+        "spans": [
+          {
+            "text": "THE KING AND QUEEN, HORRIFIED.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BACK ON STAGE, PERCY HANGS THE NOOSE AROUND MCANGUS.",
+        "spans": [
+          {
+            "text": "BACK ON STAGE, PERCY HANGS THE NOOSE AROUND MCANGUS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND",
+        "spans": [
+          {
+            "text": "EDMUND",
             "styles": []
           }
         ],
@@ -7410,51 +9188,12 @@
       }
     },
     {
-      "type": "character",
+      "type": "action",
       "content": {
-        "text": "BALDRICK",
+        "text": "THEY CIRCLE EACH OTHER ISSUING THREATS. UNTIL FINALLY PERCY IS DEFEATED, THE STOOL IS REMOVED AND MCANGUS HANGS.",
         "spans": [
           {
-            "text": "BALDRICK",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "Yes.",
-        "spans": [
-          {
-            "text": "Yes.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "character",
-      "content": {
-        "text": "MCANGUS",
-        "spans": [
-          {
-            "text": "MCANGUS",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "That's what you think...",
-        "spans": [
-          {
-            "text": "That's what you think...",
+            "text": "THEY CIRCLE EACH OTHER ISSUING THREATS. UNTIL FINALLY PERCY IS DEFEATED, THE STOOL IS REMOVED AND MCANGUS HANGS.",
             "styles": []
           }
         ],
@@ -7488,12 +9227,25 @@
       }
     },
     {
-      "type": "scene_heading",
+      "type": "action",
       "content": {
-        "text": "SCENE 7 - MCANGUS'S ROOM - NIGHT",
+        "text": "SUPPORTING MCANGUS, THE CROWD BEGINS TO CHEER. THE \"ACTORS\" WAVE.",
         "spans": [
           {
-            "text": "SCENE 7 - MCANGUS'S ROOM - NIGHT",
+            "text": "SUPPORTING MCANGUS, THE CROWD BEGINS TO CHEER. THE \"ACTORS\" WAVE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "scene_heading",
+      "content": {
+        "text": "SCENE 10 - INT. MCANGUS'S ROOM - NIGHT",
+        "spans": [
+          {
+            "text": "SCENE 10 - INT. MCANGUS'S ROOM - NIGHT",
             "styles": []
           }
         ],
@@ -7520,6 +9272,19 @@
         "spans": [
           {
             "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(chuckling with McAngus)",
+        "spans": [
+          {
+            "text": "(chuckling with McAngus)",
             "styles": []
           }
         ],
@@ -7592,6 +9357,19 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "BALDRICK ENTERS. HIS HEAD IS BANDAGED.",
+        "spans": [
+          {
+            "text": "BALDRICK ENTERS. HIS HEAD IS BANDAGED.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "BALDRICK",
@@ -7607,10 +9385,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Why, my lord?",
+        "text": "Why, my Lord?",
         "spans": [
           {
-            "text": "Why, my lord?",
+            "text": "Why, my Lord?",
             "styles": []
           }
         ],
@@ -7685,10 +9463,36 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh, I see.\nTell them it concerns the heir to the throne. I'm particularly keen that his royal highness Prince Henry himself should be there.\nHe may be the son, but no longer the heir.\nGet out.\nGod I hate the Scots.",
+        "text": "Oh, I see.\nTell them it concerns the heir to the throne. I'm particularly keen that His Royal Highness Prince Henry himself should be there.\nHe may be the son, but no longer the heir.\nGet out.",
         "spans": [
           {
-            "text": "Oh, I see.\nTell them it concerns the heir to the throne. I'm particularly keen that his royal highness Prince Henry himself should be there.\nHe may be the son, but no longer the heir.\nGet out.\nGod I hate the Scots.",
+            "text": "Oh, I see.\nTell them it concerns the heir to the throne. I'm particularly keen that His Royal Highness Prince Henry himself should be there.\nHe may be the son, but no longer the heir.\nGet out.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to himself)",
+        "spans": [
+          {
+            "text": "(to himself)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "God, I hate the Scots.",
+        "spans": [
+          {
+            "text": "God, I hate the Scots.",
             "styles": []
           }
         ],
@@ -7698,10 +9502,10 @@
     {
       "type": "scene_heading",
       "content": {
-        "text": "SCENE 8 - GREAT HALL - NEXT MORNING",
+        "text": "SCENE 11 - INT. GREAT HALL - NEXT MORNING",
         "spans": [
           {
-            "text": "SCENE 8 - GREAT HALL - NEXT MORNING",
+            "text": "SCENE 11 - INT. GREAT HALL - NEXT MORNING",
             "styles": []
           }
         ],
@@ -7800,6 +9604,19 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "EDMUND ENTERS TO FANFARE.",
+        "spans": [
+          {
+            "text": "EDMUND ENTERS TO FANFARE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "EDMUND",
@@ -7867,10 +9684,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Oh, I can, father, I can. Please, be seated everybody.\nMother, father, brother Henry.\nYesterday, there came into my possession from the hands, my lord, of your faithful servant Dougal McAngus, whose services have won our kingdom such glory abroad...",
+        "text": "Oh, I can, Father, I can. Please, be seated everybody.\nMother, Father, brother Henry.\nYesterday, there came into my possession from the hands, my Lord, of your faithful servant Dougal McAngus, whose services have won our kingdom such glory abroad...",
         "spans": [
           {
-            "text": "Oh, I can, father, I can. Please, be seated everybody.\nMother, father, brother Henry.\nYesterday, there came into my possession from the hands, my lord, of your faithful servant Dougal McAngus, whose services have won our kingdom such glory abroad...",
+            "text": "Oh, I can, Father, I can. Please, be seated everybody.\nMother, Father, brother Henry.\nYesterday, there came into my possession from the hands, my Lord, of your faithful servant Dougal McAngus, whose services have won our kingdom such glory abroad...",
             "styles": []
           }
         ],
@@ -7932,10 +9749,10 @@
     {
       "type": "character",
       "content": {
-        "text": "QUEEN",
+        "text": "KING",
         "spans": [
           {
-            "text": "QUEEN",
+            "text": "KING",
             "styles": []
           }
         ],
@@ -8010,10 +9827,10 @@
     {
       "type": "character",
       "content": {
-        "text": "HENRY",
+        "text": "KING",
         "spans": [
           {
-            "text": "HENRY",
+            "text": "KING",
             "styles": []
           }
         ],
@@ -8023,10 +9840,23 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "What the devil...",
+        "text": "What the devil...?",
         "spans": [
           {
-            "text": "What the devil...",
+            "text": "What the devil...?",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "THE QUEEN SWOONS.",
+        "spans": [
+          {
+            "text": "THE QUEEN SWOONS.",
             "styles": []
           }
         ],
@@ -8075,41 +9905,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "\"My dear Hairy-wairy.\nOften as you sit at table with my husband, probing deeply into the affairs of state, I long for the day when you will probe...\"",
+        "text": "\"My dear Hairy-wairy,\nOften as you sit at table with my husband, probing deeply into the affairs of state, I long for the day when you will probe...\"",
         "spans": [
           {
-            "text": "\"My dear Hairy-wairy.\nOften as you sit at table with my husband, probing deeply into the affairs of state, I long for the day when you will probe...\"",
-            "styles": []
-          }
-        ],
-        "notes": [
-          {
-            "text": "VARIANT 8 - 4 December 2026: Addic7ed and Springfield run the address as \"Hairyweary\"; fresh and targeted recording ASR both hear \"hairy-wearing\". \"Hairy-wairy\" preserves the rhyming comic address, but the pilot letter's written spelling is not independently legible.",
-            "offset": 21
-          }
-        ]
-      }
-    },
-    {
-      "type": "character",
-      "content": {
-        "text": "HENRY",
-        "spans": [
-          {
-            "text": "HENRY",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "dialogue",
-      "content": {
-        "text": "Stop!",
-        "spans": [
-          {
-            "text": "Stop!",
+            "text": "\"My dear Hairy-wairy,\nOften as you sit at table with my husband, probing deeply into the affairs of state, I long for the day when you will probe...\"",
             "styles": []
           }
         ],
@@ -8132,10 +9931,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "My god. Enough of this. Edmund, cease this outrage at once.",
+        "text": "Stop!\nMy God. Enough of this! Edmund, cease this outrage at once.",
         "spans": [
           {
-            "text": "My god. Enough of this. Edmund, cease this outrage at once.",
+            "text": "Stop!\nMy God. Enough of this! Edmund, cease this outrage at once.",
             "styles": []
           }
         ],
@@ -8158,10 +9957,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "My beloved father, whose first-born legitimate son will also rule the land of England, Wales, Scotland, and Ireland.\nThese letters speak of acts of love, between your wife and Donald, the gay dog of the glens.",
+        "text": "My beloved Father, whose first-born legitimate son will also rule the land of England, Wales, Scotland, and Ireland.\nThese letters speak of acts of love, between your wife and Donald, the gay dog of the glens.",
         "spans": [
           {
-            "text": "My beloved father, whose first-born legitimate son will also rule the land of England, Wales, Scotland, and Ireland.\nThese letters speak of acts of love, between your wife and Donald, the gay dog of the glens.",
+            "text": "My beloved Father, whose first-born legitimate son will also rule the land of England, Wales, Scotland, and Ireland.\nThese letters speak of acts of love, between your wife and Donald, the gay dog of the glens.",
             "styles": []
           }
         ],
@@ -8184,10 +9983,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "\"How I long to be in that kingdom between the saffron sheets where you and your ruler are the only rulers.\"\nAnd then acts of love consummation \"O you enormous Scotsman\" etcetera.\nAnd these letters are dated November and December 1526, which, Henry, in relation to your date of birth, is precisely nine months be...",
+        "text": "\"How I long to be in that kingdom between the saffron sheets where you and your ruler are the only rulers.\"\nAnd then acts of love consummation \"O you enormous Scotsman\" etcetera.\nAnd these letters are dated November and December fifteen twenty-six, which, Henry, in relation to your date of birth, is precisely nine months be...",
         "spans": [
           {
-            "text": "\"How I long to be in that kingdom between the saffron sheets where you and your ruler are the only rulers.\"\nAnd then acts of love consummation \"O you enormous Scotsman\" etcetera.\nAnd these letters are dated November and December 1526, which, Henry, in relation to your date of birth, is precisely nine months be...",
+            "text": "\"How I long to be in that kingdom between the saffron sheets where you and your ruler are the only rulers.\"\nAnd then acts of love consummation \"O you enormous Scotsman\" etcetera.\nAnd these letters are dated November and December fifteen twenty-six, which, Henry, in relation to your date of birth, is precisely nine months be...",
             "styles": []
           }
         ],
@@ -8210,10 +10009,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "But... after I was born.",
+        "text": "After I was born.",
         "spans": [
           {
-            "text": "But... after I was born.",
+            "text": "After I was born.",
             "styles": []
           }
         ],
@@ -8223,10 +10022,10 @@
     {
       "type": "character",
       "content": {
-        "text": "MCANGUS",
+        "text": "KING",
         "spans": [
           {
-            "text": "MCANGUS",
+            "text": "KING",
             "styles": []
           }
         ],
@@ -8253,6 +10052,19 @@
         "spans": [
           {
             "text": "EDMUND",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to McAngus)",
+        "spans": [
+          {
+            "text": "(to McAngus)",
             "styles": []
           }
         ],
@@ -8340,19 +10152,14 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "My lord, the reason I have gathered you all here today, is to try to get some proper justice meted out against this Scottish swine, who has clearly forged these obviously fake letters.",
+        "text": "My Lord, the reason I have gathered you all here today, is to try to get some proper justice meted out against this Scottish swine, who has clearly forged these obviously fake letters.",
         "spans": [
           {
-            "text": "My lord, the reason I have gathered you all here today, is to try to get some proper justice meted out against this Scottish swine, who has clearly forged these obviously fake letters.",
+            "text": "My Lord, the reason I have gathered you all here today, is to try to get some proper justice meted out against this Scottish swine, who has clearly forged these obviously fake letters.",
             "styles": []
           }
         ],
-        "notes": [
-          {
-            "text": "VARIANT 9 - 4 December 2026: Fresh and targeted recording ASR both support \"meted out\", correcting Addic7ed and Springfield's \"metered out\".",
-            "offset": 184
-          }
-        ]
+        "notes": []
       }
     },
     {
@@ -8408,6 +10215,19 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "EDMUND THROWS DOWN HIS GLOVE.",
+        "spans": [
+          {
+            "text": "EDMUND THROWS DOWN HIS GLOVE.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "MCANGUS",
@@ -8423,10 +10243,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "To the death?",
+        "text": "To the death!",
         "spans": [
           {
-            "text": "To the death?",
+            "text": "To the death!",
             "styles": []
           }
         ],
@@ -8605,10 +10425,10 @@
     {
       "type": "character",
       "content": {
-        "text": "PERCY",
+        "text": "BALDRICK",
         "spans": [
           {
-            "text": "PERCY",
+            "text": "BALDRICK",
             "styles": []
           }
         ],
@@ -8622,6 +10442,19 @@
         "spans": [
           {
             "text": "One of these handles is cracked. I'll, I'll replace it with another.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BALDRICK SWITCHES SWORDS.",
+        "spans": [
+          {
+            "text": "BALDRICK SWITCHES SWORDS.",
             "styles": []
           }
         ],
@@ -8746,6 +10579,19 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "EDMUND BESTS MCANGUS, BUT HIS COUP DE GRACE... FAILS.",
+        "spans": [
+          {
+            "text": "EDMUND BESTS MCANGUS, BUT HIS COUP DE GRACE... FAILS.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "BALDRICK",
@@ -8787,10 +10633,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "So! You try to fob me off with a wee trick sword would you!",
+        "text": "So! You try to fob me off with a wee trick sword would ye!",
         "spans": [
           {
-            "text": "So! You try to fob me off with a wee trick sword would you!",
+            "text": "So! You try to fob me off with a wee trick sword would ye!",
             "styles": []
           }
         ],
@@ -8800,10 +10646,10 @@
     {
       "type": "character",
       "content": {
-        "text": "EDMUND",
+        "text": "QUEEN",
         "spans": [
           {
-            "text": "EDMUND",
+            "text": "QUEEN",
             "styles": []
           }
         ],
@@ -8865,10 +10711,36 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Very well. I will be merciful, if Edmund himself begs for mercy.\nPlead on bended knees for your life!\nRepent your accusation of treason against me.\nCondone your father's gift of your Scottish lands to me.\nAnd swear you'll never set foot in them in your life, or it will be your death!",
+        "text": "Very well. I will be merciful, if Edmund himself begs for mercy.",
         "spans": [
           {
-            "text": "Very well. I will be merciful, if Edmund himself begs for mercy.\nPlead on bended knees for your life!\nRepent your accusation of treason against me.\nCondone your father's gift of your Scottish lands to me.\nAnd swear you'll never set foot in them in your life, or it will be your death!",
+            "text": "Very well. I will be merciful, if Edmund himself begs for mercy.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(forcing Edmund to his knees)",
+        "spans": [
+          {
+            "text": "(forcing Edmund to his knees)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Plead on bended knees for your life!\nRepent your accusation of treason against me.\nCondone your father's gift of your Scottish lands to me.\nAnd swear you'll never set foot in them in your life, or it will be your death!",
+        "spans": [
+          {
+            "text": "Plead on bended knees for your life!\nRepent your accusation of treason against me.\nCondone your father's gift of your Scottish lands to me.\nAnd swear you'll never set foot in them in your life, or it will be your death!",
             "styles": []
           }
         ],
@@ -8891,10 +10763,62 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I plead for god's mercy.\nI have been treacherous, selfish and disloyal.\nI have allowed the spirit of evil into my heart and it has set me against mother, brother, and friend.\nI beg your forgiveness, I'm in awe of your courage and wish you nothing but happiness and success with your new charge.\nBaldrick, I think I'm going to castrate you.\nBut first...",
+        "text": "I plead for God's mercy.\nI have been treacherous, selfish and disloyal.\nI have allowed the spirit of evil into my heart and it has set me against mother, brother, and friend.\nI beg your forgiveness, I'm in awe of your courage and wish you nothing but happiness and success with your new charge.",
         "spans": [
           {
-            "text": "I plead for god's mercy.\nI have been treacherous, selfish and disloyal.\nI have allowed the spirit of evil into my heart and it has set me against mother, brother, and friend.\nI beg your forgiveness, I'm in awe of your courage and wish you nothing but happiness and success with your new charge.\nBaldrick, I think I'm going to castrate you.\nBut first...",
+            "text": "I plead for God's mercy.\nI have been treacherous, selfish and disloyal.\nI have allowed the spirit of evil into my heart and it has set me against mother, brother, and friend.\nI beg your forgiveness, I'm in awe of your courage and wish you nothing but happiness and success with your new charge.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "HE GETS UP AND WALKS SLOWLY TO BALDRICK AND PERCY.",
+        "spans": [
+          {
+            "text": "HE GETS UP AND WALKS SLOWLY TO BALDRICK AND PERCY.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "EDMUND (CONT'D)",
+        "spans": [
+          {
+            "text": "EDMUND (CONT'D)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Baldrick, I think I'm going to castrate you.\nBut first...",
+        "spans": [
+          {
+            "text": "Baldrick, I think I'm going to castrate you.\nBut first...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(he whispers in Baldrick's ear)",
+        "spans": [
+          {
+            "text": "(he whispers in Baldrick's ear)",
             "styles": []
           }
         ],
@@ -8954,6 +10878,32 @@
       }
     },
     {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to Percy)",
+        "spans": [
+          {
+            "text": "(to Percy)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Go with him.",
+        "spans": [
+          {
+            "text": "Go with him.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "MCANGUS",
@@ -8976,12 +10926,7 @@
             "styles": []
           }
         ],
-        "notes": [
-          {
-            "text": "VARIANT 10 - 4 December 2026: Targeted recording ASR supports \"I ripped\" rather than Addic7ed's \"I rip\", and independently restores \"Hey!\" and \"some of the spice\" here. The remaining wording of McAngus's sentence follows Addic7ed because the ASR versions diverge.",
-            "offset": 89
-          }
-        ]
+        "notes": []
       }
     },
     {
@@ -9000,10 +10945,36 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes... I wouldn't pass water over Scotland.",
+        "text": "Yea...",
         "spans": [
           {
-            "text": "Yes... I wouldn't pass water over Scotland.",
+            "text": "Yea...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "parenthetical",
+      "content": {
+        "text": "(to himself)",
+        "spans": [
+          {
+            "text": "(to himself)",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "I wouldn't pass water over Scotland.",
+        "spans": [
+          {
+            "text": "I wouldn't pass water over Scotland.",
             "styles": []
           }
         ],
@@ -9013,10 +10984,23 @@
     {
       "type": "scene_heading",
       "content": {
-        "text": "SCENE 9 - KING'S CHAMBERS - MORNING",
+        "text": "SCENE 12 - INT. A DRAWING ROOM - ROYAL COURT - MORNING",
         "spans": [
           {
-            "text": "SCENE 9 - KING'S CHAMBERS - MORNING",
+            "text": "SCENE 12 - INT. A DRAWING ROOM - ROYAL COURT - MORNING",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "SCENE ZOOMS OUT FROM A HALF EATEN APPLE ON A BOOK. THE PRINCE IS PAINTING, THE QUEEN IS AT HER NEEDLEPOINT, THE KING PORES OVER CHARTS.",
+        "spans": [
+          {
+            "text": "SCENE ZOOMS OUT FROM A HALF EATEN APPLE ON A BOOK. THE PRINCE IS PAINTING, THE QUEEN IS AT HER NEEDLEPOINT, THE KING PORES OVER CHARTS.",
             "styles": []
           }
         ],
@@ -9065,10 +11049,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes my dear, I believe he is. He has much work to see to in Scotland.",
+        "text": "Yes, my dear, I believe he is. He has much work to see to in Scotland.",
         "spans": [
           {
-            "text": "Yes my dear, I believe he is. He has much work to see to in Scotland.",
+            "text": "Yes, my dear, I believe he is. He has much work to see to in Scotland.",
             "styles": []
           }
         ],
@@ -9098,21 +11082,16 @@
             "styles": []
           }
         ],
-        "notes": [
-          {
-            "text": "VARIANT 11 - 4 December 2026: Recording ASR supports \"thought\", correcting the subtitles' \"I though\". Later, their run-together \"mylady\" is rendered as the direct address \"my lady\".",
-            "offset": 121
-          }
-        ]
+        "notes": []
       }
     },
     {
       "type": "character",
       "content": {
-        "text": "KING",
+        "text": "HENRY",
         "spans": [
           {
-            "text": "KING",
+            "text": "HENRY",
             "styles": []
           }
         ],
@@ -9122,10 +11101,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "By the way, those letters turned out to be French forgeries. And apparently Edmund has actually found a Frenchman who admitted to it.",
+        "text": "Ooh, by the way, those letters turned out to be French forgeries. And apparently Edmund has actually found a Frenchman who admitted to it.",
         "spans": [
           {
-            "text": "By the way, those letters turned out to be French forgeries. And apparently Edmund has actually found a Frenchman who admitted to it.",
+            "text": "Ooh, by the way, those letters turned out to be French forgeries. And apparently Edmund has actually found a Frenchman who admitted to it.",
             "styles": []
           }
         ],
@@ -9161,10 +11140,10 @@
     {
       "type": "character",
       "content": {
-        "text": "KING",
+        "text": "HENRY",
         "spans": [
           {
-            "text": "KING",
+            "text": "HENRY",
             "styles": []
           }
         ],
@@ -9174,10 +11153,23 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Now he and McAngus are on awfully good terms.",
+        "text": "And now he and McAngus are on awfully good terms.",
         "spans": [
           {
-            "text": "Now he and McAngus are on awfully good terms.",
+            "text": "And now he and McAngus are on awfully good terms.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "transition",
+      "content": {
+        "text": ">CUT TO:",
+        "spans": [
+          {
+            "text": ">CUT TO:",
             "styles": []
           }
         ],
@@ -9187,10 +11179,23 @@
     {
       "type": "scene_heading",
       "content": {
-        "text": "SCENE 10 - CASTLE TOWER - MORNING",
+        "text": "SCENE 13 - EXT. CASTLE TOWER - MORNING",
         "spans": [
           {
-            "text": "SCENE 10 - CASTLE TOWER - MORNING",
+            "text": "SCENE 13 - EXT. CASTLE TOWER - MORNING",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND IS SHOWING MCANGUS A VIEW OF HIS ESTATES.",
+        "spans": [
+          {
+            "text": "EDMUND IS SHOWING MCANGUS A VIEW OF HIS ESTATES.",
             "styles": []
           }
         ],
@@ -9250,6 +11255,19 @@
       }
     },
     {
+      "type": "action",
+      "content": {
+        "text": "HE SHOWS MCANGUS A CANNON.",
+        "spans": [
+          {
+            "text": "HE SHOWS MCANGUS A CANNON.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "type": "character",
       "content": {
         "text": "EDMUND",
@@ -9265,10 +11283,23 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Then of course this is one of my own...\nCome.",
+        "text": "Then of course this is one of my own...",
         "spans": [
           {
-            "text": "Then of course this is one of my own...\nCome.",
+            "text": "Then of course this is one of my own...",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "transition",
+      "content": {
+        "text": ">CUT TO:",
+        "spans": [
+          {
+            "text": ">CUT TO:",
             "styles": []
           }
         ],
@@ -9278,10 +11309,49 @@
     {
       "type": "action",
       "content": {
-        "text": "BACK IN THE KING'S CHAMBERS.",
+        "text": "BACK IN THE DRAWING ROOM. A KNOCK.",
         "spans": [
           {
-            "text": "BACK IN THE KING'S CHAMBERS.",
+            "text": "BACK IN THE DRAWING ROOM. A KNOCK.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "character",
+      "content": {
+        "text": "QUEEN",
+        "spans": [
+          {
+            "text": "QUEEN",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "dialogue",
+      "content": {
+        "text": "Come.",
+        "spans": [
+          {
+            "text": "Come.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "PERCY ENTERS.",
+        "spans": [
+          {
+            "text": "PERCY ENTERS.",
             "styles": []
           }
         ],
@@ -9330,10 +11400,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Yes, my lady.",
+        "text": "Yes, my Lady.",
         "spans": [
           {
-            "text": "Yes, my lady.",
+            "text": "Yes, my Lady.",
             "styles": []
           }
         ],
@@ -9356,10 +11426,10 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "I think Lord McAngus is just about to leave.\nThank you Percy, now where's Edmund?",
+        "text": "Oh, I think Lord McAngus is just about to leave.\nThank you Percy, now where's Edmund?",
         "spans": [
           {
-            "text": "I think Lord McAngus is just about to leave.\nThank you Percy, now where's Edmund?",
+            "text": "Oh, I think Lord McAngus is just about to leave.\nThank you Percy, now where's Edmund?",
             "styles": []
           }
         ],
@@ -9386,6 +11456,58 @@
         "spans": [
           {
             "text": "I believe he's giving Lord McAngus a last look around the castle.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "transition",
+      "content": {
+        "text": ">CUT TO:",
+        "spans": [
+          {
+            "text": ">CUT TO:",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "MCANGUS ON THE TOWER BATTLEMENTS, PEERING INTO EDMUND'S CANNON. EDMUND HOLDS A LIT TAPER.",
+        "spans": [
+          {
+            "text": "MCANGUS ON THE TOWER BATTLEMENTS, PEERING INTO EDMUND'S CANNON. EDMUND HOLDS A LIT TAPER.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "transition",
+      "content": {
+        "text": ">CUT TO:",
+        "spans": [
+          {
+            "text": ">CUT TO:",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "BACK IN THE DRAWING ROOM.",
+        "spans": [
+          {
+            "text": "BACK IN THE DRAWING ROOM.",
             "styles": []
           }
         ],
@@ -9434,10 +11556,10 @@
     {
       "type": "character",
       "content": {
-        "text": "HENRY",
+        "text": "QUEEN",
         "spans": [
           {
-            "text": "HENRY",
+            "text": "QUEEN",
             "styles": []
           }
         ],
@@ -9486,10 +11608,10 @@
     {
       "type": "character",
       "content": {
-        "text": "QUEEN",
+        "text": "HENRY",
         "spans": [
           {
-            "text": "QUEEN",
+            "text": "HENRY",
             "styles": []
           }
         ],
@@ -9503,6 +11625,19 @@
         "spans": [
           {
             "text": "The drains.",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND RUSHES IN.",
+        "spans": [
+          {
+            "text": "EDMUND RUSHES IN.",
             "styles": []
           }
         ],
@@ -9525,28 +11660,36 @@
     {
       "type": "dialogue",
       "content": {
-        "text": "Mother, father, you must come quickly, there's been a terrible accident!",
+        "text": "Mother, Father, you must come quickly, there's been a terrible accident!",
         "spans": [
           {
-            "text": "Mother, father, you must come quickly, there's been a terrible accident!",
+            "text": "Mother, Father, you must come quickly, there's been a terrible accident!",
             "styles": []
           }
         ],
-        "notes": [
+        "notes": []
+      }
+    },
+    {
+      "type": "action",
+      "content": {
+        "text": "EDMUND LOOKS AT PERCY AND RAISES HIS HANDS IN A GESTURE OF VICTORY.",
+        "spans": [
           {
-            "text": "VARIANT 12 - 4 December 2026: Targeted recording ASR clearly supports \"there's been a terrible accident\" and no extra word; Addic7ed and Springfield's \"terrible took accident\" is therefore treated as a subtitle error. No accident mechanism or off-screen outcome is inferred.",
-            "offset": 72
+            "text": "EDMUND LOOKS AT PERCY AND RAISES HIS HANDS IN A GESTURE OF VICTORY.",
+            "styles": []
           }
-        ]
+        ],
+        "notes": []
       }
     },
     {
       "type": "scene_heading",
       "content": {
-        "text": "SCENE 11 - CLOSING CREDITS",
+        "text": "SCENE 14 - CLOSING CREDITS",
         "spans": [
           {
-            "text": "SCENE 11 - CLOSING CREDITS",
+            "text": "SCENE 14 - CLOSING CREDITS",
             "styles": []
           }
         ],
@@ -9556,49 +11699,10 @@
     {
       "type": "centered",
       "content": {
-        "text": "THE BLACK ADDER",
+        "text": "THE\nBLACK\nADDER\nBy\nRichard Curtis\nAnd\nRowan Atkinson",
         "spans": [
           {
-            "text": "THE BLACK ADDER",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "action",
-      "content": {
-        "text": "CLOSING CREDITS ROLL.",
-        "spans": [
-          {
-            "text": "CLOSING CREDITS ROLL.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "action",
-      "content": {
-        "text": "THE FAMILY COAT OF ARMS.",
-        "spans": [
-          {
-            "text": "THE FAMILY COAT OF ARMS.",
-            "styles": []
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
-      "type": "centered",
-      "content": {
-        "text": "Veni Vidi Castratavi Illegitimos",
-        "spans": [
-          {
-            "text": "Veni Vidi Castratavi Illegitimos",
+            "text": "THE\nBLACK\nADDER\nBy\nRichard Curtis\nAnd\nRowan Atkinson",
             "styles": []
           }
         ],
@@ -9608,16 +11712,56 @@
     {
       "type": "boneyard",
       "content": {
-        "text": "CLOSING CREDITS - RECORDING OCR, 4 DECEMBER 2026\n\nBy RICHARD CURTIS and ROWAN ATKINSON\n\nPrince Edmund - ROWAN ATKINSON\nThe King - JOHN SAVIDENT\nThe Queen - ELSPET GRAY\nPrince Henry - ROBERT BATHURST\nPercy - TIM McINNERNY\nBaldrick - PHILIP FOX\nMcAngus - ALEX NORTON\nRudkin - SIMON GIPPS-KENT\nJesuit - OENGUS MACNAMARA\n\nMusic - HOWARD GOODALL\nFight Arranger - MALCOLM RANSON\nSenior Cameraman - PETE WARE\nVision Mixer - ANGELA WILSON\nProperties Buyer - TRICIA RUDDELL\nVisual Effects - JOHN BRACE\nV.T. Editor - GRAHAM HUTCHINGS\nTechnical Manager - DAVE HARE\nGraphic Designer - MARC ORTMANS\nCostume Designer - RICHARD CROFT\nMake-Up Artist - JILL SHARDLOW\nProduction Team - CAMILLA HOWARD, HILARY BEVAN JONES\nLighting - PETER WINN\nSound - RICHARD CHAMBERLAIN\nProduction Manager - MICHAEL LEGGO\nDesigners - ROGER CANN, PHILIP LINDLEY\nProducer - GEOFF POSNER\n\nThe final copyright wording and year are not reliably legible in the available OCR and are not asserted.",
+        "text": "CLOSING CREDITS - Local MPV, 6 DECEMBER 2026\n\nPrince Edmund ..... ROWAN ATKINSON\nThe King .......... JOHN SAVIDENT\nThe Queen ......... ELSPET GRAY\nPrince Henry ...... ROBERT BATHURST\nPercy ............. TIM McINNERNY\nBaldrick .......... PHILIP FOX\nMcAngus ........... ALEX NORTON\nRudkin ............ SIMON GIPPS-KENT\nJesuit ............ OENGUS MACNAMARA\n\nMusic ............. HOWARD GOODALL\nFight Arranger .... MALCOLM RANSON\nSenior Cameraman .. PETE WARE\nVision Mixer ...... ANGELA WILSON\nProperties Buyer .. TRICIA RUDDELL\nVisual Effects .... JOHN BRACE\nV.T. Editor ....... GRAHAM HUTCHINGS\nTechnical Manager . DAVE HARE\nGraphic Designer .. MARC ORTMANS\nCostume Designer .. RICHARD CROFT\nMake-Up Artist .... JILL SHARDLOW\nProduction Team ... CAMILLA HOWARD, HILARY BEVAN JONES\nLighting .......... PETER WINN\nSound ............. RICHARD CHAMBERLAIN\nProduction Manager  MICHAEL LEGGO\nDesigners ......... ROGER CANN, PHILIP LINDLEY\nProducer .......... GEOFF POSNER\n\nBBC MCMLXXXII",
         "spans": [
           {
-            "text": "CLOSING CREDITS - RECORDING OCR, 4 DECEMBER 2026\n\nBy RICHARD CURTIS and ROWAN ATKINSON\n\nPrince Edmund - ROWAN ATKINSON\nThe King - JOHN SAVIDENT\nThe Queen - ELSPET GRAY\nPrince Henry - ROBERT BATHURST\nPercy - TIM McINNERNY\nBaldrick - PHILIP FOX\nMcAngus - ALEX NORTON\nRudkin - SIMON GIPPS-KENT\nJesuit - OENGUS MACNAMARA\n\nMusic - HOWARD GOODALL\nFight Arranger - MALCOLM RANSON\nSenior Cameraman - PETE WARE\nVision Mixer - ANGELA WILSON\nProperties Buyer - TRICIA RUDDELL\nVisual Effects - JOHN BRACE\nV.T. Editor - GRAHAM HUTCHINGS\nTechnical Manager - DAVE HARE\nGraphic Designer - MARC ORTMANS\nCostume Designer - RICHARD CROFT\nMake-Up Artist - JILL SHARDLOW\nProduction Team - CAMILLA HOWARD, HILARY BEVAN JONES\nLighting - PETER WINN\nSound - RICHARD CHAMBERLAIN\nProduction Manager - MICHAEL LEGGO\nDesigners - ROGER CANN, PHILIP LINDLEY\nProducer - GEOFF POSNER\n\nThe final copyright wording and year are not reliably legible in the available OCR and are not asserted.",
+            "text": "CLOSING CREDITS - Local MPV, 6 DECEMBER 2026\n\nPrince Edmund ..... ROWAN ATKINSON\nThe King .......... JOHN SAVIDENT\nThe Queen ......... ELSPET GRAY\nPrince Henry ...... ROBERT BATHURST\nPercy ............. TIM McINNERNY\nBaldrick .......... PHILIP FOX\nMcAngus ........... ALEX NORTON\nRudkin ............ SIMON GIPPS-KENT\nJesuit ............ OENGUS MACNAMARA\n\nMusic ............. HOWARD GOODALL\nFight Arranger .... MALCOLM RANSON\nSenior Cameraman .. PETE WARE\nVision Mixer ...... ANGELA WILSON\nProperties Buyer .. TRICIA RUDDELL\nVisual Effects .... JOHN BRACE\nV.T. Editor ....... GRAHAM HUTCHINGS\nTechnical Manager . DAVE HARE\nGraphic Designer .. MARC ORTMANS\nCostume Designer .. RICHARD CROFT\nMake-Up Artist .... JILL SHARDLOW\nProduction Team ... CAMILLA HOWARD, HILARY BEVAN JONES\nLighting .......... PETER WINN\nSound ............. RICHARD CHAMBERLAIN\nProduction Manager  MICHAEL LEGGO\nDesigners ......... ROGER CANN, PHILIP LINDLEY\nProducer .......... GEOFF POSNER\n\nBBC MCMLXXXII",
             "styles": []
           }
         ],
         "notes": []
       },
-      "label": "CLOSING CREDITS - RECORDING OCR, 4 DECEMBER 2026"
+      "label": "CLOSING CREDITS - Local MPV, 6 DECEMBER 2026"
+    },
+    {
+      "type": "centered",
+      "content": {
+        "text": "IMAGE OF BLACKADDER FAMILY CREST",
+        "spans": [
+          {
+            "text": "IMAGE OF BLACKADDER FAMILY CREST",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "centered",
+      "content": {
+        "text": "Castratavi\nVeni Vidi Illegitimos",
+        "spans": [
+          {
+            "text": "Castratavi\nVeni Vidi Illegitimos",
+            "styles": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "type": "boneyard",
+      "content": {
+        "text": "BLACKADDER COAT OF ARMS (BLAZON)\n\nArms: Gules, in dexter chief a skull argent, in sinister chief a hand appaumé argent distilling drops of blood gules; in base, a chain or suspended from an annulet at the fess point and descending in chevron inverted, terminating in two sickles (or claws) or, enclosing a naked man embowed backwards proper, transfixed by a sword and an arrow. (The figure in base is the least certain part; it could also be read as a man contorted or in torment transfixed by a dagger and a barbed arrow.)\n\nCrest: Issuant from a coronet (strawberry leaves with pearls, an earl's or similar rank) an adder sable, marked with a zigzag argent, coiled (nowed) and descending behind the escutcheon. (The head is hooded like a cobra, but the zigzag marking is the viper's, so \"adder\" is the intended reading.)\n\nMantling: Gules, doubled argent. (Looks like batwing-shaped drapery, though conventional mantling.)\n\nSupporters: Dexter and sinister, a dragon sable, winged and membraned gules, langued and barbed gules, combatant (facing the shield), standing upon a compartment of rocks or cogwork.\n\nBehind the shield: On either side, a battle-axe and a trident in saltire, with a spiked mace (morning star) behind each; the sinister side may also show a club or similar weapon.\n\nMotto: On a scroll in chief (upper scroll): \"Castratavi\". On a scroll in base (lower scroll): \"Veni Vidi Illegitimos\".",
+        "spans": [
+          {
+            "text": "BLACKADDER COAT OF ARMS (BLAZON)\n\nArms: Gules, in dexter chief a skull argent, in sinister chief a hand appaumé argent distilling drops of blood gules; in base, a chain or suspended from an annulet at the fess point and descending in chevron inverted, terminating in two sickles (or claws) or, enclosing a naked man embowed backwards proper, transfixed by a sword and an arrow. (The figure in base is the least certain part; it could also be read as a man contorted or in torment transfixed by a dagger and a barbed arrow.)\n\nCrest: Issuant from a coronet (strawberry leaves with pearls, an earl's or similar rank) an adder sable, marked with a zigzag argent, coiled (nowed) and descending behind the escutcheon. (The head is hooded like a cobra, but the zigzag marking is the viper's, so \"adder\" is the intended reading.)\n\nMantling: Gules, doubled argent. (Looks like batwing-shaped drapery, though conventional mantling.)\n\nSupporters: Dexter and sinister, a dragon sable, winged and membraned gules, langued and barbed gules, combatant (facing the shield), standing upon a compartment of rocks or cogwork.\n\nBehind the shield: On either side, a battle-axe and a trident in saltire, with a spiked mace (morning star) behind each; the sinister side may also show a club or similar weapon.\n\nMotto: On a scroll in chief (upper scroll): \"Castratavi\". On a scroll in base (lower scroll): \"Veni Vidi Illegitimos\".",
+            "styles": []
+          }
+        ],
+        "notes": []
+      },
+      "label": "BLACKADDER COAT OF ARMS (BLAZON)"
     }
   ],
   "warnings": []
