@@ -30,3 +30,7 @@ The AST toolchain defaults to the sibling `fountain-conformance` and `fountain-j
 - `FOUNTAIN_JS_PATH` — path to the parser adapter JavaScript file.
 
 The current move was not committed or pushed. The next Astro implementation phase should use `docs/2026-12-04-astro-migration-plan.md`.
+
+## Blue-sky material
+
+See `docs/2026-12-07-blue-sky-riff-list.md` for optional, uncommitted fun ideas: deterministic quote of the day, turnip ratings, character Top Trumps, Mrs Miggins' recipe book, Ask the Wisewoman, Ask Doctor Leech, Prince George's fashion guide, the Historical Accuracy Department, and clearly labelled alternative-history experiments.

@@ -241,6 +241,7 @@ def build_profiles() -> None:
     <nav class="site-links" aria-label="Main navigation">
       <a href="../../index.html">Episodes</a><a href="../characters.html">Characters</a>
       <a href="../../quiz/index.html">Quizzes</a><a href="../../search/index.html">Search</a>
+      <a href="../../fun.html">Fun</a><a href="../../about.html">About</a>
     </nav>
   </div></header>
   <main class="container character-profile">
@@ -249,6 +250,7 @@ def build_profiles() -> None:
     <article>{body}</article>
     <p class="source-link"><a href="../{source.name}">View Markdown source</a></p>
   </main>
+<footer class="site-footer">Unofficial fan transcriptions. Blackadder is (c) the BBC and its writers. Something wrong? <a href="../../takedown/index.html">Corrections and takedowns</a>.</footer>
 </body>
 </html>
 '''
@@ -283,6 +285,7 @@ def build_image_gallery() -> None:
     <nav class="site-links" aria-label="Main navigation">
       <a href="../index.html">Episodes</a><a href="../characters/characters.html">Characters</a>
       <a href="../quiz/index.html">Quizzes</a><a href="../search/index.html">Search</a>
+      <a href="../fun.html">Fun</a><a href="../about.html">About</a>
     </nav>
   </div></header>
   <main class="container">
@@ -294,6 +297,7 @@ def build_image_gallery() -> None:
     <ul class="biography-links">{''.join(rows)}
     </ul>
   </main>
+<footer class="site-footer">Unofficial fan transcriptions. Blackadder is (c) the BBC and its writers. Something wrong? <a href="../takedown/index.html">Corrections and takedowns</a>.</footer>
 </body>
 </html>
 '''
@@ -340,7 +344,7 @@ def series_page(series: dict[str, str], catalog: dict[str, str], records: list[d
 <body class="series-page series-{series["key"]}">
   <header class="site-header"><div class="header-inner">
     <a class="site-logo" href="../index.html">Blackadder <span>Transcripts</span></a>
-    <nav class="site-links" aria-label="Main navigation"><a href="../index.html">Episodes</a><a href="../characters/characters.html">Characters</a><a href="../quiz/index.html">Quizzes</a><a href="../search/index.html">Search</a></nav>
+    <nav class="site-links" aria-label="Main navigation"><a href="../index.html">Episodes</a><a href="../characters/characters.html">Characters</a><a href="../quiz/index.html">Quizzes</a><a href="../search/index.html">Search</a><a href="../fun.html">Fun</a><a href="../about.html">About</a></nav>
   </div></header>
   <main class="container series-landing">
     <p class="series-breadcrumb"><a href="../index.html">Episode catalogue</a> / Series {number}</p>
@@ -366,6 +370,7 @@ def series_page(series: dict[str, str], catalog: dict[str, str], records: list[d
     </div>
     <nav class="series-neighbours" aria-label="Other series">{neighbour_links}</nav>
   </main>
+<footer class="site-footer">Unofficial fan transcriptions. Blackadder is (c) the BBC and its writers. Something wrong? <a href="../takedown/index.html">Corrections and takedowns</a>.</footer>
 </body>
 </html>
 '''
@@ -435,6 +440,7 @@ def document_page(key: str, title: str, synopsis: str, body: dict | None, valida
     <nav class="site-links" aria-label="Main navigation">
       <a href="../index.html">Episodes</a><a href="../characters/characters.html">Characters</a>
       <a href="../quiz/index.html">Quizzes</a><a href="../search/index.html">Search</a>
+      <a href="../fun.html">Fun</a><a href="../about.html">About</a>
     </nav>
   </div></header>
   <main class="container transcript-page">
@@ -445,6 +451,7 @@ def document_page(key: str, title: str, synopsis: str, body: dict | None, valida
     {formats}
     <article class="script">{content}</article>
   </main>
+  <footer class="site-footer">Unofficial fan transcriptions. Blackadder is (c) the BBC and its writers. Something wrong? <a href="../takedown/index.html">Corrections and takedowns</a>.</footer>
   <script>
     (() => {{
       const button = document.getElementById('toggle-notes');

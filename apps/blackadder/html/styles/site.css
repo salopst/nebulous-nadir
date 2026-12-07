@@ -1016,6 +1016,74 @@ body {
 .series-neighbours a { color: var(--series-accent); font-weight: 600; }
 @media (max-width: 760px) { .series-hero, .series-content-grid { grid-template-columns: 1fr; } .series-hero img { min-height: 220px; max-height: 360px; } }
 
+.site-footer {
+  margin: 3rem 0 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.site-footer a,
+.takedown a,
+.fan-signoff a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.prose {
+  max-width: 78ch;
+}
+
+.prose p {
+  margin: 1rem 0;
+  line-height: 1.65;
+}
+
+.riff-kicker {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-style: italic;
+  letter-spacing: 0.03em;
+}
+
+.riff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.riff-card {
+  padding: 1rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: var(--card-radius);
+  background: var(--surface-card);
+}
+
+.riff-card h2,
+.riff-card h3 {
+  margin-top: 0;
+}
+
+.takedown {
+  margin: 2rem 0;
+  padding: 1rem;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: var(--card-radius);
+  background: var(--surface-card);
+}
+
+.takedown summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.fan-signoff {
+  margin-top: 2rem;
+  font-style: italic;
+}
+
 /* ==========================================================================
    10. Responsive Breakpoints
    ========================================================================== */

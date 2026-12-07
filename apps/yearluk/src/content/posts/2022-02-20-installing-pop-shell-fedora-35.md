@@ -1,9 +1,10 @@
 ---
 title: "Installing Pop Shell Tiling Window Manager on Fedora 35"
-description: "Install Pop Shell tiling on Fedora 35, with source-build steps plus Adwaita, Pop!_OS GTK, and Nord terminal themes."
-pubDatetime: 2022-02-20T02:44:35Z
+author: "salopst"
+pubDatetime: 2022-02-20T02:52:15Z
 updated:author: yearluk
 origin: scratch
+description: "Install Pop Shell tiling on Fedora 35, with source-build steps plus Adwaita, Pop!_OS GTK, and Nord terminal themes."
 images:
 tags:
 - desktop
