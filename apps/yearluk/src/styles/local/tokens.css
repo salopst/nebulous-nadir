@@ -21,23 +21,33 @@
 
 :root {
   /* Old scales, kept by their old names so ported CSS still resolves. */
-  --warm-0: #25241f;  --warm-1: #33312a;  --warm-2: #4a473c;
-  --warm-3: #6b675b;  --warm-4: #8f897a;  --warm-5: #b0ab9c;
-  --warm-6: #d4cbb3;  --warm-7: #ede6d4;  --paper: #fcfaf0;
+  --warm-0: #25241f;
+  --warm-1: #33312a;
+  --warm-2: #4a473c;
+  --warm-3: #6b675b;
+  --warm-4: #8f897a;
+  --warm-5: #b0ab9c;
+  --warm-6: #d4cbb3;
+  --warm-7: #ede6d4;
+  --paper: #fcfaf0;
 
-  --sage-0: #2e3a28;  --sage-1: #46533f;  --sage-2: #4d7a4e;
-  --sage-3: #669a68;  --sage-4: #8fb573;  --sage-5: #dde6c8;
+  --sage-0: #2e3a28;
+  --sage-1: #46533f;
+  --sage-2: #4d7a4e;
+  --sage-3: #669a68;
+  --sage-4: #8fb573;
+  --sage-5: #dde6c8;
 }
 
 /* ---------- Colour: light ---------- */
 html:root,
 html[data-theme="light"] {
-  --bg:        var(--paper);
+  --bg: var(--paper);
   --bg-raised: var(--warm-7);
-  --fg:        var(--warm-0);
-  --fg-muted:  var(--warm-3);
-  --border:    var(--warm-6);
-  --sage:      var(--sage-2);
+  --fg: var(--warm-0);
+  --fg-muted: var(--warm-3);
+  --border: var(--warm-6);
+  --sage: var(--sage-2);
   --selection: var(--sage-5);
 
   /* new, used by prose.css */
@@ -47,12 +57,12 @@ html[data-theme="light"] {
 
 /* ---------- Colour: dark (must stay after light) ---------- */
 html[data-theme="dark"] {
-  --bg:        var(--warm-0);
+  --bg: var(--warm-0);
   --bg-raised: var(--warm-1);
-  --fg:        var(--warm-7);
-  --fg-muted:  var(--warm-5);
-  --border:    var(--warm-2);
-  --sage:      var(--sage-4);
+  --fg: var(--warm-7);
+  --fg-muted: var(--warm-5);
+  --border: var(--warm-2);
+  --sage: var(--sage-4);
   --selection: var(--sage-1);
 
   --table-head-bg: var(--sage-1);
@@ -63,24 +73,25 @@ html[data-theme="dark"] {
    Self-hosted faces from fonts.css are first in each stack. SBL faces
    carry unicode ranges for Greek and Hebrew; other glyphs fall through. */
 html:root:root {
-  --font-body: 'SBL Greek', 'SBL Hebrew', 'Body Serif',
-               var(--font-serif), Georgia, 'Times New Roman', serif;
-  --font-heading: 'SBL Greek', 'SBL Hebrew', 'Heading Sans',
-               Seravek, 'Gill Sans Nova', Calibri, 'Segoe UI',
-               system-ui, sans-serif;
+  --font-body:
+    "SBL Greek", "SBL Hebrew", "Body Serif", var(--font-serif), Georgia,
+    "Times New Roman", serif;
+  --font-heading:
+    "SBL Greek", "SBL Hebrew", "Heading Sans", Seravek, "Gill Sans Nova",
+    Calibri, "Segoe UI", system-ui, sans-serif;
   /* Sage sets chrome (nav, dates, TOC, captions) in mono; the old
      site used the humanist sans. */
-  --font-ui:   var(--font-heading);
-  --font-code: var(--font-mono), ui-monospace, 'SF Mono', Menlo,
-               Consolas, monospace;
+  --font-ui: var(--font-heading);
+  --font-code:
+    var(--font-mono), ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   /* New: caps-only Cinzel subset. Always pair with uppercase. */
-  --font-display: 'Inscription Display', 'Heading Sans', serif;
+  --font-display: "Inscription Display", "Heading Sans", serif;
 
   /* Sage's scale is tuned to Newsreader. Garamond is smaller on the
      body, and narrower per character, so nudge both. */
-  --text-body: 1.25rem;                       /* 20px, as the old site */
-  --char: calc(var(--text-body) * 0.44);      /* keeps ~66-71ch measure */
-  --heading-weight: 500;                      /* Alegreya Sans has 400/500/700 */
+  --text-body: 1.25rem; /* 20px, as the old site */
+  --char: calc(var(--text-body) * 0.44); /* keeps ~66-71ch measure */
+  --heading-weight: 500; /* Alegreya Sans has 400/500/700 */
   --heading-tracking: 0;
-  --ui-size: 0.92rem;                         /* sans reads smaller than mono */
+  --ui-size: 0.92rem; /* sans reads smaller than mono */
 }

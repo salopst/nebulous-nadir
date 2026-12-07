@@ -20,7 +20,7 @@ export { BLOG_PATH };
 export function defineSageCollections({ author }: { author: string }) {
   const posts = defineCollection({
     loader: contentGlob(`./${BLOG_PATH}`),
-    schema: ({ }) =>
+    schema: () =>
       z.object({
         title: z.string(),
         author: z.string().default(author),
@@ -29,20 +29,31 @@ export function defineSageCollections({ author }: { author: string }) {
         featured: z.boolean().optional(),
         draft: z.boolean().optional(),
         origin: z
-          .enum(["posterous", "blogger", "wordpress", "hugo", "astro", "scratch"])
-          .default("astro").optional(),
+          .enum([
+            "posterous",
+            "blogger",
+            "wordpress",
+            "hugo",
+            "astro",
+            "scratch",
+          ])
+          .default("astro")
+          .optional(),
         canonicalURL: z.string().optional(), // replaces hugoSlug
         tags: z.array(z.string()).default(["others"]),
         /** Groups posts into an ordered series (ordered by pubDatetime). */
         series: z.string().optional(),
-        ogImage: z.union([z.string(), z.record(z.string(), z.any())]).optional(),
+        ogImage: z
+          .union([z.string(), z.record(z.string(), z.any())])
+          .optional(),
         // inline post image
         image: z
-         .object({
-          src: z.string().min(1),
-          alt: z.string().min(1).trim(),
+          .object({
+            src: z.string().min(1),
+            alt: z.string().min(1).trim(),
           })
-          .strict().optional(),
+          .strict()
+          .optional(),
         description: z.string().optional(),
         hideEditPost: z.boolean().optional(),
         timezone: z.string().optional(),

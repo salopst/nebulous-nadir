@@ -17,8 +17,7 @@ export default defineSageConfig({
   },
   home: {
     title: "yearl.uk",
-    intro:
-      "Reanimation of ye olde blogge.",
+    intro: "Reanimation of ye olde blogge.",
   },
   // GitHub-backed comments; works on any static host. Needs the utterances
   // app installed on the repo: https://github.com/apps/utterances
@@ -46,12 +45,11 @@ export default defineSageConfig({
     search: "pagefind",
   },
   socials: [
-    { name: "mail",     url: "mailto:stephen@yearl.us" },
-    { name: "github",   url: "https://github.com/salopst" },
-    { name: "x",        url: "https://x.com/salopst" },
-    { name: "insta",    url: "https://instagram.com/stephen.yearl/" },
+    { name: "mail", url: "mailto:stephen@yearl.us" },
+    { name: "github", url: "https://github.com/salopst" },
+    { name: "x", url: "https://x.com/salopst" },
+    { name: "insta", url: "https://instagram.com/stephen.yearl/" },
     { name: "linkedIn", url: "https://linkedin.com/stephen.yearl/" },
-    
   ],
   // shareLinks: defaults to X, LinkedIn, Bluesky, Reddit, Hacker News and email.
 });

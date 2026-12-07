@@ -18,7 +18,10 @@ const locale = Astro.currentLocale ?? config.site.lang;
 ---
 
 <li class="post-card">
-  <a href={getPostUrl({ id, filePath, data }, Astro.currentLocale)} class="group block">
+  <a
+    href={getPostUrl({ id, filePath, data }, Astro.currentLocale)}
+    class="group block"
+  >
     {image && (
       <Image
         src={image.src}
@@ -51,8 +54,12 @@ const locale = Astro.currentLocale ?? config.site.lang;
     padding-block: 1.4rem;
     border-bottom: 1px solid var(--border);
   }
-  .post-card:last-child { border-bottom: 0; }
-  .post-card > a { text-decoration: none; }
+  .post-card:last-child {
+    border-bottom: 0;
+  }
+  .post-card > a {
+    text-decoration: none;
+  }
   .card-image {
     display: block;
     width: min(100%, 42rem);

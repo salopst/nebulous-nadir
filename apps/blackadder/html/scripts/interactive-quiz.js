@@ -788,7 +788,7 @@
               }
             }
           }
-        } catch (err) {
+        } catch {
           /* Ignore storage unavailability */
         }
       }
@@ -804,7 +804,7 @@
               stats: appState.stats
             });
           }
-        } catch (err) {
+        } catch {
           /* Ignore storage errors */
         }
       }

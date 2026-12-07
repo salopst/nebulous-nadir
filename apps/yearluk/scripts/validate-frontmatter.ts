@@ -176,7 +176,9 @@ function resolveTargetDir(
   if (env.NEWBLOG && env.NEWBLOG.trim().length > 0) {
     const envPath = env.NEWBLOG.trim();
     const suffix = path.join("src", "content", "posts");
-    const resolved = envPath.endsWith(suffix) ? envPath : path.join(envPath, suffix);
+    const resolved = envPath.endsWith(suffix)
+      ? envPath
+      : path.join(envPath, suffix);
     return { dir: path.resolve(resolved), source: "env.NEWBLOG" };
   }
 
@@ -268,7 +270,10 @@ function lockDateLine(
 ): { text: string; changed: boolean } {
   const re = new RegExp(`^(${escapeRe(key)}\\s*:\\s*).+?\\s*$`, "m");
   if (!re.test(frontmatter)) return { text: frontmatter, changed: false };
-  const text = frontmatter.replace(re, (_m, prefix: string) => `${prefix}${iso}`);
+  const text = frontmatter.replace(
+    re,
+    (_m, prefix: string) => `${prefix}${iso}`
+  );
   return { text, changed: text !== frontmatter };
 }
 
@@ -283,7 +288,7 @@ function closestKey(key: string): string | undefined {
   const alias = LEGACY_DATE_ALIASES[key];
   if (alias) return alias;
   const lower = key.toLowerCase();
-  return KNOWN_KEYS.find((k) => k.toLowerCase() === lower);
+  return KNOWN_KEYS.find(k => k.toLowerCase() === lower);
 }
 
 function main(): number {
@@ -445,7 +450,9 @@ function main(): number {
   const passed = files.length - failed;
   console.log(`\n${passed}/${files.length} files passed.`);
   if (cli.write) {
-    console.log(`${changedCount} file(s) ${cli.dryRun ? "would be updated" : "updated"}.`);
+    console.log(
+      `${changedCount} file(s) ${cli.dryRun ? "would be updated" : "updated"}.`
+    );
   }
 
   return failed > 0 ? 1 : 0;

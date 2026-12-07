@@ -1,44 +1,71 @@
 ---
 // apps/yearluk/components/SiteWord.astro
-import { pickWord, dayKey, POS, pathKey } from '../lib/strongs';
+import { pickWord, dayKey, POS, pathKey } from "../lib/strongs";
 
 const word = pickWord(pathKey(Astro.url.pathname));
 ---
+
 <span class="site-word" data-word-id={word.id} data-day={dayKey()}>
-  <span class={`word ${word.script}`} lang={word.lang} dir={word.dir}>{word.display}</span>
+  <span class={`word ${word.script}`} lang={word.lang} dir={word.dir}>
+    {word.display}
+  </span>
   <span class="gloss" lang="en">
     <abbr title={POS[word.pos] ?? word.pos}>{word.pos}</abbr>.
     <span class="gloss-text">{word.gloss}</span>
   </span>
 </span>
 
-
 <style>
-  .site-word { display: inline-flex; align-items: baseline; gap: 0.75rem; }
-  .gloss { font-size: 0.68em; font-weight: 400; color: var(--fg-muted); }
-  .gloss abbr { text-transform: none; font-variant: normal; text-decoration: none; }
-  .word:lang(la) { font-family: var(--font-display), serif; letter-spacing: 0.06em; }
-  .word:lang(grc), .word:lang(el), .word:lang(hbo), .word:lang(he) {
+  .site-word {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.75rem;
+  }
+  .gloss {
+    font-size: 0.68em;
+    font-weight: 400;
+    color: var(--fg-muted);
+  }
+  .gloss abbr {
+    text-transform: none;
+    font-variant: normal;
+    text-decoration: none;
+  }
+  .word:lang(la) {
+    font-family: var(--font-display), serif;
+    letter-spacing: 0.06em;
+  }
+  .word:lang(grc),
+  .word:lang(el),
+  .word:lang(hbo),
+  .word:lang(he) {
     font-size: 1.618em;
   }
-  @media (max-width: 640px) { .gloss { display: none; } }
+  @media (max-width: 640px) {
+    .gloss {
+      display: none;
+    }
+  }
 </style>
 
 <script>
   // NOTE: no static import of ../lib/strongs here. A top-level import would
   // pull all three JSON files into the main bundle.
-  const el = document.querySelector<HTMLElement>('.site-word');
+  const el = document.querySelector<HTMLElement>(".site-word");
 
   const refresh = async () => {
     if (!el) return;
     if (Number(el.dataset.day) === Math.floor(Date.now() / 86_400_000)) return;
 
-    const { pickWord, POS, dayKey, pathKey } = await import('../lib/strongs');
+    const { pickWord, POS, dayKey, pathKey } = await import("../lib/strongs");
     const next = pickWord(pathKey(location.pathname));
-    if (next.id === el.dataset.wordId) { el.dataset.day = String(dayKey()); return; }
+    if (next.id === el.dataset.wordId) {
+      el.dataset.day = String(dayKey());
+      return;
+    }
 
-    const w = el.querySelector<HTMLElement>('.word')!;
-    const abbr = el.querySelector<HTMLElement>('abbr')!;
+    const w = el.querySelector<HTMLElement>(".word")!;
+    const abbr = el.querySelector<HTMLElement>("abbr")!;
     el.dataset.wordId = next.id;
     el.dataset.day = String(dayKey());
     w.textContent = next.display;
@@ -47,7 +74,7 @@ const word = pickWord(pathKey(Astro.url.pathname));
     w.className = `word ${next.script}`;
     abbr.title = POS[next.pos] ?? next.pos;
     abbr.textContent = next.pos;
-    el.querySelector('.gloss-text')!.textContent = next.gloss;
+    el.querySelector(".gloss-text")!.textContent = next.gloss;
   };
 
   refresh();

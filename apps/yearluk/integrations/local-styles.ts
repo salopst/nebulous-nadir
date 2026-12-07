@@ -2,7 +2,7 @@ import type { AstroIntegration } from "astro";
 import { fileURLToPath } from "node:url";
 
 const entry = fileURLToPath(
-  new URL("../src/styles/local/index.css", import.meta.url),
+  new URL("../src/styles/local/index.css", import.meta.url)
 );
 
 /**

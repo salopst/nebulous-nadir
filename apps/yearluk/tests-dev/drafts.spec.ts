@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 // Under `astro dev` drafts render, marked "Draft"; feeds still leave them out.
-const URL = "/posts/draft-preview/";
+const URL = "/draft-preview/";
 const TITLE = "Draft preview";
 
 test("a draft's page renders with a Draft badge", async ({ page }) => {
@@ -14,7 +14,7 @@ test("a draft's page renders with a Draft badge", async ({ page }) => {
 });
 
 test("published posts carry no badge", async ({ page }) => {
-  await page.goto("/posts/showcase/");
+  await page.goto("/showcase/");
   await expect(page.locator("h1.post-title")).toBeVisible();
   await expect(page.locator("[data-draft-badge]")).toHaveCount(0);
 });

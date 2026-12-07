@@ -18,7 +18,10 @@ const locale = Astro.currentLocale ?? config.site.lang;
 ---
 
 <li class="post-card">
-  <a href={getPostUrl({ id, filePath, data }, Astro.currentLocale)} class="group block">
+  <a
+    href={getPostUrl({ id, filePath, data }, Astro.currentLocale)}
+    class="group block"
+  >
     <Heading class="card-title group-hover:text-accent">{title}</Heading>
     <p class="card-desc">{description}</p>
   </a>

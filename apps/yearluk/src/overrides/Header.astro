@@ -16,10 +16,8 @@ import config from "@sage/config";
 // for da WOTD header elementS
 import SiteWord from "../components/SiteWord.astro";
 
-
 const { site, features } = config;
 const locale = Astro.currentLocale ?? site.lang;
-
 
 const t = useTranslations(locale);
 
@@ -37,9 +35,7 @@ const links = [
   { path: "/posts", label: t.nav.posts },
   ...(hasSeries ? [{ path: "/series", label: t.nav.series }] : []),
   { path: "/tags", label: t.nav.tags },
-  ...(features.showArchives
-    ? [{ path: "/archives", label: "Archive" }]
-    : []),
+  ...(features.showArchives ? [{ path: "/archives", label: "Archive" }] : []),
   { path: "/about", label: t.nav.about },
 ];
 ---
@@ -59,7 +55,7 @@ const links = [
       class="site-title text-xl font-semibold whitespace-nowrap sm:text-2xl"
     >
       <!-- {site.title} -->
-       <SiteWord />
+      <SiteWord />
     </a>
 
     <nav aria-label="Main" class="flex items-center gap-1 sm:gap-2">

@@ -94,10 +94,8 @@ const {
   draft,
 } = post.data;
 
-const canonicalUrl = new URL(
-  getPostUrl(post, locale),
-  Astro.site ?? Astro.url
-).href;
+const canonicalUrl = new URL(getPostUrl(post, locale), Astro.site ?? Astro.url)
+  .href;
 const { Content, headings } = await render(post);
 const minutes = readingTime(post.body);
 const tocHeadings = headings.filter(
@@ -114,10 +112,7 @@ if (typeof initOgImage === "string") {
 }
 
 if (!ogImageUrl && config.features.dynamicOgImage) {
-  const postUrl = getPostUrl(post, locale).replace(
-    /\/+$/,
-    ""
-  );
+  const postUrl = getPostUrl(post, locale).replace(/\/+$/, "");
   ogImageUrl = `${postUrl}/index.png`;
 }
 
@@ -183,12 +178,7 @@ const ogImage = ogImageUrl
         <Content />
       </article>
       <QuoteShare
-        url={
-          new URL(
-            getPostUrl(post, locale),
-            Astro.site ?? Astro.url
-          ).href
-        }
+        url={new URL(getPostUrl(post, locale), Astro.site ?? Astro.url).href}
         title={title}
         eyebrow={series ?? config.site.title}
         footer={`${post.data.author} · ${new URL(config.site.url).hostname}`}
@@ -205,10 +195,7 @@ const ogImage = ogImageUrl
           <Citation
             title={title}
             url={
-              new URL(
-                getPostUrl(post, locale),
-                Astro.site ?? Astro.url
-              ).href
+              new URL(getPostUrl(post, locale), Astro.site ?? Astro.url).href
             }
             pubDatetime={pubDatetime}
             author={post.data.author}

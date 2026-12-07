@@ -57,9 +57,7 @@ function scanPosts(
     }
     const raw = fm.canonicalURL ?? fm.slug;
     const bare =
-      typeof raw === "string" && !/[:/\\?#]/.test(raw.trim())
-        ? raw.trim()
-        : "";
+      typeof raw === "string" && !/[:/\\?#]/.test(raw.trim()) ? raw.trim() : "";
     const own = slug(
       String(bare || name.replace(/^\d{4}-\d{2}-\d{2}-/, ""))
         .split("/")
@@ -118,12 +116,7 @@ function postIndex(opts: WikiLinkOptions) {
   let scannedAt = 0;
   const posts = () => {
     if (!index || Date.now() - scannedAt > 1000) {
-      index = scanPosts(
-        postsDir,
-        base,
-        opts.trailingSlash,
-        opts.postBasePath
-      );
+      index = scanPosts(postsDir, base, opts.trailingSlash, opts.postBasePath);
       scannedAt = Date.now();
     }
     return index;
