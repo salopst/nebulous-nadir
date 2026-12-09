@@ -38,11 +38,35 @@ def parse_frontmatter(text: str) -> tuple[dict[str, object], str]:
     return values, text[end + 5 :]
 
 
+def valid_character_images(info: dict[str, object], source: Path) -> list[str]:
+    """Return existing local PNG paths declared in a character profile's image field."""
+    raw_image = info.get("image", "")
+    candidates = raw_image if isinstance(raw_image, list) else [raw_image]
+    valid: list[str] = []
+    for item in candidates:
+        path_str = str(item or "").strip()
+        if not path_str or not path_str.lower().endswith(".png"):
+            continue
+        target = (source.parent / path_str).resolve()
+        if target.is_file():
+            valid.append(path_str)
+    return valid
+
+
+def is_renderable_character(info: dict[str, object], source: Path) -> bool:
+    """Require a non-stub profile with at least one valid local PNG image."""
+    if info.get("stub") is True or info.get("render") is False:
+        return False
+    return bool(valid_character_images(info, source))
+
+
 def character_records() -> list[dict[str, object]]:
     records: list[dict[str, object]] = []
     for source in sorted((SITE / "characters").glob("*.md")):
         raw = source.read_text(encoding="utf-8")
         info, body = parse_frontmatter(raw)
+        if not is_renderable_character(info, source):
+            continue
         title_match = re.search(r"^#{1,6}\s+(.+)$", body, flags=re.M)
         title = str(info.get("name") or (title_match.group(1).strip() if title_match else source.stem.title()))
         summary_match = re.search(r"^#{2,6}\s+Biography\s*$\s*(.+?)(?:\n\s*\n|$)", body, flags=re.M | re.S)
@@ -59,7 +83,8 @@ def character_records() -> list[dict[str, object]]:
             roles = [roles]
         raw_nickname = info.get("nickname", "")
         nickname = ", ".join(map(str, raw_nickname)) if isinstance(raw_nickname, list) else str(raw_nickname)
-        image = str(info.get("image", ""))
+        images = valid_character_images(info, source)
+        image = images[0] if images else ""
         records.append({
             "name": title, "series": str(info.get("series", "")),
             "era": str(info.get("era", "")), "period": str(info.get("period", "")),
@@ -218,6 +243,11 @@ def build_profiles() -> None:
     for source in sorted((SITE / "characters").glob("*.md")):
         raw = source.read_text(encoding="utf-8")
         info, _ = parse_frontmatter(raw)
+        out_path = PROFILES / f"{source.stem}.html"
+        if not is_renderable_character(info, source):
+            if out_path.exists():
+                out_path.unlink()
+            continue
         title, body = markdown_to_html(raw)
         series = str(info.get("series", ""))
         facts = []
@@ -517,6 +547,9 @@ def build_search_index(transcripts: dict[str, dict[str, str]]) -> None:
     documents: list[dict[str, str]] = list(transcripts.values())
     for path in sorted((SITE / "characters").glob("*.md")):
         text = path.read_text(encoding="utf-8")
+        info, _ = parse_frontmatter(text)
+        if not is_renderable_character(info, path):
+            continue
         visible = re.sub(r"^---\s*$.*?^---\s*$", "", text, flags=re.M | re.S)
         visible = re.sub(r"^####\s+name:.*$", "", visible, flags=re.M)
         visible = re.sub(r"^(?:name|role|nickname|in|actor|draft|hero-image):.*$", "", visible, flags=re.M)
@@ -545,7 +578,12 @@ def main() -> None:
     build_series_pages()
     transcripts = build_transcripts()
     build_search_index(transcripts)
-    print(f"Built {len(transcripts)} transcript pages and {len(transcripts) + len(list((SITE / 'characters').glob('*.md')))} search documents.")
+    rendered_chars = sum(
+        1
+        for path in (SITE / "characters").glob("*.md")
+        if is_renderable_character(parse_frontmatter(path.read_text(encoding="utf-8"))[0], path)
+    )
+    print(f"Built {len(transcripts)} transcript pages and {len(transcripts) + rendered_chars} search documents ({rendered_chars} rendered character profiles).")
 
 
 if __name__ == "__main__":
