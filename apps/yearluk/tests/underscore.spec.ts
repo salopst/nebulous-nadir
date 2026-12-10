@@ -50,7 +50,7 @@ test.describe("_-prefixed posts are never built", () => {
       expect((await request.get(url)).status(), url).toBe(404);
     expect((await request.get(`/tags/${HIDDEN_TAG}/`)).status()).toBe(404);
     const rss = await (await request.get("/rss.xml")).text();
-    expect(rss).toContain(CONTROL.title);
+    expect(rss).toContain(CONTROL.url);
     for (const title of HIDDEN_TITLES) expect(rss).not.toContain(title);
     const sitemap = await readFile(join(DIST, "sitemap-0.xml"), "utf8");
     expect(sitemap).toContain(CONTROL.url);
@@ -70,17 +70,17 @@ test.describe("_-prefixed posts are never built", () => {
 
   test("the search index leaves them out", async ({ page }) => {
     await page.goto("/search/");
-    const titles = await page.evaluate(async () => {
+    const titles = await page.evaluate(async query => {
       const path = "/pagefind/pagefind.js";
       const pagefind = await import(/* @vite-ignore */ path);
-      const { results } = await pagefind.search("underscore");
+      const { results } = await pagefind.search(query);
       const data = await Promise.all(
         results.map((r: { data: () => Promise<{ meta: { title: string } }> }) =>
           r.data()
         )
       );
       return data.map(d => d.meta.title);
-    });
+    }, CONTROL.search);
     expect(titles).toContain(CONTROL.title);
     for (const title of HIDDEN_TITLES) expect(titles).not.toContain(title);
   });
