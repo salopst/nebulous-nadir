@@ -2,7 +2,7 @@
 title: "Koine Greek Vocab -- Mounce Cards 1-100"
 author: salopst
 pubDatetime: 2022-07-23T00:00:00Z
-modDatetime: 2026-12-10T22:01:32Z
+modDatetime: 2022-10-10T22:01:32Z
 canonicalURL: koine-greek-vocab-mounce-cards-1-100
 origin: hugo
 series: "Koine Greek"
