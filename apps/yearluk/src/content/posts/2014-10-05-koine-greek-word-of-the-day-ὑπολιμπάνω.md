@@ -1,5 +1,6 @@
 ---
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-10-05T13:13:55Z
 canonicalURL: koine-greek-word-of-the-day-ὑπολιμπάνω
 title: 'Koinē Greek Word of the Day: ὑπολιμπάνω'

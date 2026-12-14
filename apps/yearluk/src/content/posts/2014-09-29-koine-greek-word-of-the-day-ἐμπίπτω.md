@@ -1,5 +1,6 @@
 ---
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-09-29T12:11:14Z
 canonicalURL: koine-greek-word-of-the-day-ἐμπίπτω
 title: 'Koinē Greek Word of the Day: ἐμπίπτω'

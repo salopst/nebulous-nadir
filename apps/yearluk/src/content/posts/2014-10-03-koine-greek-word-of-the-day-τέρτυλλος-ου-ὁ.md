@@ -1,5 +1,6 @@
 ---
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-10-03T11:07:16Z
 canonicalURL: koine-greek-word-of-the-day-τέρτυλλος-ου-ὁ
 title: 'Koinē Greek Word of the Day: Τέρτυλλος, ου, ὁ'

@@ -1,5 +1,6 @@
 ---
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-10-04T13:11:49Z
 canonicalURL: koine-greek-word-of-the-day-δημήτριος-ου-ὁ
 title: 'Koinē Greek Word of the Day: Δημήτριος, ου, ὁ'

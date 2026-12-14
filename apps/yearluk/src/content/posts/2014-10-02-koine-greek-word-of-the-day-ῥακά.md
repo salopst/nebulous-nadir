@@ -1,5 +1,6 @@
 ---
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-10-02T10:35:34Z
 canonicalURL: koine-greek-word-of-the-day-ῥακά
 title: 'Koinē Greek Word of the Day: ῥακά'

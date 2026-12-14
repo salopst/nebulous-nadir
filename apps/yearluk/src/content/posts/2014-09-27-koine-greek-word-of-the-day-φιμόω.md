@@ -2,6 +2,7 @@
 title: 'Koinē Greek Word of the Day: φιμόω'
 description: "A Koinē Greek word study of φιμόω, meaning to muzzle or silence, illustrated by the speechless guest in Matthew 22:12."
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-09-27T18:32:49Z
 canonicalURL: koine-greek-word-of-the-day-φιμόω
 wordpress_id: 705

@@ -1,5 +1,6 @@
 ---
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-10-06T13:15:00Z
 canonicalURL: koine-greek-word-of-the-day-παρίημι
 title: 'Koinē Greek Word of the Day: παρίημι'

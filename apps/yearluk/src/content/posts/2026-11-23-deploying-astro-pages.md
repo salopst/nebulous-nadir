@@ -13,7 +13,6 @@ tags: [Astro, astro-sage, cloudflare-pages, deployment, GitHub Pages, Netlify, V
 
 The old Hugo blog is being brought back to life, this time with Astro. Hugo served its purpose admirably, but the opportunity to tidy up the content, reconsider the presentation and move to a more convenient deployment setup was too tempting to ignore.
 
-The aim is not to construct an elaborate publishing empire. It is to have a blog that builds reliably, deploys without ceremony, and allows me to get on with writing things.
 
 ## The short version (ELI5)
 
@@ -154,11 +153,9 @@ The workflow uses the official Astro action, a pinned Node version, and a frozen
 
 ## 8. What could still go wrong
 
-The honest list:
-
 - Some images referenced by old posts are gone. Those posts get either a replacement or an honest note.
 - A few shortcodes have no direct Astro equivalent and will be rewritten by hand.
-- The `math` flag means KaTeX CSS is only loaded where it is needed, which is fine until a post that needs it forgets to say so. The schema default is `true` for exactly this reason.
+- The `math` flag means KaTeX CSS is only loaded where it is needed, which is fine until a post that needs it forgets to say so. This is fine because I don't really math too well anyway... well, not at the level that requires a math package 
 - Cloudflare Pages and Netlify disagree, mildly, about headers and redirects. The `_headers` and `_redirects` files are kept small and boring on purpose.
 - Someone will link to the mirror. The canonical tags will cope.
 
@@ -166,6 +163,6 @@ The honest list:
 
 Content first, then the site, then the deployment. In that order, because every other order involves deploying a site to hold content that does not exist yet.
 
-Not in the plan: a CMS, a comments migration, a newsletter, analytics with a dashboard, or anything with the word "platform" in it. Saint Jerome, patron of translators, is invoked once and then left alone.
+Not in the plan: a CMS, a comments migration, a newsletter, analytics with a dashboard, or anything with the word "platform" in it. Saint Jerome, patron of translators, is invoked once and then left alone. Maybe.
 
 The blog will build, deploy, and get out of the way. That is the entire ambition, and it is a good deal more than the last arrangement managed.

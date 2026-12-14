@@ -2,6 +2,7 @@
 title: 'Koinē Greek Word of the Day: βιβλίον, ου, τό'
 description: "Koinē Greek notes on βιβλίον, with its papyrus-roll meaning, Matthew 19:7 translations, and neuter noun declensions."
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-09-26T12:34:47Z
 canonicalURL: koine-greek-word-of-the-day-koine-greek-word-of-the-day-βιβλίον-ου-τό
 wordpress_id: 695

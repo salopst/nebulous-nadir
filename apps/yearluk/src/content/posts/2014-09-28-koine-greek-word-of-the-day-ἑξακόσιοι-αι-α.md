@@ -2,6 +2,7 @@
 title: "Koinē Greek Word of the Day: ἑξακόσιοι, αι, α"
 description: "Koinē Greek notes on ἑξακόσιοι, meaning six hundred, with both New Testament occurrences and Revelation’s number of the beast."
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-09-28T18:50:22Z
 canonicalURL: koine-greek-word-of-the-day-koine-greek-word-of-the-day-ἑξακόσιοι-αι-α
 wordpress_id: 715

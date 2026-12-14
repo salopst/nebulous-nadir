@@ -1,5 +1,6 @@
 ---
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-10-01T06:08:28Z
 canonicalURL: koine-greek-word-of-the-day-ὑπείκω
 title: 'Koinē Greek Word of the Day: ὑπείκω'

@@ -1,5 +1,6 @@
 ---
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-10-07T05:14:42Z
 canonicalURL: koine-greek-word-of-the-day-ἐπίθεσις-εως-ἡ
 title: 'The Last... Koinē Greek Word of the Day: ἐπίθεσις, εως, ἡ'

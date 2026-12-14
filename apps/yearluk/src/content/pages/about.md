@@ -35,8 +35,6 @@ Still, as embarassing as it may be, I thought it would be fun to see what the ki
 
 ---
 
----
-
 ## Colophon
 
 Built with [Astro](https://astro.build) and a locally maintained copy of

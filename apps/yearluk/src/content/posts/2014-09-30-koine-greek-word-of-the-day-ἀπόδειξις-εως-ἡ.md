@@ -1,5 +1,6 @@
 ---
 author: kword
+series: "Koine WOTD"
 pubDatetime: 2014-09-30T12:05:28Z
 canonicalURL: koine-greek-word-of-the-day-ἀπόδειξις-εως-ἡ
 title: 'Koinē Greek Word of the Day: ἀπόδειξις, εως, ἡ'
