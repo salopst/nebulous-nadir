@@ -1,0 +1,28 @@
+---
+// apps/yearluk/src/pages/vocab.astro
+// Standalone vocab trainer over src/data/mounce-cards.json.
+// The blog's routes come from astro-sage; this filesystem route
+// takes precedence over the posts catch-all for exactly /vocab/.
+import Layout from "@sage/layouts/Layout.astro";
+import Header from "@sage/components/Header.astro";
+import Main from "@sage/components/Main.astro";
+import Footer from "@sage/components/Footer.astro";
+import config from "@sage/config";
+import VocabTrainer from "../components/VocabTrainer.astro";
+---
+
+<Layout
+  title={`Greek vocab trainer | ${config.site.title}`}
+  description="Test yourself on the 1,000 Mounce Greek cards — quiz and flashcards, with progress tracked in your browser."
+>
+  <Header />
+
+  <Main
+    pageTitle="Greek vocab"
+    pageDesc="The 1,000 Mounce cards, as a quiz. Missed words come back sooner; get one right three times running and it counts as known."
+  >
+    <VocabTrainer />
+  </Main>
+
+  <Footer />
+</Layout>

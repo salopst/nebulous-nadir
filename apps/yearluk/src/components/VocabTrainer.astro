@@ -1,0 +1,1529 @@
+---
+// apps/yearluk/src/components/VocabTrainer.astro
+// Client-side vocab trainer over src/data/mounce-cards.json.
+// Progress lives in localStorage (see lib/vocab.ts for the model);
+// export/import in the Browse tab moves it between browsers.
+import { CARDS, cardBlocks, summarize } from "../lib/vocab";
+
+const blocks = cardBlocks(CARDS.length);
+const initial = summarize(CARDS, {});
+const pct = (n: number) => `${CARDS.length ? (n / CARDS.length) * 100 : 0}%`;
+---
+
+<div class="vocab">
+  <div class="vocab-tabs" role="tablist" aria-label="Vocab tools">
+    <button
+      type="button"
+      role="tab"
+      id="tab-quiz"
+      aria-controls="panel-quiz"
+      aria-selected="true"
+      data-tab="quiz"
+    >
+      Quiz
+    </button>
+    <button
+      type="button"
+      role="tab"
+      id="tab-flash"
+      aria-controls="panel-flash"
+      aria-selected="false"
+      data-tab="flash"
+      tabindex="-1"
+    >
+      Flashcards
+    </button>
+    <button
+      type="button"
+      role="tab"
+      id="tab-browse"
+      aria-controls="panel-browse"
+      aria-selected="false"
+      data-tab="browse"
+      tabindex="-1"
+    >
+      Browse &amp; tracker
+    </button>
+  </div>
+
+  <!-- Quiz ------------------------------------------------------------- -->
+  <section
+    id="panel-quiz"
+    role="tabpanel"
+    aria-labelledby="tab-quiz"
+    data-panel="quiz"
+  >
+    <form class="vocab-controls" id="quiz-controls">
+      <label>
+        Direction
+        <select id="quiz-direction">
+          <option value="gr-en">Greek → English</option>
+          <option value="en-gr">English → Greek</option>
+        </select>
+      </label>
+      <label>
+        Cards
+        <select id="quiz-block">
+          <option value="all">All {CARDS.length}</option>
+          {blocks.map(b => (
+            <option value={`${b.from}-${b.to}`}>{b.label}</option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Words
+        <select id="quiz-filter">
+          <option value="mix">Mix (due first)</option>
+          <option value="unseen">Unseen only</option>
+          <option value="learning">Learning only</option>
+          <option value="known">Known only</option>
+        </select>
+      </label>
+      <label>
+        Questions
+        <select id="quiz-count">
+          <option value="10">10</option>
+          <option value="20" selected>
+            20
+          </option>
+          <option value="50">50</option>
+        </select>
+      </label>
+      <button type="button" class="vocab-btn primary" id="quiz-start">
+        Start quiz
+      </button>
+    </form>
+    <p class="vocab-hint" id="quiz-pool-hint" aria-live="polite"></p>
+
+    <div id="quiz-session" hidden>
+      <p class="vocab-session-meta">
+        <span id="quiz-progress"></span>
+        <span id="quiz-score"></span>
+        <button type="button" class="vocab-btn quiet" id="quiz-quit">
+          Quit
+        </button>
+      </p>
+      <div class="vocab-card">
+        <p class="vocab-prompt-label" id="quiz-prompt-label">
+          What does this mean?
+        </p>
+        <p class="vocab-prompt" id="quiz-prompt" lang="grc"></p>
+      </div>
+      <div
+        class="vocab-options"
+        id="quiz-options"
+        role="group"
+        aria-label="Answers"
+      ></div>
+      <div class="vocab-feedback" id="quiz-feedback" aria-live="polite"></div>
+      <button type="button" class="vocab-btn primary" id="quiz-next" hidden>
+        Next →
+      </button>
+      <p class="vocab-keys">
+        Click an answer, or press <kbd>1</kbd>–<kbd>4</kbd> / <kbd>A</kbd>–
+        <kbd>D</kbd>(<kbd>↑</kbd>
+        <kbd>↓</kbd> to move, <kbd>Enter</kbd> to pick). <kbd>Enter</kbd> again
+        for the next question.
+      </p>
+    </div>
+
+    <div id="quiz-summary" hidden>
+      <p class="vocab-summary-text" id="quiz-summary-text"></p>
+      <div id="quiz-missed-wrap" hidden>
+        <h3>Missed this round</h3>
+        <ul class="vocab-missed" id="quiz-missed"></ul>
+      </div>
+      <p class="vocab-actions">
+        <button type="button" class="vocab-btn primary" id="quiz-again">
+          Again
+        </button>
+        <button type="button" class="vocab-btn" id="quiz-change">
+          Change settings
+        </button>
+      </p>
+    </div>
+  </section>
+
+  <!-- Flashcards -------------------------------------------------------- -->
+  <section
+    id="panel-flash"
+    role="tabpanel"
+    aria-labelledby="tab-flash"
+    data-panel="flash"
+    hidden
+  >
+    <form class="vocab-controls">
+      <label>
+        Cards
+        <select id="flash-block">
+          <option value="all">All {CARDS.length}</option>
+          {blocks.map(b => (
+            <option value={`${b.from}-${b.to}`}>{b.label}</option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Words
+        <select id="flash-filter">
+          <option value="mix">Mix (due first)</option>
+          <option value="unseen">Unseen only</option>
+          <option value="learning">Learning only</option>
+          <option value="known">Known only</option>
+        </select>
+      </label>
+      <label>
+        Cards per round
+        <select id="flash-count">
+          <option value="10">10</option>
+          <option value="20" selected>
+            20
+          </option>
+          <option value="50">50</option>
+        </select>
+      </label>
+      <button type="button" class="vocab-btn primary" id="flash-start">
+        Start round
+      </button>
+    </form>
+    <p class="vocab-hint" id="flash-pool-hint" aria-live="polite"></p>
+
+    <div id="flash-session" hidden>
+      <p class="vocab-session-meta">
+        <span id="flash-progress"></span>
+        <button type="button" class="vocab-btn quiet" id="flash-quit">
+          Quit
+        </button>
+      </p>
+      <button
+        type="button"
+        class="flash-card"
+        id="flash-card"
+        aria-label="Show answer"
+      >
+        <span class="flash-inner" id="flash-inner">
+          <span class="flash-face flash-front">
+            <span class="vocab-prompt" id="flash-lexeme" lang="grc"></span>
+            <span class="flash-hint">
+              Click to flip · or press <kbd>Space</kbd>
+            </span>
+          </span>
+          <span class="flash-face flash-backface">
+            <span class="vocab-gloss" id="flash-gloss"></span>
+            <span class="vocab-detail" id="flash-detail"></span>
+          </span>
+        </span>
+      </button>
+      <p class="vocab-actions">
+        <span id="flash-grade" hidden>
+          <button type="button" class="vocab-btn" id="flash-again">
+            Still learning
+          </button>
+          <button type="button" class="vocab-btn primary" id="flash-know">
+            Know it
+          </button>
+        </span>
+      </p>
+      <p class="vocab-keys">
+        Click the card (or <kbd>Space</kbd>) to flip it, then <kbd>←</kbd> still
+        learning, <kbd>→</kbd> know it.
+      </p>
+    </div>
+
+    <div id="flash-done" hidden>
+      <p class="vocab-summary-text" id="flash-summary-text"></p>
+      <p class="vocab-actions">
+        <button type="button" class="vocab-btn primary" id="flash-restart">
+          Another round
+        </button>
+        <button type="button" class="vocab-btn" id="flash-change">
+          Change settings
+        </button>
+      </p>
+    </div>
+  </section>
+
+  <!-- Browse / tracker --------------------------------------------------- -->
+  <section
+    id="panel-browse"
+    role="tabpanel"
+    aria-labelledby="tab-browse"
+    data-panel="browse"
+    hidden
+  >
+    <form class="vocab-controls browse-controls">
+      <label class="grow">
+        Search lexeme, gloss or Strong's number
+        <input
+          type="search"
+          id="browse-search"
+          placeholder="e.g. ἄγγελος, angel, 32"
+        />
+      </label>
+      <label>
+        Status
+        <select id="browse-status">
+          <option value="all">All words</option>
+          <option value="unseen">Unseen</option>
+          <option value="learning">Learning</option>
+          <option value="known">Known</option>
+        </select>
+      </label>
+    </form>
+    <p class="vocab-hint" id="browse-count" aria-live="polite"></p>
+    <div class="vocab-table-wrap">
+      <table class="vocab-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Lexeme</th>
+            <th>Gloss</th>
+            <th>POS</th>
+            <th>Freq</th>
+            <th>Status</th>
+            <th>Right/Wrong</th>
+            <th>
+              <span class="sr-only">Reset</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody id="browse-rows"></tbody>
+      </table>
+    </div>
+    <div class="vocab-progress-tools">
+      <h3>Your tracking data</h3>
+      <p>
+        Stored in this browser’s local storage. Export before clearing site
+        data, or import a copy you saved earlier.
+      </p>
+      <p class="vocab-actions">
+        <button type="button" class="vocab-btn" id="progress-export">
+          Export progress (JSON)
+        </button>
+        <label class="vocab-btn" for="progress-import">
+          Import progress…
+        </label>
+        <input
+          type="file"
+          id="progress-import"
+          accept="application/json,.json"
+          hidden
+        />
+        <button type="button" class="vocab-btn danger" id="progress-reset">
+          Reset all progress
+        </button>
+      </p>
+    </div>
+  </section>
+
+  <section class="vocab-stats" aria-label="Your progress">
+    <dl>
+      <div>
+        <dt>Known</dt>
+        <dd>
+          <span data-stat="known">{initial.known}</span>
+          <span class="vocab-of">/{initial.total}</span>
+        </dd>
+      </div>
+      <div>
+        <dt>Learning</dt>
+        <dd data-stat="learning">{initial.learning}</dd>
+      </div>
+      <div>
+        <dt>Unseen</dt>
+        <dd data-stat="unseen">{initial.unseen}</dd>
+      </div>
+      <div>
+        <dt>Answers</dt>
+        <dd data-stat="answers">{initial.answers}</dd>
+      </div>
+      <div>
+        <dt>Accuracy</dt>
+        <dd data-stat="accuracy">
+          {initial.accuracy === null
+            ? "—"
+            : `${Math.round(initial.accuracy * 100)}%`}
+        </dd>
+      </div>
+    </dl>
+    <div class="vocab-bar" aria-hidden="true">
+      <span
+        class="bar-known"
+        data-bar="known"
+        style={`width:${pct(initial.known)}`}
+      ></span>
+      <span
+        class="bar-learning"
+        data-bar="learning"
+        style={`width:${pct(initial.learning)}`}
+      ></span>
+      <span
+        class="bar-unseen"
+        data-bar="unseen"
+        style={`width:${pct(initial.unseen)}`}
+      ></span>
+    </div>
+    <p class="vocab-note">
+      “Known” means a word has been answered right enough times in a row to
+      reach box&nbsp;3 of 5. Miss one and it drops back to box&nbsp;0, so shaky
+      words keep coming round. Progress is stored only in this browser — export
+      it from the Browse tab to keep a copy.
+    </p>
+  </section>
+
+  <noscript>
+    <p>
+      The trainer needs JavaScript; the word lists themselves are in the
+      <a href="/koine-greek-vocab-mounce-cards-1-100">Mounce cards posts</a>.
+    </p>
+  </noscript>
+</div>
+
+<style is:global>
+  /* Global (not scoped): answer buttons, feedback spans and browse rows
+     are created by the client script, so they carry no Astro scope id
+     and scoped rules would never match them. All selectors below are
+     prefixed (.vocab-*, .flash-*) to stay collision-free. */
+  .vocab {
+    font-family: var(--font-ui);
+    font-size: 1.06rem;
+    line-height: 1.5;
+  }
+  .vocab .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  /* Stats */
+  .vocab-stats {
+    margin-block: 2.25rem 1rem;
+  }
+  .vocab-stats dl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.75rem;
+    margin: 0;
+  }
+  .vocab-stats dt {
+    text-transform: uppercase;
+    letter-spacing: var(--label-tracking);
+    font-size: 0.78em;
+    color: var(--fg-muted);
+  }
+  .vocab-stats dd {
+    margin: 0.15rem 0 0;
+    font-size: 1.35em;
+    font-weight: 600;
+  }
+  .vocab-of {
+    color: var(--fg-muted);
+    font-weight: 400;
+  }
+  .vocab-bar {
+    display: flex;
+    height: 0.55rem;
+    margin-top: 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+    background: var(--bg-raised);
+  }
+  .vocab-bar span {
+    display: block;
+    height: 100%;
+    transition: width 240ms ease;
+  }
+  .bar-known {
+    background: var(--sage);
+  }
+  .bar-learning {
+    background: var(--accent);
+  }
+  .bar-unseen {
+    background: color-mix(in oklab, var(--border) 55%, transparent);
+  }
+  .vocab-note {
+    color: var(--fg-muted);
+    line-height: 1.55;
+    max-width: 42rem;
+  }
+
+  /* Tabs */
+  .vocab-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1.25rem;
+  }
+  .vocab-tabs [role="tab"] {
+    border: 0;
+    background: none;
+    padding: 0.55rem 0.9rem;
+    cursor: pointer;
+    color: var(--fg-muted);
+    border-bottom: 2px solid transparent;
+    font: inherit;
+    margin-bottom: -1px;
+  }
+  .vocab-tabs [role="tab"]:hover {
+    color: var(--fg);
+  }
+  .vocab-tabs [role="tab"][aria-selected="true"] {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+    font-weight: 600;
+  }
+
+  /* Controls + buttons */
+  .vocab-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 0.8rem;
+    margin-bottom: 0.6rem;
+  }
+  .vocab-controls label {
+    display: grid;
+    gap: 0.3rem;
+    font-size: 1em;
+    color: var(--fg-muted);
+  }
+  .vocab-controls .grow {
+    flex: 1 1 14rem;
+  }
+  .vocab-controls select,
+  .vocab-controls input[type="search"] {
+    font: inherit;
+    color: var(--fg);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    padding: 0.45rem 0.6rem;
+  }
+  .vocab-btn {
+    display: inline-block;
+    font: inherit;
+    cursor: pointer;
+    color: var(--fg);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.95rem;
+    text-decoration: none;
+    transition:
+      background-color 120ms,
+      border-color 120ms;
+  }
+  .vocab-btn:hover {
+    background: var(--bg-raised);
+    border-color: var(--accent);
+  }
+  .vocab-btn:active {
+    transform: translateY(1px);
+    background: color-mix(in oklab, var(--accent) 16%, var(--bg));
+  }
+  .vocab-btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-fg);
+  }
+  .vocab-btn.primary:hover {
+    filter: brightness(1.07);
+  }
+  .vocab-btn.danger {
+    color: var(--diff-del);
+  }
+  .vocab-btn.quiet {
+    border: 0;
+    padding: 0.2rem 0.4rem;
+    color: var(--fg-muted);
+  }
+  .vocab-btn:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+  .vocab-hint {
+    color: var(--fg-muted);
+    min-height: 1.4em;
+    margin: 0.4rem 0 1rem;
+  }
+  .vocab-keys {
+    color: var(--fg-muted);
+    font-size: 0.95em;
+    margin-top: 1rem;
+  }
+  .vocab-keys kbd {
+    font-family: var(--font-code);
+    font-size: 0.9em;
+    border: 1px solid var(--border);
+    border-bottom-width: 2px;
+    border-radius: 0.3rem;
+    padding: 0.05rem 0.35rem;
+    background: var(--bg-raised);
+  }
+  .vocab-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: center;
+  }
+
+  /* Session cards */
+  .vocab-session-meta {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    color: var(--fg-muted);
+    margin: 0 0 0.8rem;
+  }
+  .vocab-session-meta .vocab-btn {
+    margin-inline-start: auto;
+  }
+  .vocab-card {
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    background: var(--bg-raised);
+    padding: 2.2rem 1.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  .vocab-prompt-label {
+    margin: 0 0 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: var(--label-tracking);
+    font-size: 0.8em;
+    color: var(--fg-muted);
+  }
+  .vocab-prompt {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: clamp(1.9rem, 7vw, 3rem);
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+  .vocab-gloss {
+    margin: 0.4rem 0 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  .vocab-detail {
+    margin: 0.6rem 0 0;
+    color: var(--fg-muted);
+  }
+
+  /* Flashcard flip: the whole card is a button; click (or Space) flips it. */
+  .flash-card {
+    display: block;
+    width: 100%;
+    margin: 0 0 1rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+    perspective: 1200px;
+  }
+  .flash-inner {
+    position: relative;
+    display: block;
+    min-height: 12.5rem;
+    transform-style: preserve-3d;
+    transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  .flash-inner.is-flipped {
+    transform: rotateX(180deg);
+  }
+  .flash-face {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    padding: 2rem 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    background: var(--bg-raised);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .flash-backface {
+    transform: rotateX(180deg);
+  }
+  .flash-card:hover .flash-face {
+    border-color: var(--accent);
+  }
+  .flash-card:active .flash-face {
+    border-color: var(--accent);
+    background: color-mix(in oklab, var(--accent) 10%, var(--bg-raised));
+  }
+  .flash-hint {
+    color: var(--fg-muted);
+    font-size: 0.95em;
+  }
+  .flash-hint kbd {
+    font-family: var(--font-code);
+    font-size: 0.9em;
+    border: 1px solid var(--border);
+    border-bottom-width: 2px;
+    border-radius: 0.3rem;
+    padding: 0.05rem 0.35rem;
+    background: var(--bg);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .flash-inner,
+    .vocab-option {
+      transition: none;
+    }
+    .vocab-option:hover:not(:disabled) {
+      transform: none;
+    }
+  }
+
+  .vocab-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+  }
+  @media (max-width: 34rem) {
+    .vocab-options {
+      grid-template-columns: 1fr;
+    }
+  }
+  .vocab-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    border-radius: 0.6rem;
+    background: var(--bg);
+    color: var(--fg);
+    padding: 1rem 1.1rem;
+    font-size: 1.12em;
+    line-height: 1.45;
+    transition:
+      border-color 120ms,
+      background-color 120ms,
+      transform 120ms,
+      box-shadow 120ms;
+  }
+  .vocab-option:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: var(--bg-raised);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px -10px rgb(0 0 0 / 0.4);
+  }
+  .vocab-option:active:not(:disabled) {
+    transform: translateY(0) scale(0.985);
+    border-color: var(--accent);
+    background: color-mix(in oklab, var(--accent) 16%, var(--bg));
+  }
+  .vocab-option:focus-visible {
+    border-color: var(--accent);
+    background: var(--bg-raised);
+  }
+  .vocab-option .opt-key {
+    flex: none;
+    min-width: 2rem;
+    padding: 0.12rem 0.5rem;
+    text-align: center;
+    color: var(--fg-muted);
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    border-radius: 0.45rem;
+    font-family: var(--font-code);
+    font-size: 0.88em;
+    line-height: 1.35;
+  }
+  .vocab-option:hover:not(:disabled) .opt-key {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  .vocab-option .opt-text {
+    flex: 1;
+  }
+  .vocab-option.is-picked {
+    box-shadow: inset 0 0 0 2px var(--accent);
+  }
+  .vocab-option.is-correct {
+    border-color: var(--sage);
+    background: color-mix(in oklab, var(--sage) 20%, transparent);
+    box-shadow: inset 0 0 0 1px var(--sage);
+  }
+  .vocab-option.is-correct::after {
+    content: "✓";
+    margin-inline-start: auto;
+    color: var(--diff-ins);
+    font-weight: 700;
+  }
+  .vocab-option.is-wrong {
+    border-color: var(--diff-del);
+    background: color-mix(in oklab, var(--diff-del) 15%, transparent);
+    box-shadow: inset 0 0 0 1px var(--diff-del);
+  }
+  .vocab-option.is-wrong::after {
+    content: "✗";
+    margin-inline-start: auto;
+    color: var(--diff-del);
+    font-weight: 700;
+  }
+  .vocab-feedback {
+    min-height: 1.6em;
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+  }
+  .vocab-feedback .good {
+    color: var(--diff-ins);
+    font-weight: 600;
+  }
+  .vocab-feedback .bad {
+    color: var(--diff-del);
+    font-weight: 600;
+  }
+  .vocab-feedback .detail {
+    color: var(--fg-muted);
+    display: block;
+    margin-top: 0.2rem;
+  }
+  .vocab-summary-text {
+    font-size: 1.15em;
+    line-height: 1.55;
+  }
+  .vocab-missed {
+    line-height: 1.7;
+    padding-inline-start: 1.2rem;
+  }
+  .vocab-missed [lang="grc"] {
+    font-family: var(--font-body);
+    font-size: 1.1em;
+  }
+
+  /* Browse table */
+  .vocab-table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 0.6rem;
+  }
+  .vocab-table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 36rem;
+    font-size: 1em;
+  }
+  .vocab-table th,
+  .vocab-table td {
+    text-align: start;
+    padding: 0.5rem 0.7rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: baseline;
+  }
+  .vocab-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .vocab-table tbody tr:nth-child(even) {
+    background: var(--bg-raised);
+  }
+  .vocab-table td.num,
+  .vocab-table th.num {
+    text-align: end;
+  }
+  .vocab-table .lexeme {
+    font-family: var(--font-body);
+    font-size: 1.15em;
+    white-space: nowrap;
+  }
+  .vocab-badge {
+    display: inline-block;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    font-size: 0.85em;
+    white-space: nowrap;
+  }
+  .vocab-badge-known {
+    border-color: var(--sage);
+    color: var(--sage);
+    font-weight: 600;
+  }
+  .vocab-badge-learning {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .vocab-badge-unseen {
+    color: var(--fg-muted);
+  }
+  .vocab-row-reset {
+    border: 0;
+    background: none;
+    cursor: pointer;
+    color: var(--fg-muted);
+    font: inherit;
+    padding: 0.2rem 0.45rem;
+    border-radius: 0.35rem;
+  }
+  .vocab-row-reset:hover {
+    color: var(--diff-del);
+    background: var(--bg);
+  }
+  .vocab-progress-tools {
+    margin-top: 1.75rem;
+  }
+  .vocab-progress-tools p {
+    color: var(--fg-muted);
+    line-height: 1.55;
+    max-width: 42rem;
+  }
+</style>
+
+<script>
+  import {
+    CARDS,
+    cardDetail,
+    cardId,
+    inBlock,
+    makeOptions,
+    parseProgress,
+    pickSessionCards,
+    recordResult,
+    statusOf,
+    summarize,
+    type CardBlock,
+    type PoolFilter,
+    type ProgressMap,
+    type VocabCard,
+  } from "../lib/vocab";
+
+  const STORAGE_KEY = "yearluk-vocab-progress-v1";
+
+  const $ = <T extends HTMLElement = HTMLElement>(sel: string) =>
+    document.querySelector<T>(sel);
+
+  const loadProgress = (): ProgressMap => {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? parseProgress(JSON.parse(raw)) : {};
+    } catch {
+      return {};
+    }
+  };
+
+  let progress: ProgressMap = loadProgress();
+
+  const saveProgress = () => {
+    try {
+      localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify({ version: 1, cards: progress })
+      );
+    } catch {
+      /* storage unavailable (private mode, quota): tracking just won't persist */
+    }
+  };
+
+  // --- Stats -------------------------------------------------------------
+  const refreshStats = () => {
+    const s = summarize(CARDS, progress);
+    const set = (name: string, value: string | number) => {
+      const el = document.querySelector(`[data-stat="${name}"]`);
+      if (el) el.textContent = String(value);
+    };
+    set("known", s.known);
+    set("learning", s.learning);
+    set("unseen", s.unseen);
+    set("answers", s.answers);
+    set(
+      "accuracy",
+      s.accuracy === null ? "—" : `${Math.round(s.accuracy * 100)}%`
+    );
+    const pct = (n: number) =>
+      `${CARDS.length ? (n / CARDS.length) * 100 : 0}%`;
+    for (const [name, n] of [
+      ["known", s.known],
+      ["learning", s.learning],
+      ["unseen", s.unseen],
+    ] as const) {
+      const bar = document.querySelector<HTMLElement>(`[data-bar="${name}"]`);
+      if (bar) bar.style.width = pct(n);
+    }
+  };
+
+  const commit = (id: string, correct: boolean) => {
+    progress = recordResult(progress, id, correct);
+    saveProgress();
+    refreshStats();
+    renderBrowse();
+    updatePoolHints();
+  };
+
+  // --- Shared control helpers ---------------------------------------------
+  const blockFromSelect = (sel: HTMLSelectElement): CardBlock | null => {
+    if (sel.value === "all") return null;
+    const [from, to] = sel.value.split("-").map(Number);
+    return { label: sel.value, from: from!, to: to! };
+  };
+
+  const poolFor = (block: CardBlock | null, filter: PoolFilter): VocabCard[] =>
+    CARDS.filter(
+      c =>
+        inBlock(c, block) &&
+        (filter === "mix" || statusOf(progress[cardId(c)]) === filter)
+    );
+
+  const filterLabel: Record<PoolFilter, string> = {
+    mix: "in the mix",
+    unseen: "unseen",
+    learning: "in learning",
+    known: "already known",
+  };
+
+  const poolHint = (
+    blockSel: HTMLSelectElement,
+    filterSel: HTMLSelectElement,
+    hintEl: HTMLElement,
+    startBtn: HTMLButtonElement
+  ) => {
+    const pool = poolFor(
+      blockFromSelect(blockSel),
+      filterSel.value as PoolFilter
+    );
+    if (pool.length === 0) {
+      hintEl.textContent = `No ${filterLabel[filterSel.value as PoolFilter]} cards in this range yet — ${filterSel.value === "known" ? "get some right a few times running first." : "try a different range."}`;
+      startBtn.disabled = true;
+    } else {
+      hintEl.textContent = `${pool.length} card${pool.length === 1 ? "" : "s"} available.`;
+      startBtn.disabled = false;
+    }
+    return pool;
+  };
+
+  const updatePoolHints = () => {
+    const qb = $("#quiz-block") as HTMLSelectElement | null;
+    const qf = $("#quiz-filter") as HTMLSelectElement | null;
+    const qh = $("#quiz-pool-hint");
+    const qs = $("#quiz-start") as HTMLButtonElement | null;
+    if (qb && qf && qh && qs) poolHint(qb, qf, qh, qs);
+    const fb = $("#flash-block") as HTMLSelectElement | null;
+    const ff = $("#flash-filter") as HTMLSelectElement | null;
+    const fh = $("#flash-pool-hint");
+    const fs = $("#flash-start") as HTMLButtonElement | null;
+    if (fb && ff && fh && fs) poolHint(fb, ff, fh, fs);
+  };
+
+  // --- Tabs -----------------------------------------------------------------
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>("[data-tab]")];
+  const activateTab = (name: string) => {
+    for (const tab of tabs) {
+      const on = tab.dataset.tab === name;
+      tab.setAttribute("aria-selected", String(on));
+      tab.tabIndex = on ? 0 : -1;
+    }
+    for (const panel of document.querySelectorAll<HTMLElement>(
+      "[data-panel]"
+    )) {
+      panel.hidden = panel.dataset.panel !== name;
+    }
+    if (name === "browse") renderBrowse();
+  };
+  for (const tab of tabs) {
+    tab.addEventListener("click", () => activateTab(tab.dataset.tab ?? "quiz"));
+  }
+
+  // --- Quiz -------------------------------------------------------------------
+  interface QuizState {
+    cards: VocabCard[];
+    idx: number;
+    correct: number;
+    missed: VocabCard[];
+    answered: boolean;
+    direction: "gr-en" | "en-gr";
+  }
+  let quiz: QuizState | null = null;
+
+  const quizEls = {
+    session: $("#quiz-session"),
+    summary: $("#quiz-summary"),
+    prompt: $("#quiz-prompt"),
+    promptLabel: $("#quiz-prompt-label"),
+    options: $("#quiz-options"),
+    feedback: $("#quiz-feedback"),
+    next: $("#quiz-next") as HTMLButtonElement | null,
+    progress: $("#quiz-progress"),
+    score: $("#quiz-score"),
+    hint: $("#quiz-pool-hint"),
+  };
+
+  const showQuizControls = () => {
+    quizEls.session!.hidden = true;
+    quizEls.summary!.hidden = true;
+    $("#quiz-controls")?.removeAttribute("hidden");
+    $("#quiz-start")?.removeAttribute("disabled");
+    quizEls.hint!.hidden = false;
+  };
+
+  const startQuiz = () => {
+    const direction = ($("#quiz-direction") as HTMLSelectElement)
+      .value as QuizState["direction"];
+    const block = blockFromSelect($("#quiz-block") as HTMLSelectElement);
+    const filter = ($("#quiz-filter") as HTMLSelectElement).value as PoolFilter;
+    const count = Number(($("#quiz-count") as HTMLSelectElement).value);
+    const cards = pickSessionCards(CARDS, progress, { count, filter, block });
+    if (cards.length === 0) return;
+    quiz = {
+      cards,
+      idx: 0,
+      correct: 0,
+      missed: [],
+      answered: false,
+      direction,
+    };
+    quizEls.hint!.hidden = true;
+    quizEls.summary!.hidden = true;
+    quizEls.session!.hidden = false;
+    renderQuestion();
+  };
+
+  const renderQuestion = () => {
+    if (!quiz) return;
+    const card = quiz.cards[quiz.idx]!;
+    quiz.answered = false;
+    quizEls.progress!.textContent = `Question ${quiz.idx + 1} of ${quiz.cards.length}`;
+    quizEls.score!.textContent = `Score ${quiz.correct}`;
+    const greekPrompt = quiz.direction === "gr-en";
+    quizEls.promptLabel!.textContent = greekPrompt
+      ? "What does this mean?"
+      : "Which Greek word says this?";
+    quizEls.prompt!.textContent = greekPrompt ? card.lexeme : card.gloss_en;
+    quizEls.prompt!.lang = greekPrompt ? "grc" : "en";
+    quizEls.feedback!.innerHTML = "";
+    quizEls.next!.hidden = true;
+
+    const options = makeOptions(card, CARDS);
+    quizEls.options!.innerHTML = "";
+    options.forEach((opt, i) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "vocab-option";
+      btn.dataset.cardId = cardId(opt);
+      const key = document.createElement("span");
+      key.className = "opt-key";
+      key.setAttribute("aria-hidden", "true");
+      key.textContent = String(i + 1);
+      const text = document.createElement("span");
+      text.className = "opt-text";
+      text.textContent = greekPrompt ? opt.gloss_en : opt.lexeme;
+      btn.append(key, text);
+      btn.addEventListener("click", () => answerQuestion(opt));
+      quizEls.options!.append(btn);
+    });
+    quizEls
+      .options!.querySelector<HTMLButtonElement>(".vocab-option")
+      ?.focus({ preventScroll: true });
+  };
+
+  const answerQuestion = (chosen: VocabCard) => {
+    if (!quiz || quiz.answered) return;
+    quiz.answered = true;
+    const card = quiz.cards[quiz.idx]!;
+    const correct = cardId(chosen) === cardId(card);
+    if (correct) quiz.correct++;
+    else quiz.missed.push(card);
+    commit(cardId(card), correct);
+
+    for (const btn of quizEls.options!.querySelectorAll<HTMLButtonElement>(
+      ".vocab-option"
+    )) {
+      btn.disabled = true;
+      if (btn.dataset.cardId === cardId(card)) btn.classList.add("is-correct");
+      else if (btn.dataset.cardId === cardId(chosen))
+        btn.classList.add("is-wrong");
+      if (btn.dataset.cardId === cardId(chosen)) btn.classList.add("is-picked");
+    }
+    const verdict = document.createElement("span");
+    verdict.className = correct ? "good" : "bad";
+    verdict.textContent = correct ? "Correct. " : "Not quite. ";
+    const answer = document.createElement("span");
+    answer.innerHTML = `<span lang="grc">${escapeHtml(card.lexeme)}</span>: ${escapeHtml(card.gloss_en)}`;
+    const detail = document.createElement("span");
+    detail.className = "detail";
+    detail.textContent = `${cardDetail(card)} · card ${Number(card.mounce)} of ${CARDS.length}`;
+    quizEls.feedback!.replaceChildren(verdict, answer, detail);
+    quizEls.score!.textContent = `Score ${quiz.correct}`;
+    quizEls.next!.hidden = false;
+    quizEls.next!.textContent =
+      quiz.idx + 1 >= quiz.cards.length ? "See result →" : "Next →";
+    quizEls.next!.focus({ preventScroll: true });
+  };
+
+  const nextQuestion = () => {
+    // Guard against a second activation (e.g. Space firing both our
+    // handler and the focused Next button) skipping a question.
+    if (!quiz || !quiz.answered) return;
+    quiz.idx++;
+    if (quiz.idx >= quiz.cards.length) finishQuiz();
+    else renderQuestion();
+  };
+
+  const finishQuiz = () => {
+    if (!quiz) return;
+    quizEls.session!.hidden = true;
+    quizEls.summary!.hidden = false;
+    const pctScore = Math.round((quiz.correct / quiz.cards.length) * 100);
+    $("#quiz-summary-text")!.textContent =
+      `${quiz.correct} of ${quiz.cards.length} right (${pctScore}%). ` +
+      (quiz.missed.length
+        ? "The missed ones are back in the learning pile and will come round again sooner."
+        : "A clean round — nothing missed.");
+    const wrap = $("#quiz-missed-wrap")!;
+    const list = $("#quiz-missed")!;
+    wrap.hidden = quiz.missed.length === 0;
+    list.innerHTML = "";
+    for (const card of quiz.missed) {
+      const li = document.createElement("li");
+      li.innerHTML = `<span lang="grc">${escapeHtml(card.lexeme)}</span> — ${escapeHtml(card.gloss_en)}`;
+      list.append(li);
+    }
+    $("#quiz-again")?.focus({ preventScroll: true });
+  };
+
+  const escapeHtml = (s: string) =>
+    s.replace(
+      /[&<>"']/g,
+      ch =>
+        ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;",
+        })[ch]!
+    );
+
+  // --- Flashcards -------------------------------------------------------------
+  interface FlashState {
+    cards: VocabCard[];
+    idx: number;
+    known: number;
+    learning: number;
+    revealed: boolean;
+  }
+  let flash: FlashState | null = null;
+
+  const flashEls = {
+    session: $("#flash-session"),
+    done: $("#flash-done"),
+    card: $("#flash-card") as HTMLButtonElement | null,
+    inner: $("#flash-inner"),
+    lexeme: $("#flash-lexeme"),
+    gloss: $("#flash-gloss"),
+    detail: $("#flash-detail"),
+    grade: $("#flash-grade"),
+    progress: $("#flash-progress"),
+    hint: $("#flash-pool-hint"),
+  };
+
+  const showFlashControls = () => {
+    flashEls.session!.hidden = true;
+    flashEls.done!.hidden = true;
+    flashEls.hint!.hidden = false;
+  };
+
+  const startFlash = () => {
+    const block = blockFromSelect($("#flash-block") as HTMLSelectElement);
+    const filter = ($("#flash-filter") as HTMLSelectElement)
+      .value as PoolFilter;
+    const count = Number(($("#flash-count") as HTMLSelectElement).value);
+    const cards = pickSessionCards(CARDS, progress, { count, filter, block });
+    if (cards.length === 0) return;
+    flash = { cards, idx: 0, known: 0, learning: 0, revealed: false };
+    flashEls.hint!.hidden = true;
+    flashEls.done!.hidden = true;
+    flashEls.session!.hidden = false;
+    renderFlashCard();
+  };
+
+  const renderFlashCard = () => {
+    if (!flash) return;
+    const card = flash.cards[flash.idx]!;
+    flash.revealed = false;
+    flashEls.lexeme!.textContent = card.lexeme;
+    flashEls.inner!.classList.remove("is-flipped");
+    flashEls.card!.setAttribute("aria-label", `Show answer for ${card.lexeme}`);
+    flashEls.grade!.hidden = true;
+    flashEls.progress!.textContent = `Card ${flash.idx + 1} of ${flash.cards.length}`;
+    flashEls.card!.focus({ preventScroll: true });
+  };
+
+  const revealFlashCard = () => {
+    if (!flash || flash.revealed) return;
+    const card = flash.cards[flash.idx]!;
+    flash.revealed = true;
+    flashEls.gloss!.textContent = card.gloss_en;
+    flashEls.detail!.textContent = `${cardDetail(card)} · card ${Number(card.mounce)} of ${CARDS.length}`;
+    flashEls.inner!.classList.add("is-flipped");
+    flashEls.card!.setAttribute("aria-label", `Answer: ${card.gloss_en}`);
+    flashEls.grade!.hidden = false;
+    $("#flash-know")?.focus({ preventScroll: true });
+  };
+
+  const gradeFlashCard = (know: boolean) => {
+    if (!flash || !flash.revealed) return;
+    const card = flash.cards[flash.idx]!;
+    if (know) flash.known++;
+    else flash.learning++;
+    commit(cardId(card), know);
+    flash.idx++;
+    if (flash.idx >= flash.cards.length) {
+      flashEls.session!.hidden = true;
+      flashEls.done!.hidden = false;
+      $("#flash-summary-text")!.textContent =
+        `Round done: ${flash.known} known, ${flash.learning} still learning. ` +
+        "Anything missed drops to box 0 and will be served up again soon.";
+      $("#flash-restart")?.focus({ preventScroll: true });
+    } else {
+      renderFlashCard();
+    }
+  };
+
+  // --- Browse / tracker ---------------------------------------------------------
+  const badgeFor = (id: string) => {
+    const p = progress[id];
+    const status = statusOf(p);
+    const label =
+      status === "known"
+        ? `Known · box ${p!.box}`
+        : status === "learning"
+          ? `Learning · box ${p!.box}`
+          : "Unseen";
+    return `<span class="vocab-badge vocab-badge-${status}">${label}</span>`;
+  };
+
+  function renderBrowse() {
+    const tbody = $("#browse-rows");
+    if (!tbody) return;
+    const query = (
+      ($("#browse-search") as HTMLInputElement | null)?.value ?? ""
+    )
+      .trim()
+      .toLowerCase();
+    const status =
+      ($("#browse-status") as HTMLSelectElement | null)?.value ?? "all";
+    const rows = CARDS.filter(card => {
+      if (status !== "all" && statusOf(progress[cardId(card)]) !== status)
+        return false;
+      if (!query) return true;
+      return (
+        card.lexeme.toLowerCase().includes(query) ||
+        card.gloss_en.toLowerCase().includes(query) ||
+        String(card.strongs) === query ||
+        card.mounce === query
+      );
+    });
+    $("#browse-count")!.textContent =
+      `Showing ${rows.length} of ${CARDS.length} cards.` +
+      (rows.length > 200 ? " Refine the search to narrow this down." : "");
+    tbody.innerHTML = rows
+      .slice(0, 200)
+      .map(card => {
+        const p = progress[cardId(card)];
+        return `<tr>
+          <td class="num">${Number(card.mounce)}</td>
+          <td class="lexeme" lang="grc">${escapeHtml(card.lexeme)}</td>
+          <td>${escapeHtml(card.gloss_en)}</td>
+          <td>${escapeHtml(card.pos)}</td>
+          <td class="num">${card.frequency}</td>
+          <td>${badgeFor(cardId(card))}</td>
+          <td class="num">${p ? `${p.correct}/${p.wrong}` : "—"}</td>
+          <td>${p ? `<button type="button" class="vocab-row-reset" data-reset="${cardId(card)}" aria-label="Reset ${escapeHtml(card.lexeme)}" title="Reset this word">×</button>` : ""}</td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  // --- Progress tools ------------------------------------------------------------
+  const exportProgress = () => {
+    const payload = JSON.stringify(
+      { version: 1, exportedAt: new Date().toISOString(), cards: progress },
+      null,
+      2
+    );
+    const url = URL.createObjectURL(
+      new Blob([payload], { type: "application/json" })
+    );
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "yearluk-vocab-progress.json";
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const resetAll = () => {
+    if (
+      !confirm(
+        "Reset all vocab progress? Every word goes back to unseen. This cannot be undone."
+      )
+    )
+      return;
+    progress = {};
+    saveProgress();
+    refreshStats();
+    renderBrowse();
+    updatePoolHints();
+    showQuizControls();
+    showFlashControls();
+  };
+
+  // --- Wire up ----------------------------------------------------------------------
+  // These forms only group controls; never let Enter reload the page.
+  for (const form of document.querySelectorAll("form.vocab-controls")) {
+    form.addEventListener("submit", e => e.preventDefault());
+  }
+  $("#quiz-start")?.addEventListener("click", startQuiz);
+  $("#quiz-again")?.addEventListener("click", startQuiz);
+  $("#quiz-change")?.addEventListener("click", showQuizControls);
+  $("#quiz-quit")?.addEventListener("click", showQuizControls);
+  quizEls.next?.addEventListener("click", nextQuestion);
+
+  $("#flash-start")?.addEventListener("click", startFlash);
+  $("#flash-restart")?.addEventListener("click", startFlash);
+  $("#flash-change")?.addEventListener("click", showFlashControls);
+  $("#flash-quit")?.addEventListener("click", showFlashControls);
+  flashEls.card?.addEventListener("click", revealFlashCard);
+  $("#flash-again")?.addEventListener("click", () => gradeFlashCard(false));
+  $("#flash-know")?.addEventListener("click", () => gradeFlashCard(true));
+
+  for (const id of ["#quiz-block", "#quiz-filter"]) {
+    $(id)?.addEventListener("change", updatePoolHints);
+  }
+  for (const id of ["#flash-block", "#flash-filter"]) {
+    $(id)?.addEventListener("change", updatePoolHints);
+  }
+
+  const searchEl = $("#browse-search") as HTMLInputElement | null;
+  searchEl?.addEventListener("input", renderBrowse);
+  $("#browse-status")?.addEventListener("change", renderBrowse);
+  $("#browse-rows")?.addEventListener("click", e => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>(
+      "[data-reset]"
+    );
+    if (!btn?.dataset.reset) return;
+    const rest = { ...progress };
+    delete rest[btn.dataset.reset];
+    progress = rest;
+    saveProgress();
+    refreshStats();
+    renderBrowse();
+    updatePoolHints();
+  });
+
+  $("#progress-export")?.addEventListener("click", exportProgress);
+  $("#progress-reset")?.addEventListener("click", resetAll);
+  $("#progress-import")?.addEventListener("change", async e => {
+    const file = (e.target as HTMLInputElement).files?.[0];
+    if (!file) return;
+    try {
+      const parsed = parseProgress(JSON.parse(await file.text()));
+      if (Object.keys(parsed).length === 0) throw new Error("empty");
+      if (
+        !confirm(
+          `Import progress for ${Object.keys(parsed).length} cards, replacing what's in this browser?`
+        )
+      )
+        return;
+      progress = parsed;
+      saveProgress();
+      refreshStats();
+      renderBrowse();
+      updatePoolHints();
+      showQuizControls();
+      showFlashControls();
+    } catch {
+      alert("That file doesn't look like a vocab progress export.");
+    } finally {
+      (e.target as HTMLInputElement).value = "";
+    }
+  });
+
+  // Keyboard shortcuts, scoped to the visible panel and never while typing.
+  document.addEventListener("keydown", e => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const t = e.target as HTMLElement;
+    if (t.closest("input, select, textarea")) return;
+    const quizPanel = document.querySelector("[data-panel='quiz']");
+    const flashPanel = document.querySelector("[data-panel='flash']");
+    if (
+      quiz &&
+      quizPanel &&
+      !quizPanel.hasAttribute("hidden") &&
+      !quizEls.session!.hidden
+    ) {
+      const options = [
+        ...quizEls.options!.querySelectorAll<HTMLButtonElement>(
+          ".vocab-option"
+        ),
+      ];
+      // 1-4 or A-D pick an answer directly.
+      const pickIndex = Math.max(
+        ["1", "2", "3", "4"].indexOf(e.key),
+        ["a", "b", "c", "d"].indexOf(e.key.toLowerCase())
+      );
+      if (!quiz.answered && pickIndex >= 0) {
+        options[pickIndex]?.click();
+      } else if (
+        !quiz.answered &&
+        (e.key === "ArrowDown" || e.key === "ArrowUp")
+      ) {
+        // Move focus between options; Enter/Space then picks natively.
+        e.preventDefault();
+        const current = options.indexOf(
+          document.activeElement as HTMLButtonElement
+        );
+        const step = e.key === "ArrowDown" ? 1 : -1;
+        const nextIndex =
+          current < 0
+            ? step > 0
+              ? 0
+              : options.length - 1
+            : (current + step + options.length) % options.length;
+        const next = options[nextIndex] ?? options[0];
+        next?.focus({ preventScroll: true });
+      } else if (
+        quiz.answered &&
+        (e.key === "Enter" || e.key === " ") &&
+        document.activeElement !== quizEls.next
+      ) {
+        // Let a focused Next button handle Enter/Space natively (once);
+        // nextQuestion() also guards against double-activation.
+        e.preventDefault();
+        quizEls.next!.click();
+      }
+      return;
+    }
+    if (
+      flash &&
+      flashPanel &&
+      !flashPanel.hasAttribute("hidden") &&
+      !flashEls.session!.hidden
+    ) {
+      if (!flash.revealed && e.key === " ") {
+        e.preventDefault();
+        revealFlashCard();
+      } else if (flash.revealed && e.key === "ArrowLeft") {
+        gradeFlashCard(false);
+      } else if (flash.revealed && e.key === "ArrowRight") {
+        gradeFlashCard(true);
+      }
+    }
+  });
+
+  refreshStats();
+  updatePoolHints();
+</script>
