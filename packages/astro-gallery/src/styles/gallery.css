@@ -1,0 +1,301 @@
+/*
+ * astro-gallery: pure-CSS justified photo grid + native <dialog> lightbox.
+ *
+ * Theme-agnostic: inherits standard CSS custom properties (--bg, --bg-raised,
+ * --fg, --fg-muted, --border, --accent, --font-ui) from either AstroSage /
+ * PaperSage or apps/blackadder's tokens.css, with warm fallbacks.
+ */
+
+.photo-gallery {
+  margin-block: 2em;
+}
+
+.photo-grid {
+  --pg-gap: clamp(0.45rem, 1vw, 0.8rem);
+  --pg-row-height: clamp(170px, 21vw, 290px);
+  --pg-radius: 0.375rem;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pg-gap);
+}
+
+/* Pure-CSS justified rows (Helmut Wandl / SmolCSS flexbox ratio technique). */
+.photo-grid > .pg-item {
+  --w: 4;
+  --h: 3;
+
+  position: relative;
+  margin: 0;
+  flex-grow: calc(var(--w) * (100000 / var(--h)));
+  flex-basis: calc(var(--pg-row-height) * (var(--w) / var(--h)));
+  aspect-ratio: var(--w) / var(--h);
+  overflow: hidden;
+  border-radius: var(--pg-radius);
+  background: var(--bg-raised, #f1e7d3);
+}
+
+.photo-grid > .pg-item > a,
+.photo-grid > .pg-item > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.photo-grid > .pg-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: 0;
+  object-fit: cover;
+  cursor: zoom-in;
+  transition: transform 180ms ease;
+}
+
+.photo-grid > .pg-item:hover img {
+  transform: scale(1.018);
+}
+
+.photo-grid > .pg-item > a:focus-visible {
+  outline: 2px solid var(--accent, #a4502a);
+  outline-offset: -2px;
+}
+
+/* Keep the last partial row from over-stretching. */
+.photo-grid::after {
+  content: "";
+  flex-grow: 1000000000;
+}
+
+@media (max-width: 36rem) {
+  .photo-grid {
+    --pg-row-height: 180px;
+  }
+  .photo-grid::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-grid > .pg-item img {
+    transition: none;
+  }
+  .photo-grid > .pg-item:hover img {
+    transform: none;
+  }
+}
+
+.photo-gallery > .pg-caption {
+  font-family: var(--font-ui, system-ui, sans-serif);
+  margin-block-start: 0.65rem;
+  text-align: center;
+  font-size: 0.85em;
+  font-style: italic;
+  color: var(--fg-muted, #6e6252);
+}
+
+/* Subtle zoom affordance on standalone prose images. */
+.app-prose img:not([data-no-lightbox]) {
+  cursor: zoom-in;
+}
+
+/* ---------- Native <dialog> Lightbox ---------- */
+.photo-lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: color-mix(in oklab, var(--bg, #1d1913) 94%, transparent);
+  color: var(--fg, #e6dac4);
+}
+
+.photo-lightbox::backdrop {
+  background: color-mix(in oklab, var(--bg, #1d1913) 82%, transparent);
+  backdrop-filter: blur(4px);
+}
+
+.plb-stage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 3.75rem clamp(0.75rem, 4vw, 4rem) 3.5rem;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.plb-stage[data-zoomed],
+.plb-stage[data-zoomed] .plb-img {
+  cursor: grab;
+}
+
+.plb-stage[data-dragging],
+.plb-stage[data-dragging] .plb-img {
+  cursor: grabbing;
+}
+
+.plb-media {
+  display: grid;
+  place-items: center;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.plb-img {
+  display: block;
+  max-width: min(92vw, 1600px);
+  max-height: calc(100dvh - 7.5rem);
+  width: auto;
+  height: auto;
+  border-radius: 0.25rem;
+  box-shadow: 0 18px 48px -20px rgb(0 0 0 / 0.55);
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.plb-bar {
+  position: absolute;
+  top: 0.75rem;
+  left: 50%;
+  translate: -50% 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.28rem;
+  border: 1px solid var(--border, #e3d6bd);
+  border-radius: 999px;
+  background: var(--bg, #f8f1e3);
+  font: 0.78rem var(--font-ui, system-ui, sans-serif);
+  box-shadow: 0 8px 24px -14px rgb(0 0 0 / 0.4);
+}
+
+.plb-bar button {
+  min-width: 2rem;
+  height: 2rem;
+  padding: 0 0.65rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--fg, #3a3126);
+  cursor: pointer;
+}
+
+.plb-bar button:hover,
+.plb-bar button[aria-pressed="true"],
+.plb-bar button[aria-expanded="true"] {
+  background: var(--bg-raised, #f1e7d3);
+  color: var(--accent, #a4502a);
+}
+
+.plb-counter {
+  padding-inline: 0.55rem;
+  color: var(--fg-muted, #6e6252);
+  font-variant-numeric: tabular-nums;
+}
+
+.plb-nav {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--border, #e3d6bd);
+  border-radius: 999px;
+  background: var(--bg, #f8f1e3);
+  color: var(--fg, #3a3126);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 6px 20px -12px rgb(0 0 0 / 0.4);
+}
+
+.plb-nav:hover {
+  background: var(--bg-raised, #f1e7d3);
+  color: var(--accent, #a4502a);
+}
+
+.plb-prev {
+  left: 0.75rem;
+}
+
+.plb-next {
+  right: 0.75rem;
+}
+
+.plb-caption {
+  position: absolute;
+  bottom: 0.75rem;
+  left: 50%;
+  translate: -50% 0;
+  z-index: 2;
+  max-width: min(90vw, 44rem);
+  margin: 0;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--border, #e3d6bd);
+  border-radius: 0.375rem;
+  background: color-mix(in oklab, var(--bg, #f8f1e3) 92%, transparent);
+  color: var(--fg, #3a3126);
+  font: italic 0.85rem / 1.4 var(--font-ui, system-ui, sans-serif);
+  text-align: center;
+}
+
+/* Initially hidden EXIF panel; revealed via toolbar Info button or `i` key. */
+.plb-exif {
+  position: absolute;
+  top: 3.6rem;
+  right: 0.9rem;
+  z-index: 3;
+  width: min(19rem, calc(100vw - 1.8rem));
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border, #e3d6bd);
+  border-radius: 0.5rem;
+  background: var(--bg, #f8f1e3);
+  color: var(--fg, #3a3126);
+  font: 0.8rem / 1.45 var(--font-ui, system-ui, sans-serif);
+  box-shadow: 0 14px 32px -16px rgb(0 0 0 / 0.45);
+}
+
+.plb-exif-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--fg-muted, #6e6252);
+}
+
+.plb-exif-list {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+}
+
+.plb-exif-list dt {
+  color: var(--fg-muted, #6e6252);
+}
+
+.plb-exif-list dd {
+  margin: 0;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+/* Hidden attribute must always win over display rules. */
+.photo-lightbox [hidden] {
+  display: none !important;
+}

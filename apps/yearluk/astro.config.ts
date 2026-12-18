@@ -11,6 +11,10 @@ import localStyles from "./integrations/local-styles";
 // A fully static site: `astro build` writes plain files to dist/ for any host.
 export default defineConfig({
   site: sageConfig.site.url,
+  image: {
+    layout: "constrained",
+    breakpoints: [480, 768, 1080, 1440, 1920],
+  },
   integrations: [
     expressiveCode({
       shiki: {

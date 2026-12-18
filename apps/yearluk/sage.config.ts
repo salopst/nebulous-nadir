@@ -10,7 +10,7 @@ export default defineSageConfig({
     description: "Reanimation of ye olde blogge.",
     author: "Stephen Yearl",
     profile: "https://yearl.uk/about-stephen/",
-    ogImage: "carravaggio-st-jerome-writing.jpg",
+    ogImage: "caravaggio-saint-jerome-writing.jpg",
     lang: "en",
     timezone: "UTC",
     dir: "ltr",

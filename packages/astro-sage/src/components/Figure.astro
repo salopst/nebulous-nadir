@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
+import { readPhotoExif, serializeExifAttr } from "astro-gallery/exif";
 
 type Props = {
   src: ImageMetadata | string;
@@ -28,6 +29,14 @@ const responsive = {
   wide: { widths: [800, 1200, 1600], sizes: "min(100vw, 64rem)" },
   full: { widths: [800, 1200, 1600, 2400, 3200], sizes: "100vw" },
 }[size];
+
+const diskPath =
+  typeof src !== "string"
+    ? (src as ImageMetadata & { fsPath?: string }).fsPath
+    : undefined;
+const exifAttr = diskPath
+  ? serializeExifAttr(await readPhotoExif(diskPath))
+  : undefined;
 ---
 
 <figure
@@ -51,6 +60,7 @@ const responsive = {
       alt={alt}
       widths={responsive.widths}
       sizes={responsive.sizes}
+      data-exif={exifAttr}
     />
   )}
   {caption && <figcaption>{caption}</figcaption>}

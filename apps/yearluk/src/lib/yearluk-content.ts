@@ -79,5 +79,24 @@ export function defineSageCollections({ author }: { author: string }) {
     }),
   });
 
-  return { posts, pages };
+  const galleries = defineCollection({
+    loader: contentGlob("./src/content/galleries"),
+    schema: z.object({
+      title: z.string(),
+      description: z.string().optional(),
+      pubDatetime: z.date(),
+      relatedPost: z.string().optional(),
+      cover: z.string().optional(),
+      draft: z.boolean().optional(),
+      photos: z.array(
+        z.object({
+          file: z.string().min(1),
+          alt: z.string().trim().min(1).optional(),
+          caption: z.string().trim().min(1).optional(),
+        })
+      ),
+    }),
+  });
+
+  return { posts, pages, galleries };
 }

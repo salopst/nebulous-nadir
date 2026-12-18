@@ -26,6 +26,10 @@ import {
   calloutsPlugin,
   katexPlugin,
 } from "./markdown";
+import {
+  galleryDirectivePlugin,
+  photoMetadataPlugin,
+} from "astro-gallery/satteri";
 import { diagramsPlugin } from "./diagrams/plugin";
 import {
   linkKindsPlugin,
@@ -304,12 +308,14 @@ export default function astroSage(config: SageConfig): AstroIntegration {
                   ),
                 }),
                 katexPlugin,
+                galleryDirectivePlugin,
                 calloutsPlugin,
                 wikiLinksPlugin(wikiLinks),
               ] as never[],
               hastPlugins: [
                 a11yPlugin,
                 breakoutImagesPlugin,
+                photoMetadataPlugin,
                 linkKindsPlugin({ site: astroConfig.site ?? config.site.url }),
               ] as never[],
             }),

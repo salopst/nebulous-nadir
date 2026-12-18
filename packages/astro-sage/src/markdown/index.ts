@@ -83,6 +83,7 @@ function calloutNode(
 export const calloutsPlugin: MdastPluginDefinition = {
   name: "astro-sage-callouts",
   containerDirective(node: Node, ctx: Node) {
+    if (node.name === "gallery") return;
     const type = toType(node.name);
     const children = [...node.children];
     let label: Node[] = [{ type: "text", value: capitalize(type) }];

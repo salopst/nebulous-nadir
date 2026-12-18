@@ -76,4 +76,12 @@ const structuredData = {
   if (document.querySelector(".diagram:not(.diagram-error)")) {
     import("@sage/diagrams/viewer").then(m => m.init());
   }
+  // The photo lightbox is fetched only when the page actually has photos.
+  if (
+    document.querySelector(
+      ".app-prose img:not([data-no-lightbox]), [data-photo-lightbox], [data-photo-grid]"
+    )
+  ) {
+    import("astro-gallery/lightbox").then(m => m.initLightbox());
+  }
 </script>

@@ -13,7 +13,7 @@
     "lint": "oxlint",
     "format": "prettier --write \"packages/**/*.{ts,astro,css}\" \"apps/yearluk/**/*.{ts,astro,css}\"",
     "format:check": "prettier --check \"packages/**/*.{ts,astro,css}\" \"apps/yearluk/**/*.{ts,astro,css}\"",
-    "test": "pnpm --filter astro-sage test && pnpm --filter yearluk test",
+    "test": "pnpm --filter astro-gallery test && pnpm --filter astro-sage test && pnpm --filter yearluk test",
     "changeset": "changeset",
     "version-packages": "changeset version && pnpm install --lockfile-only",
     "deploy:yearluk": "pnpm build && pnpm --filter yearluk exec wrangler deploy"

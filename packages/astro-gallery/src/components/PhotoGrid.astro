@@ -1,0 +1,118 @@
+---
+import { Image, getImage } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import { readPhotoExif, serializeExifAttr, type PhotoExif } from "../exif";
+
+export interface PhotoGridItem {
+  src: ImageMetadata;
+  alt: string;
+  caption?: string;
+  /** Optional explicit EXIF metadata; otherwise extracted at build time if filePath/fsPath is present. */
+  exif?: PhotoExif;
+  /** Absolute filesystem path to original image (for build-time EXIF extraction). */
+  filePath?: string;
+}
+
+type Props = {
+  items: PhotoGridItem[];
+  /** Optional caption rendered below the entire grid. */
+  caption?: string;
+  /** Breakout width inside reading layouts (default: "wide"). */
+  size?: "column" | "wide" | "full";
+  /** Group id for lightbox prev/next navigation (defaults to grid container). */
+  group?: string;
+  /** Number of initial images loaded eagerly (default: 4). */
+  eagerCount?: number;
+  /** Max width for the full-size lightbox WebP target (default: 1920). */
+  lightboxMaxWidth?: number;
+  /** Minimum target row height CSS expression (e.g. "220px"). */
+  rowHeight?: string;
+  /** Set false to omit EXIF extraction (default: true). */
+  includeExif?: boolean;
+};
+
+const {
+  items,
+  caption,
+  size = "wide",
+  group,
+  eagerCount = 4,
+  lightboxMaxWidth = 1920,
+  rowHeight,
+  includeExif = true,
+} = Astro.props;
+
+const resolved = await Promise.all(
+  items.map(async (item, index) => {
+    const fullWidth = Math.min(item.src.width, lightboxMaxWidth);
+    const full = await getImage({
+      src: item.src,
+      width: fullWidth,
+      format: "webp",
+    });
+
+    let exif = item.exif;
+    if (!exif && includeExif) {
+      const diskPath =
+        item.filePath ??
+        (item.src as ImageMetadata & { fsPath?: string }).fsPath;
+      if (diskPath) {
+        exif = await readPhotoExif(diskPath);
+      }
+    }
+
+    return {
+      ...item,
+      index,
+      fullSrc: full.src,
+      exifAttr: serializeExifAttr(exif),
+    };
+  })
+);
+---
+
+<figure
+  class:list={[
+    "photo-gallery",
+    { "figure-wide": size === "wide", "figure-full": size === "full" },
+  ]}
+  data-photo-gallery
+>
+  <div
+    class="photo-grid"
+    data-photo-grid
+    data-gallery-group={group}
+    style={rowHeight ? `--pg-row-height: ${rowHeight}` : undefined}
+  >
+    {resolved.map(photo => (
+      <figure
+        class="pg-item"
+        data-photo-item
+        style={`--w: ${photo.src.width}; --h: ${photo.src.height};`}
+      >
+        <a
+          href={photo.fullSrc}
+          data-photo-lightbox
+          data-caption={photo.caption ?? photo.alt}
+          data-exif={photo.exifAttr}
+        >
+          <Image
+            src={photo.src}
+            alt={photo.alt}
+            widths={[360, 640, 960]}
+            sizes="(max-width: 36rem) 100vw, (max-width: 64rem) 50vw, 33vw"
+            format="webp"
+            loading={photo.index < eagerCount ? "eager" : "lazy"}
+            decoding="async"
+          />
+        </a>
+      </figure>
+    ))}
+  </div>
+  {caption && <figcaption class="pg-caption">{caption}</figcaption>}
+</figure>
+
+<script>
+  import { initLightbox } from "../lightbox";
+  initLightbox();
+</script>
