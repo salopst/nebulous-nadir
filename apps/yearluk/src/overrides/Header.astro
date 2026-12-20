@@ -50,64 +50,17 @@ const links: Array<{ path?: string; href?: string; label: string }> = [
 <header class="app-layout">
   <div class="masthead border-border border-b">
     <div class="masthead-identity">
-      <a href={getRelativeLocaleUrl(locale, "")} class="site-title">
-        {site.title}
-      </a>
       <SiteWord />
     </div>
 
-    <nav aria-label="Main" class="site-nav">
-      <ul class="nav-rail">
-        {links.map(l => (
-          <li>
-            <a
-              href={l.href ?? getRelativeLocaleUrl(locale, l.path!.slice(1))}
-              class:list={["nav-link", { "active-nav": l.path ? isActive(l.path) : false }]}
-              aria-current={l.path && isActive(l.path) ? "page" : undefined}
-            >
-              {l.label}
-            </a>
-          </li>
-        ))}
-      </ul>
-
-      {features.search !== false && (
-        <a
-          href={getRelativeLocaleUrl(locale, "search")}
-          class="icon-btn"
-          title={t.nav.search}
-          aria-label={t.nav.search}
-        >
-          <IconSearch class="size-5" />
-        </a>
-      )}
-
-      {features.lightAndDarkMode && (
-        <button
-          id="theme-btn"
-          class="icon-btn"
-          title={t.a11y.toggleTheme}
-          aria-label="auto"
-          aria-live="polite"
-        >
-          <IconMoon class="size-5 dark:hidden" />
-          <IconSunHigh class="hidden size-5 dark:block" />
-        </button>
-      )}
-
-      <slot name="actions" />
-
-      <details class="mobile-menu">
-        <summary class="icon-btn menu-toggle" aria-label={t.a11y.openMenu}>
-          <IconMenuDeep class="size-5" />
-          <span>Menu</span>
-        </summary>
-        <ul>
+    <div class="masthead-right">
+      <nav aria-label="Main" class="site-nav">
+        <ul class="nav-rail">
           {links.map(l => (
             <li>
               <a
                 href={l.href ?? getRelativeLocaleUrl(locale, l.path!.slice(1))}
-                class:list={{ "active-nav": l.path ? isActive(l.path) : false }}
+                class:list={["nav-link", { "active-nav": l.path ? isActive(l.path) : false }]}
                 aria-current={l.path && isActive(l.path) ? "page" : undefined}
               >
                 {l.label}
@@ -115,10 +68,99 @@ const links: Array<{ path?: string; href?: string; label: string }> = [
             </li>
           ))}
         </ul>
-      </details>
-    </nav>
+
+        {features.search !== false && (
+          <a
+            href={getRelativeLocaleUrl(locale, "search")}
+            class="icon-btn"
+            title={t.nav.search}
+            aria-label={t.nav.search}
+          >
+            <IconSearch class="size-5" />
+          </a>
+        )}
+
+        {features.lightAndDarkMode && (
+          <button
+            id="theme-btn"
+            class="icon-btn"
+            title={t.a11y.toggleTheme}
+            aria-label="auto"
+            aria-live="polite"
+          >
+            <IconMoon class="size-5 dark:hidden" />
+            <IconSunHigh class="hidden size-5 dark:block" />
+          </button>
+        )}
+
+        <slot name="actions" />
+
+        <details class="mobile-menu">
+          <summary class="icon-btn menu-toggle" aria-label={t.a11y.openMenu}>
+            <IconMenuDeep class="size-5" />
+            <span>Menu</span>
+          </summary>
+          <ul>
+            {links.map(l => (
+              <li>
+                <a
+                  href={l.href ?? getRelativeLocaleUrl(locale, l.path!.slice(1))}
+                  class:list={{ "active-nav": l.path ? isActive(l.path) : false }}
+                  aria-current={l.path && isActive(l.path) ? "page" : undefined}
+                >
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </nav>
+
+      <a href={getRelativeLocaleUrl(locale, "")} class="site-title">
+        {site.title}
+      </a>
+    </div>
   </div>
 </header>
+
+<script>
+  function wireMobileMenu() {
+    const menus = document.querySelectorAll<HTMLDetailsElement>("details.mobile-menu");
+    menus.forEach(menu => {
+      if (menu.dataset.wired) return;
+      menu.dataset.wired = "1";
+      let leaveTimer: ReturnType<typeof setTimeout> | null = null;
+      menu.addEventListener("mouseleave", () => {
+        if (!menu.open) return;
+        leaveTimer = setTimeout(() => { menu.open = false; }, 220);
+      });
+      menu.addEventListener("mouseenter", () => {
+        if (leaveTimer) { clearTimeout(leaveTimer); leaveTimer = null; }
+      });
+      menu.addEventListener("click", ev => {
+        if ((ev.target as Element).closest("a")) menu.open = false;
+      });
+    });
+
+    if (!(window as any).__yearlukMenuDocWired) {
+      (window as any).__yearlukMenuDocWired = true;
+      document.addEventListener("click", ev => {
+        document.querySelectorAll<HTMLDetailsElement>("details.mobile-menu[open]").forEach(menu => {
+          if (!menu.contains(ev.target as Node)) menu.open = false;
+        });
+      });
+      document.addEventListener("keydown", ev => {
+        if (ev.key === "Escape") {
+          document.querySelectorAll<HTMLDetailsElement>("details.mobile-menu[open]").forEach(menu => {
+            menu.open = false;
+          });
+        }
+      });
+    }
+  }
+  wireMobileMenu();
+  document.addEventListener("astro:page-load", wireMobileMenu);
+</script>
 
 <style>
   .masthead {
@@ -136,11 +178,18 @@ const links: Array<{ path?: string; href?: string; label: string }> = [
     gap: 0.35rem;
     min-width: 0;
   }
+  .masthead-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.3rem;
+  }
   .site-title {
     color: var(--sage);
-    font: italic 600 1.25rem var(--font-body);
+    font: italic 600 1.15rem var(--font-body);
     text-decoration: underline;
     text-underline-offset: 0.18em;
+    padding-inline-end: 0.25rem;
   }
   .site-nav {
     display: flex;
