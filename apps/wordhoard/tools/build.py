@@ -120,6 +120,24 @@ if assets_src.exists():
         shutil.rmtree(assets_dst)
     shutil.copytree(assets_src, assets_dst)
 
+# Share yearl.uk's self-hosted fonts at build time (zero git duplication)
+yearluk_fonts = root.parent / "yearluk" / "public" / "fonts"
+if yearluk_fonts.is_dir():
+    fonts_dst = dist / "fonts"
+    fonts_dst.mkdir(exist_ok=True)
+    for fname in (
+        "eb-garamond-regular.ttf",
+        "eb-garamond-bold.ttf",
+        "eb-garamond-italic.ttf",
+        "eb-garamond-bold-italic.ttf",
+        "alegreya-sans-regular.ttf",
+        "alegreya-sans-medium.ttf",
+        "alegreya-sans-bold.ttf",
+    ):
+        src_f = yearluk_fonts / fname
+        if src_f.is_file():
+            shutil.copy2(src_f, fonts_dst / fname)
+
 # Compile index.html from site/template.html
 template = (site / "template.html").read_text(encoding="utf-8")
 salop_count = sum(1 for e in entries if e["section"] == "salop")

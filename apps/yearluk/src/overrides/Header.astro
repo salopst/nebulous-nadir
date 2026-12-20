@@ -50,10 +50,10 @@ const links: Array<{ path?: string; href?: string; label: string }> = [
 <header class="app-layout">
   <div class="masthead border-border border-b">
     <div class="masthead-identity">
-      <SiteWord />
       <a href={getRelativeLocaleUrl(locale, "")} class="site-title">
         {site.title}
       </a>
+      <SiteWord />
     </div>
 
     <nav aria-label="Main" class="site-nav">
@@ -131,9 +131,9 @@ const links: Array<{ path?: string; href?: string; label: string }> = [
   }
   .masthead-identity {
     display: flex;
+    flex-direction: column;
     align-items: flex-start;
-    flex-wrap: wrap;
-    gap: 0.6rem clamp(1rem, 3vw, 2.5rem);
+    gap: 0.35rem;
     min-width: 0;
   }
   .site-title {
