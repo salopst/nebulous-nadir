@@ -1,0 +1,143 @@
+[
+  {
+    "strongs": 2118,
+    "lemma": "εὐθύτης, ητος, ἡ",
+    "transliteration": "euthutés",
+    "partOfSpeech": "Noun, Feminine",
+    "gloss": "straightness, uprightness.",
+    "occurrences": 1,
+    "passages": [
+      {
+        "reference": "Hebrews 1:8",
+        "texts": {
+          "sblgnt": "πρὸς δὲ τὸν υἱόν· Ὁ θρόνος σου ὁ θεὸς εἰς τὸν αἰῶνα τοῦ αἰῶνος, καὶ ἡ ῥάβδος τῆς εὐθύτητος ῥάβδος τῆς βασιλείας σου.",
+          "clementine": "ad Filium autem thronus tuus Deus in saeculum saeculi et virga aequitatis virga regni tui",
+          "kjv": "But unto the Son he saith, Thy throne, O God, is for ever and ever: a sceptre of righteousness is the sceptre of thy kingdom.",
+          "na28": "πρὸς δὲ τὸν υἱόν· ὁ θρόνος σου ὁ θεὸς εἰς τὸν αἰῶνα τοῦ αἰῶνος, καὶ ἡ ῥάβδος τῆς εὐθύτητος ῥάβδος τῆς βασιλείας σου.",
+          "rsvce": "But of the Son he says, “Thy throne, O God, is for ever and ever, the righteous scepter is the scepter of thy kingdom."
+        }
+      }
+    ],
+    "recoveredDate": "2014-10-14",
+    "declension": {
+      "Nominative": [
+        "ἡ εὐθύτης",
+        "αἱ εὐθύτητες"
+      ],
+      "Genitive": [
+        "τῆς εὐθύτητος",
+        "τῶν εὐθυτήτων"
+      ],
+      "Dative": [
+        "τῇ εὐθύτητι",
+        "ταῖς εὐθύτησι(ν)"
+      ],
+      "Accusative": [
+        "τὴν εὐθύτητα",
+        "τὰς εὐθύτητας"
+      ]
+    }
+  },
+  {
+    "strongs": 2556,
+    "lemma": "κακός, ή, όν",
+    "transliteration": "kakos",
+    "partOfSpeech": "Adjective",
+    "gloss": "bad, evil, in the widest sense.",
+    "occurrences": 50,
+    "passages": [
+      {
+        "reference": "John 18:30",
+        "texts": {
+          "sblgnt": "ἀπεκρίθησαν καὶ εἶπαν αὐτῷ· Εἰ μὴ ἦν οὗτος κακὸν ποιῶν, οὐκ ἄν σοι παρεδώκαμεν αὐτόν.",
+          "clementine": "responderunt et dixerunt ei si non esset hic malefactor non tibi tradidissemus eum",
+          "kjv": "They answered and said unto him, If he were not a malefactor, we would not have delivered him up unto thee.",
+          "na28": "ἀπεκρίθησαν καὶ εἶπαν αὐτῷ· εἰ μὴ ἦν οὗτος κακὸν ποιῶν, οὐκ ἄν σοι παρεδώκαμεν αὐτόν.",
+          "rsvce": "They answered him, “If this man were not an evildoer, we would not have handed him over.”"
+        }
+      }
+    ],
+    "recoveredDate": "2014-10-14"
+  },
+  {
+    "strongs": 3420,
+    "lemma": "μνήμη, ης, ἡ",
+    "transliteration": "mnémé",
+    "partOfSpeech": "Noun, Feminine",
+    "gloss": "memory, remembrance, mention.",
+    "occurrences": 1,
+    "passages": [
+      {
+        "reference": "2 Peter 1:15",
+        "texts": {
+          "sblgnt": "σπουδάσω δὲ καὶ ἑκάστοτε ἔχειν ὑμᾶς μετὰ τὴν ἐμὴν ἔξοδον τὴν τούτων μνήμην ποιεῖσθαι.",
+          "clementine": "dabo autem operam et frequenter habere vos post obitum meum ut horum memoriam faciatis",
+          "kjv": "Moreover I will endeavour that ye may be able after my decease to have these things always in remembrance.",
+          "na28": "σπουδάσω δὲ καὶ ἑκάστοτε ἔχειν ὑμᾶς μετὰ τὴν ἐμὴν ἔξοδον τὴν τούτων μνήμην ποιεῖσθαι.",
+          "rsvce": "And I will see to it that after my departure you may be able at any time to recall these things."
+        }
+      }
+    ],
+    "recoveredDate": "2014-10-15",
+    "declension": {
+      "Nominative": [
+        "ἡ μνήμη",
+        "αἱ μνῆμαι"
+      ],
+      "Genitive": [
+        "τῆς μνήμης",
+        "τῶν μνημῶν"
+      ],
+      "Dative": [
+        "τῇ μνήμῃ",
+        "ταῖς μνήμαις"
+      ],
+      "Accusative": [
+        "τὴν μνήμην",
+        "τὰς μνήμας"
+      ]
+    }
+  },
+  {
+    "strongs": 2723,
+    "lemma": "κατηγορέω",
+    "transliteration": "katégoreó",
+    "partOfSpeech": "Verb",
+    "gloss": "I accuse, charge, prosecute.",
+    "occurrences": 23,
+    "passages": [
+      {
+        "reference": "Luke 23:2",
+        "texts": {
+          "sblgnt": "ἤρξαντο δὲ κατηγορεῖν αὐτοῦ λέγοντες· Τοῦτον εὕραμεν διαστρέφοντα τὸ ἔθνος ἡμῶν καὶ κωλύοντα φόρους Καίσαρι διδόναι καὶ λέγοντα αὑτὸν χριστὸν βασιλέα εἶναι.",
+          "clementine": "coeperunt autem accusare illum dicentes hunc invenimus subvertentem gentem nostram et prohibentem tributa dari Caesari et dicentem se Christum regem esse",
+          "kjv": "And they began to accuse him, saying, We found this fellow perverting the nation, and forbidding to give tribute to Caesar, saying that he himself is Christ a King.",
+          "na28": "Ἤρξαντο δὲ κατηγορεῖν αὐτοῦ λέγοντες· τοῦτον εὕραμεν διαστρέφοντα τὸ ἔθνος ἡμῶν καὶ κωλύοντα φόρους Καίσαρι διδόναι καὶ λέγοντα ἑαυτὸν χριστὸν βασιλέα εἶναι."
+        }
+      }
+    ],
+    "recoveredDate": "2014-10-22"
+  },
+  {
+    "strongs": 542,
+    "lemma": "ἀπείδω",
+    "transliteration": "apeidō",
+    "partOfSpeech": "Verb",
+    "gloss": "To look away; to see how matters stand.",
+    "occurrences": 1,
+    "passages": [
+      {
+        "reference": "Philippians 2:23",
+        "texts": {
+          "sblgnt": "τοῦτον μὲν οὖν ἐλπίζω πέμψαι ὡς ἂν ἀφίδω τὰ περὶ ἐμὲ ἐξαυτῆς·",
+          "clementine": "hunc igitur spero me mittere mox ut videro quae circa me sunt",
+          "kjv": "Him therefore I hope to send presently, so soon as I shall see how it will go with me.",
+          "na28": "τοῦτον μὲν οὖν ἐλπίζω πέμψαι ὡς ἂν ἀφίδω τὰ περὶ ἐμὲ ἐξαυτῆς·",
+          "rsvce": "I hope therefore to send him just as soon as I see how it will go with me;"
+        }
+      }
+    ],
+    "recoveredDate": "2014-10-22",
+    "note": "The form ἀφίδω is an aorist subjunctive of ἀφοράω. Strong’s G542 indexes the aorist separately under ἀπείδω."
+  }
+]

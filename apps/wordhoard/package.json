@@ -1,0 +1,10 @@
+{
+  "name": "wordhoard",
+  "private": true,
+  "scripts": {
+    "validate": "python3 tools/validate_tei.py",
+    "build": "python3 tools/build.py",
+    "dev": "python3 tools/build.py && npx wrangler dev",
+    "deploy": "python3 tools/build.py && npx wrangler deploy"
+  }
+}

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wordhoard: Old English, Lost Letters, Kennings, and Curiosities</title>
+        <author>Wordhoard Editors</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working TEI P5 entries for the Old English and language-curiosities section of Wordhoard, cross-linked to the Salop (Jackson 1879) section.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Compiled from standard Old English lexical references (Bosworth-Toller, OED, MED) and Beowulf poetic compounds.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="dictionary" xml:id="old-english">
+        <head>Old English &amp; Curiosities</head>
+
+        <entry xml:id="wordhord">
+          <form type="lemma"><orth>wordhord</orth><pron notation="ipa">/ˈword.hord/</pron></form>
+          <gramGrp><pos>noun</pos><subc>neuter</subc></gramGrp>
+          <sense><def>a store of words; a treasury of speech, vocabulary, or thoughts — unlocked when a speaker begins to speak</def></sense>
+          <cit type="example"><quote>Him se yldesta andswarode, werodes wīsa, wordhord onlēac.</quote><bibl><title>Beowulf</title>, ll. 258–259 ("The eldest answered him, leader of the troop, unlocked his word-hoard")</bibl></cit>
+          <etym>Compound of <mentioned>word</mentioned> + <mentioned>hord</mentioned> (treasure, hoard). The namesake of this dictionary.</etym>
+        </entry>
+
+        <entry xml:id="the-thorn">
+          <form type="lemma"><orth>þe</orth><pron notation="ipa">/θə/ ~ /ðə/</pron></form>
+          <form type="variant"><orth>sē / þē</orth></form>
+          <gramGrp><pos>determiner</pos></gramGrp>
+          <sense><def>the definite article "the", spelled with the runic letter thorn (<mentioned>þ</mentioned>). Early printers using Continental typefaces lacked <mentioned>þ</mentioned> and substituted <mentioned>y</mentioned>, giving rise to "ye olde" — which was always pronounced "the", never "yee".</def></sense>
+          <etym>Strictly distinct from the second-person plural pronoun <ref target="#ye-yogh">ȝe / ye</ref> (Old English <mentioned>gē</mentioned>). Confusing the two is one of English's favourite tourist-sign blunders.</etym>
+        </entry>
+
+        <entry xml:id="ye-yogh">
+          <form type="lemma"><orth>ȝe</orth><pron notation="ipa">/jeː/</pron></form>
+          <form type="variant"><orth>gē / ye</orth></form>
+          <gramGrp><pos>pronoun</pos></gramGrp>
+          <sense><def>second-person plural nominative pronoun ("you", as subject), spelled with yogh (<mentioned>ȝ</mentioned>) in Middle English. Historically distinct from <ref target="#the-thorn">þe</ref>.</def></sense>
+          <cit type="example"><quote>Hear ye, hear ye!</quote><bibl>Surviving legal/ceremonial formula</bibl></cit>
+          <etym>From Old English <mentioned>gē</mentioned> (where initial <mentioned>g</mentioned> before front vowels was palatal /j/).</etym>
+        </entry>
+
+        <entry xml:id="steorfan">
+          <form type="lemma"><orth>steorfan</orth><pron notation="ipa">/ˈsteor.fɑn/</pron></form>
+          <gramGrp><pos>verb</pos><subc>strong class III</subc></gramGrp>
+          <sense><def>to die (of any cause whatsoever — illness, battle, old age, cold, or hunger)</def></sense>
+          <etym>Cognate with German <mentioned>sterben</mentioned> and Dutch <mentioned>sterven</mentioned>. In Standard English, <mentioned>starve</mentioned> narrowed to dying of hunger; in Shropshire and the Midlands, it narrowed to suffering or dying of cold, leaving hunger to <ref target="#clem">clem</ref>.</etym>
+        </entry>
+
+        <entry xml:id="hnesce">
+          <form type="lemma"><orth>hnesce</orth><pron notation="ipa">/ˈhneʃ.ʃe/</pron></form>
+          <gramGrp><pos>adjective</pos></gramGrp>
+          <sense><def>soft, tender, delicate, pliant</def></sense>
+          <etym>Lost in Standard English, but survived over a thousand years in Shropshire and Midlands dialect as <ref target="#nesh">nesh</ref>. Notice the initial <mentioned>hn-</mentioned> cluster, which simplified to <mentioned>n-</mentioned> in Middle English.</etym>
+        </entry>
+
+        <entry xml:id="laesu">
+          <form type="lemma"><orth>lǣsu</orth><pron notation="ipa">/ˈlæː.su/</pron></form>
+          <form type="variant"><orth>lǣswe</orth></form>
+          <gramGrp><pos>noun</pos><subc>feminine</subc></gramGrp>
+          <sense><def>pasture, meadow, grazing land</def></sense>
+          <etym>Directly survives in Shropshire as <ref target="#leasow">leasow</ref> (and in countless West Midlands field names). Carries the lost letter ash (<mentioned>æ</mentioned>).</etym>
+        </entry>
+
+        <entry xml:id="scrobbesbyrig">
+          <form type="lemma"><orth>Scrobbesbyrig</orth><pron notation="ipa">/ˈʃrob.bes.by.rij/</pron></form>
+          <gramGrp><pos>proper noun</pos></gramGrp>
+          <sense><def>Shrewsbury ("fortified place in the scrub/brushwood"), giving <mentioned>Scrobbesbyrigscīr</mentioned> (Shropshire) — and, via Anglo-Norman French dissimilation, <mentioned>Salop</mentioned>.</def></sense>
+          <etym>Old English <mentioned>scrobb</mentioned> (scrub) + <mentioned>byrig</mentioned> (dative of <mentioned>burh</mentioned>, stronghold). Norman scribes struggled with <mentioned>scr-</mentioned> and the double <mentioned>r...r</mentioned>, dissimilating the first <mentioned>r</mentioned> to <mentioned>l</mentioned> (<mentioned>Salopesberia</mentioned>), later clipped to <mentioned>Salop</mentioned>.</etym>
+        </entry>
+
+        <entry xml:id="swin">
+          <form type="lemma"><orth>swīn</orth><pron notation="ipa">/swiːn/</pron></form>
+          <gramGrp><pos>noun</pos><subc>neuter</subc></gramGrp>
+          <sense><def>pig, hog, swine — the actual Old English word for the animal (not <mentioned>pig</mentioned>, which only appears in Middle English for a piglet!)</def></sense>
+          <etym>Key exhibit in debunking the tidy 1066 "Saxon pig / Norman pork" legend popularised by Sir Walter Scott's <title>Ivanhoe</title> (1819). Neither <mentioned>pig</mentioned> nor <mentioned>pork</mentioned> was fighting it out over a 1066 dinner table.</etym>
+        </entry>
+
+        <entry xml:id="huswif">
+          <form type="lemma"><orth>hūswīf</orth><pron notation="ipa">/ˈhuːs.wiːf/</pron></form>
+          <gramGrp><pos>noun</pos><subc>neuter</subc></gramGrp>
+          <sense><def>mistress of a household (literally "house-woman"); later split into <mentioned>housewife</mentioned>, <mentioned>hussy</mentioned> (a classic pejoration), and a roll-up sewing kit!</def></sense>
+          <etym>Old English <mentioned>hūs</mentioned> (house) + <mentioned>wīf</mentioned> (woman). In Shropshire, Jackson records <ref target="#hussy-huswife">hussy / huswife</ref> meaning a rolled-up cloth case for needles, thread, and buttons.</etym>
+        </entry>
+
+        <entry xml:id="iegland">
+          <form type="lemma"><orth>īegland</orth><pron notation="ipa">/ˈiːj.lɑnd/</pron></form>
+          <gramGrp><pos>noun</pos><subc>neuter</subc></gramGrp>
+          <sense><def>island — spelled without an <mentioned>s</mentioned> for centuries until 16th-century scholars mistakenly jammed one in by false analogy with Latin <mentioned>insula</mentioned> (via French <mentioned>isle</mentioned>).</def></sense>
+          <etym>Old English <mentioned>īeg</mentioned> (watery ground, island) + <mentioned>land</mentioned>. Completely unrelated to Latin <mentioned>insula</mentioned>; the silent <mentioned>s</mentioned> is pure Renaissance cosplay.</etym>
+        </entry>
+
+        <entry xml:id="banhus">
+          <form type="lemma"><orth>bānhūs</orth><pron notation="ipa">/ˈbɑːn.huːs/</pron></form>
+          <gramGrp><pos>noun</pos><subc>neuter (kenning)</subc></gramGrp>
+          <sense><def>"bone-house" — poetic Old English kenning for the human body</def></sense>
+          <cit type="example"><quote>oð þæt him on innan oferhygda dǣl weaxeð ond wrīdað, þonne se weard swefeð, sāwele hyrde... bānhūs.</quote><bibl>Cf. <title>Beowulf</title>, ll. 2508, 3147</bibl></cit>
+          <etym>Old English <mentioned>bān</mentioned> (bone) + <mentioned>hūs</mentioned> (house). One of the most visceral kennings in Germanic verse.</etym>
+        </entry>
+
+        <entry xml:id="hwaelweg">
+          <form type="lemma"><orth>hƿælƿeg</orth><pron notation="ipa">/ˈʍæl.wej/</pron></form>
+          <form type="variant"><orth>hwælweg</orth></form>
+          <gramGrp><pos>noun</pos><subc>masculine (kenning)</subc></gramGrp>
+          <sense><def>"whale-way" / "whale-road" — poetic Old English kenning for the sea, shown here with the lost letter wynn (<mentioned>ƿ</mentioned>)</def></sense>
+          <cit type="example"><quote>ofer hƿælƿeg</quote><bibl><title>The Seafarer</title>, l. 63</bibl></cit>
+          <etym>Old English <mentioned>hwæl</mentioned> (whale) + <mentioned>weg</mentioned> (way, path). Wynn (<mentioned>ƿ</mentioned>) represented /w/ in Anglo-Saxon manuscripts before Norman scribes replaced it with double-u (<mentioned>uu</mentioned> → <mentioned>w</mentioned>).</etym>
+        </entry>
+
+      </div>
+    </body>
+  </text>
+</TEI>

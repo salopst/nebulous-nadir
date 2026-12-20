@@ -26,13 +26,15 @@ const hasSeries = (await getCollection("posts")).some(
   post => postFilter(post) && post.data.series
 );
 
-const links = [
+const links: Array<{ path?: string; href?: string; label: string }> = [
   { path: "/posts", label: t.nav.posts },
   ...(hasSeries ? [{ path: "/series", label: t.nav.series }] : []),
   { path: "/tags", label: t.nav.tags },
   ...(features.showArchives ? [{ path: "/archives", label: "Archive" }] : []),
   { path: "/gallery", label: "Gallery" },
   { path: "/vocab", label: "Vocab" },
+  { href: "https://wordhoard.yearl.uk", label: "Wordhoard" },
+  { href: "https://koine.yearl.uk", label: "Koinē" },
   { path: "/about", label: t.nav.about },
 ];
 ---
@@ -59,9 +61,9 @@ const links = [
         {links.map(l => (
           <li>
             <a
-              href={getRelativeLocaleUrl(locale, l.path.slice(1))}
-              class:list={["nav-link", { "active-nav": isActive(l.path) }]}
-              aria-current={isActive(l.path) ? "page" : undefined}
+              href={l.href ?? getRelativeLocaleUrl(locale, l.path!.slice(1))}
+              class:list={["nav-link", { "active-nav": l.path ? isActive(l.path) : false }]}
+              aria-current={l.path && isActive(l.path) ? "page" : undefined}
             >
               {l.label}
             </a>
@@ -104,9 +106,9 @@ const links = [
           {links.map(l => (
             <li>
               <a
-                href={getRelativeLocaleUrl(locale, l.path.slice(1))}
-                class:list={{ "active-nav": isActive(l.path) }}
-                aria-current={isActive(l.path) ? "page" : undefined}
+                href={l.href ?? getRelativeLocaleUrl(locale, l.path!.slice(1))}
+                class:list={{ "active-nav": l.path ? isActive(l.path) : false }}
+                aria-current={l.path && isActive(l.path) ? "page" : undefined}
               >
                 {l.label}
               </a>

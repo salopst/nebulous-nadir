@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koinē · Word of the Day, Mounce Trainer &amp; Greek Curiosities</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-row">
+        <div>
+          <p class="site-kicker">Koinē Greek Companion · <a href="https://yearl.uk">yearl.uk</a> · <a href="https://wordhoard.yearl.uk">wordhoard.yearl.uk</a></p>
+          <h1 class="site-title">Koinē <span class="grc-sub" lang="grc">ἡ κοινὴ διάλεκτος</span></h1>
+          <p class="site-deck">
+            Word of the Day from <code>kword</code>, the 1,000-card Mounce vocabulary trainer,
+            accent-insensitive Greek lookup, and fact-checked exegetical myth-busting.
+          </p>
+        </div>
+        <div class="masthead-tools">
+          <button class="text-btn" id="themeToggle" type="button">Dark paper</button>
+          <a href="wotd.json" target="_blank" rel="noopener">wotd.json</a>
+        </div>
+      </div>
+
+      <nav class="nav" role="tablist" aria-label="Koine sections">
+        <button class="nav-tab active" role="tab" aria-selected="true" data-tab="wotd" type="button">
+          Word of the Day <span class="nav-count">__WOTD_COUNT__</span>
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="trainer" type="button">
+          Mounce Trainer &amp; Lookup <span class="nav-count">__MOUNCE_COUNT__</span>
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="myths" type="button">
+          Greek Myth-Buster
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="pad" type="button">
+          Polytonic &amp; Beta-Code
+        </button>
+      </nav>
+    </header>
+
+    <div class="folio">
+      <main>
+        <!-- PANEL 1: KWORD WORD OF THE DAY -->
+        <section class="panel active" id="panel-wotd" role="tabpanel">
+          <div class="wotd-bar">
+            <div style="display:flex;flex-wrap:wrap;gap:.45rem;align-items:center">
+              <select class="ctrl-select" id="wotdSelect" aria-label="Select Kword entry"></select>
+              <button class="ctrl-btn" id="wotdToday" type="button">Today’s word</button>
+              <button class="ctrl-btn" id="wotdRandom" type="button">Random</button>
+            </div>
+            <span class="wotd-meta" style="margin:0">Catalog format: <code>kword</code> (NA28 · SBLGNT · Vulgate · KJV · RSV-CE)</span>
+          </div>
+          <div id="wotdView"></div>
+        </section>
+
+        <!-- PANEL 2: MOUNCE TRAINER (QUIZ + FLASHCARDS + ACCENT-INSENSITIVE LOOKUP) -->
+        <section class="panel" id="panel-trainer" role="tabpanel">
+          <div class="progress-strip">
+            <span id="progressText">Loading 1,000 Mounce cards…</span>
+            <div class="progress-bar">
+              <div class="seg-known" id="segKnown" style="width:0%"></div>
+              <div class="seg-learning" id="segLearning" style="width:0%"></div>
+            </div>
+          </div>
+
+          <div class="subtabs" role="tablist">
+            <button class="ctrl-btn active" data-subtab="quiz" type="button">Quiz</button>
+            <button class="ctrl-btn" data-subtab="flash" type="button">Flashcards</button>
+            <button class="ctrl-btn" data-subtab="lookup" type="button">Accent-Insensitive Lookup (__MOUNCE_COUNT__)</button>
+          </div>
+
+          <!-- SUBTAB: QUIZ -->
+          <div id="sub-quiz">
+            <div class="trainer-controls">
+              <label>
+                Direction
+                <select class="ctrl-select" id="quizDir">
+                  <option value="gr-en">Greek → English</option>
+                  <option value="en-gr">English → Greek</option>
+                </select>
+              </label>
+              <label>
+                Mounce Block
+                <select class="ctrl-select" id="quizBlock"></select>
+              </label>
+              <label>
+                Status
+                <select class="ctrl-select" id="quizFilter">
+                  <option value="mix">Mix (due first)</option>
+                  <option value="unseen">Unseen only</option>
+                  <option value="learning">Learning only</option>
+                  <option value="known">Known only</option>
+                </select>
+              </label>
+              <label>
+                Questions
+                <select class="ctrl-select" id="quizCount">
+                  <option value="10">10</option>
+                  <option value="20" selected>20</option>
+                  <option value="50">50</option>
+                </select>
+              </label>
+              <button class="ctrl-btn primary" id="quizStart" type="button">Start quiz</button>
+            </div>
+
+            <div id="quizSession" hidden>
+              <p class="wotd-meta" style="display:flex;justify-content:space-between;align-items:center">
+                <span id="quizMeta"></span>
+                <button class="text-btn" id="quizQuit" type="button">End round</button>
+              </p>
+              <div class="quiz-card">
+                <p class="wotd-meta" id="quizPromptLabel" style="margin:0">What does this mean?</p>
+                <p class="quiz-prompt" id="quizPrompt"></p>
+                <p class="wotd-meta" id="quizCardSub" style="margin:0"></p>
+              </div>
+              <div class="quiz-options" id="quizOptions"></div>
+              <p id="quizFeedback" style="min-height:1.5em;margin:.25rem 0 .6rem"></p>
+              <button class="ctrl-btn primary" id="quizNext" type="button" hidden>Next question →</button>
+              <p class="wotd-meta" style="margin-top:.75rem">Keys: <code>1</code>–<code>4</code> to answer, <code>Enter</code> for next.</p>
+            </div>
+
+            <div id="quizSummary" hidden>
+              <p id="quizSummaryText" style="font-size:1.1rem"></p>
+              <ul id="quizMissed" style="padding-left:1.2rem"></ul>
+              <button class="ctrl-btn primary" id="quizAgain" type="button">Another round</button>
+            </div>
+          </div>
+
+          <!-- SUBTAB: FLASHCARDS -->
+          <div id="sub-flash" hidden>
+            <div class="trainer-controls">
+              <label>
+                Mounce Block
+                <select class="ctrl-select" id="flashBlock"></select>
+              </label>
+              <button class="ctrl-btn primary" id="flashLoad" type="button">Load deck</button>
+            </div>
+            <div class="flashcard" id="flashCard" tabindex="0" title="Click or press Space to flip">
+              <p class="wotd-meta" id="flashMeta" style="margin:0 0 .35rem"></p>
+              <p class="quiz-prompt grc" id="flashFront" lang="grc"></p>
+              <p id="flashBack" style="font-size:1.15rem;margin:.5rem 0 0;color:var(--sage)" hidden></p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:.5rem;align-items:center">
+              <button class="ctrl-btn" id="flashFlip" type="button">Flip (Space)</button>
+              <button class="ctrl-btn primary" id="flashKnow" type="button">Got it</button>
+              <button class="ctrl-btn" id="flashStill" type="button">Still learning</button>
+              <button class="ctrl-btn" id="flashSkip" type="button">Next →</button>
+            </div>
+          </div>
+
+          <!-- SUBTAB: ACCENT-INSENSITIVE LOOKUP -->
+          <div id="sub-lookup" hidden>
+            <div class="trainer-controls">
+              <label style="flex:1 1 240px">
+                Search Greek (no accents needed), Latin transliteration, Strong’s, or English
+                <input class="ctrl-input" id="lookupInput" type="search" placeholder="e.g. λογος, logos, G26, love, αληθεια…">
+              </label>
+              <label>
+                Sort
+                <select class="ctrl-select" id="lookupSort">
+                  <option value="freq">NT Frequency (high → low)</option>
+                  <option value="mounce">Mounce Card Order</option>
+                </select>
+              </label>
+              <button class="ctrl-btn" id="exportProgress" type="button">Export progress</button>
+            </div>
+            <p class="wotd-meta" id="lookupSummary"></p>
+            <div class="lookup-list" id="lookupList"></div>
+          </div>
+        </section>
+
+        <!-- PANEL 3: GREEK MYTH-BUSTER -->
+        <section class="panel" id="panel-myths" role="tabpanel">
+          <p style="margin:0 0 1.4rem;color:var(--fg-muted)">
+            <span class="drop-cap">K</span>oinē Greek attracts almost as many pulpit urban legends as Old English attracts pub-quiz ones.
+            Here are five classics checked against actual Greek usage, the Septuagint, and D. A. Carson’s <em>Exegetical Fallacies</em>.
+          </p>
+
+          <article class="myth">
+            <div class="myth-head">
+              <h3>1. “<span lang="grc">ἀγάπη</span> is unconditional divine love; <span lang="grc">φιλέω</span> is merely brotherly fondness”</h3>
+              <span class="verdict verdict-busted">Overstated · Stylistic Variation</span>
+            </div>
+            <p>
+              A staple of sermons on John 21 (“Do you <em>agapaō</em> me?” / “Lord, you know I <em>phileō</em> you”).
+              In actual Koinē Greek — and inside John’s own Gospel — the two verbs overlap heavily as synonyms.
+              John 3:35 says the Father <strong><span lang="grc">ἀγαπᾷ</span></strong> the Son; John 5:20 says the Father <strong><span lang="grc">φιλεῖ</span></strong> the Son for the exact same thought.
+              And in 2 Timothy 4:10, Demas “loved” (<span lang="grc">ἀγαπήσας</span>) this present world! Context carries the weight, not a secret dictionary wall between the two verbs.
+            </p>
+          </article>
+
+          <article class="myth">
+            <div class="myth-head">
+              <h3>2. “<span lang="grc">δύναμις</span> means <em>dynamite</em>!”</h3>
+              <span class="verdict verdict-busted">Reverse-Etymology Fallacy</span>
+            </div>
+            <p>
+              Alfred Nobel invented dynamite in <strong>1867</strong> and coined the name from Greek <span lang="grc">δύναμις</span> (power, ability).
+              Reading modern nitroglycerin back into Paul’s 1st-century Greek is like claiming Greek <span lang="grc">τηλε-</span> meant television.
+              <span lang="grc">δύναμις</span> simply means strength, power, or capability — no blasting caps included.
+            </p>
+          </article>
+
+          <article class="myth">
+            <div class="myth-head">
+              <h3>3. The Pronunciation Wars (and why <code>lector.dev</code> skips audio on principle)</h3>
+              <span class="verdict verdict-true">True · Historically Messy</span>
+            </div>
+            <p>
+              How did 1st-century Koinē actually sound? Not quite like Erasmus’s 1528 classroom reconstruction (which most seminaries still teach),
+              and not quite like Modern Greek either — by the Roman period, <span lang="grc">ει</span>, <span lang="grc">η</span>, and <span lang="grc">ι</span> were already converging toward /i/ (itacism),
+              and pitch accent was shifting to stress accent. Even 2nd-century satirist <strong>Lucian</strong> wrote a comic courtroom drama (<em>Trial of the Vowels</em>) where Sigma sues Tau for stealing its turf!
+            </p>
+          </article>
+
+          <article class="myth">
+            <div class="myth-head">
+              <h3>4. “Bowels of mercy” (<span lang="grc">σπλάγχνα</span>)</h3>
+              <span class="verdict verdict-true">Weird &amp; True</span>
+            </div>
+            <p>
+              When the KJV translates Paul’s tenderest affection as “bowels of mercies” (Col 3:12; Phlm 12), it is being literal:
+              Greek <span lang="grc">σπλάγχνα</span> means the inward parts — heart, lungs, liver, gut — where ancient Mediterranean speakers felt deep compassion and grief (much like English “gut-wrenching”).
+            </p>
+          </article>
+
+          <article class="myth">
+            <div class="myth-head">
+              <h3>5. Rough breathing (<span lang="grc">῾</span>) is literally half of the letter <code>H</code></h3>
+              <span class="verdict verdict-true">True · Epigraphic Fossil</span>
+            </div>
+            <p>
+              Early Greek used <code>H</code> for the /h/ sound (just like Latin). When Ionian Greek repurposed <code>H</code> for the long vowel <em>ēta</em> (<span lang="grc">η</span>),
+              Alexandrian grammarians split the old <code>H</code> down the middle: the left half (<code>├</code> → <span lang="grc">῾</span>) marked rough breathing (/h/),
+              and the right half (<code>┤</code> → <span lang="grc">᾿</span>) marked smooth breathing. That is why every English word from a rough-breathing Greek root starts with <code>h</code>:
+              <em>hex, hyper, hypo, hemi, harmony, history</em>.
+            </p>
+            <figure style="display:grid;grid-template-columns:150px 1fr;gap:1.1rem;align-items:center;margin:1rem 0 0;padding:.85rem 1rem;background:var(--bg-raised);border:1px solid var(--border)">
+              <img src="assets/visiting-don.jpg" alt="The Resident Scholar in brown corduroy jacket and bow tie" style="width:100%;display:block;border:1px solid var(--border)">
+              <p style="margin:0;font-size:.94rem">
+                <strong>The Resident Scholar:</strong> “<em>Stupidité!</em> Present, rough; absent, smooth. A Frenchman has no need to mark a silent <em>h</em>. We simply write the <em>h</em> itself, say nothing, and forbid liaison when it suits our mood. <em>« Les doigts dans le nez »</em>, as my Mémère used to say.”
+              </p>
+            </figure>
+            <figure style="display:grid;grid-template-columns:150px 1fr;gap:1.1rem;align-items:center;margin:.75rem 0 0;padding:.85rem 1rem;background:var(--bg-raised);border:1px solid var(--border);border-left:2px solid var(--sage)">
+              <img src="assets/mandy-walters.jpg" alt="Professor Amanda Walters" style="width:100%;aspect-ratio:4/3.6;object-fit:cover;object-position:center 18%;display:block;border:1px solid var(--border)">
+              <p style="margin:0;font-size:.94rem">
+                <strong>Prof. A. E. Walters:</strong> “Ha! And the maddening thing is the Greeks nearly had your system. Heta <em>was</em> the <em>h</em>, whole and honest, until Athens borrowed the Ionic alphabet, where <code>H</code> had been promoted to a long vowel — <em>ēta</em> — and the <em>h</em> was left homeless. So Aristophanes of Byzantium chopped the old letter in half and handed out the pieces as diacritics. Rough gets the left half, smooth the right, and two thousand years of schoolboys squint at commas.”
+              </p>
+            </figure>
+          </article>
+        </section>
+
+        <!-- PANEL 4: POLYTONIC & BETA-CODE SCRATCHPAD -->
+        <section class="panel" id="panel-pad" role="tabpanel">
+          <h2 style="margin:0 0 .35rem;font-size:1.45rem">Polytonic &amp; Beta-Code Scratchpad</h2>
+          <p style="margin:0 0 .75rem;color:var(--fg-muted)">
+            Type plain Latin or Beta-code (<code>a/</code> acute, <code>a\</code> grave, <code>a=</code> circumflex, <code>a(</code> rough breathing, <code>a)</code> smooth breathing)
+            to produce Unicode polytonic Greek — plus see the diacritic-stripped form used for accent-insensitive search.
+          </p>
+          <textarea class="pad-area" id="betaInput" aria-label="Beta-code input">e)n a)rxh=| h)=n o( lo/gos, kai\ o( lo/gos h)=n pro\s to\n qeo/n.</textarea>
+          <p class="wotd-meta" style="margin:0 0 .25rem">Polytonic Unicode</p>
+          <div class="pad-out" id="betaOut" lang="grc"></div>
+          <p class="wotd-meta" style="margin:0 0 .25rem">Stripped / Accent-Insensitive Index Key (Lector-style)</p>
+          <div class="pad-out" id="betaStripped" lang="grc" style="font-size:1.15rem;color:var(--fg-muted)"></div>
+        </section>
+      </main>
+
+      <!-- STICKY EDITORIAL MARGIN: ST JEROME & THE VISITING DON -->
+      <aside class="margin-guide" aria-label="Scriptorium guide">
+        <figure class="guide-portrait-wrap">
+          <img class="guide-portrait" id="guidePortrait" src="assets/st-jerome.jpg" alt="Caravaggio, Saint Jerome Writing">
+          <figcaption class="guide-caption" id="guideCaption">
+            <strong>From Jerome’s Desk</strong>
+            Caravaggio, <em>Saint Jerome Writing</em> (c. 1605) · Translator of the Vulgate, chronic grumbler about sloppy copyists
+          </figcaption>
+        </figure>
+
+        <div>
+          <p class="guide-note-label" id="guideLabel">Scriptorium Note</p>
+          <p class="guide-speech" id="guideSpeech">
+            Five recovered entries from <code>kword</code> (with NA28, SBLGNT, and my own Vulgate side by side), plus all 1,000 Mounce vocabulary cards. Try searching without accents — no wrestling with polytonic keyboards just to look up <span lang="grc">λόγος</span>.
+          </p>
+          <div class="guide-actions">
+            <button class="ctrl-btn" id="guideNext" type="button">Another note</button>
+          </div>
+
+          <div class="guide-switch">
+            <img class="guide-switch-thumb active" id="pickJerome" src="assets/st-jerome.jpg" alt="Switch to Jerome's Desk" title="From Jerome's Desk">
+            <img class="guide-switch-thumb" id="pickDon" src="assets/visiting-don.jpg" alt="Switch to the Resident Scholar" title="The Resident Scholar">
+            <img class="guide-switch-thumb" id="pickMandy" src="assets/mandy-walters.jpg" alt="Switch to Prof. A. E. Walters" title="Prof. A. E. Walters (Mandy)">
+            <span class="guide-switch-label">Switch between <strong>Jerome</strong>, the <strong>Resident Scholar</strong> &amp; <strong>Mandy</strong></span>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="colophon">
+      <span>Word of the Day from <code>kword</code> · 1,000-card deck from Mounce (<code>mounce-cards.json</code>). Destined for <code>koine.yearl.uk</code>.</span>
+      <span>Built with dependency-free Python 3 · Sister edition to <a href="https://yearl.uk" target="_blank" rel="noopener">yearl.uk</a> &amp; <code>wordhoard.yearl.uk</code>.</span>
+    </footer>
+  </div>
+
+  <script>
+    window.KOINE_WOTD = __WOTD_JSON__;
+    window.KOINE_MOUNCE = __MOUNCE_JSON__;
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Salop: selected dialect entries with Old English and borderland links</title>
+        <author>Georgina F. Jackson</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working TEI P5 selection drawn from ~/Projects/shropshire-word-book/edited-text.md (OCR of Georgina F. Jackson's Shropshire Word-Book, 1879). Uncertain OCR readings are explicitly flagged for page-image verification rather than silently normalised.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>Georgina F. Jackson</author>
+          <title>Shropshire Word-Book: A Glossary of Archaic and Provincial Words, Etc., Used in the County</title>
+          <date when="1879">1879</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p>Entries preserve Jackson's glossic notation where legible, locality notes, example quotations, and etymological links to Old English, Welsh, and Middle English. Noisy OCR artefacts are documented in editorial notes.</p>
+    </encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="dictionary" xml:id="salop-curiosities">
+        <head>Salop — Curiosities &amp; Old English Bridges</head>
+
+        <entry xml:id="clem">
+          <form type="lemma"><orth>clem</orth><pron notation="glossic">klem</pron></form>
+          <gramGrp><pos>verb</pos><subc>transitive</subc></gramGrp>
+          <sense><def>to pinch with hunger; to famish. Jackson notes that <mentioned>starve</mentioned> is never used in this sense in Shropshire, being applied to cold only.</def></sense>
+          <usg type="geo">Common (county-wide)</usg>
+          <cit type="example"><quote>They sen Jack Pugh's took to gaol fur poachin', an' the poor 'ooman an' childern bin clemmed an' starvin'; they hanna-d-a bit o' bread nor a lump o' coal i' the 'ouse.</quote></cit>
+          <etym>From Old English <mentioned>clæmman</mentioned> (to pinch, press, bind; cognate with <mentioned>clam</mentioned> and <mentioned>clamp</mentioned>). Contrasts with <ref target="#steorfan">steorfan</ref> (Modern English <mentioned>starve</mentioned>, which narrowed to hunger in Standard English but to cold in Shropshire).</etym>
+          <note type="editorial">Raw OCR reads "hanger" for "hunger" and "66m an" for "'ooman"; check against the printed page image for exact punctuation.</note>
+        </entry>
+
+        <entry xml:id="nesh" cert="medium">
+          <form type="lemma"><orth cert="medium">nesh</orth><pron notation="glossic">nesh</pron></form>
+          <gramGrp><pos>adjective</pos></gramGrp>
+          <sense><def>delicate; tender; easily affected by cold: said of the health or physical constitution</def></sense>
+          <usg type="geo">Common (county-wide)</usg>
+          <cit type="example"><quote>It wunna likely as a poor little nesh child like 'er could do; it 'ood tak' a strung girld i' that place.</quote></cit>
+          <etym>Direct survival of Old English <ref target="#hnesce">hnesce</ref> (soft, tender, delicate). Standard English lost the word outside dialect, while Shropshire and the Midlands kept it alive.</etym>
+          <note type="editorial">OCR renders the headword as "NE8H" and "that place" as "toat plaoe" on p. 399; verify against the printed page image.</note>
+        </entry>
+
+        <entry xml:id="leasow" cert="medium">
+          <form type="lemma"><orth>leasow</orth><pron notation="glossic" cert="medium">lez-u</pron></form>
+          <gramGrp><pos>noun</pos></gramGrp>
+          <sense><def>a pasture-field. Jackson records that by 1874 old folk in Corve Dale reproved younger speakers for calling a corn-field a <mentioned>corn-leasow</mentioned>.</def></sense>
+          <usg type="geo">Common; Corve Dale</usg>
+          <cit type="example"><quote>I' the lane w'en a ought to be i' the leasow.</quote><bibl>Proverbial saying for one not in the right place at the right time</bibl></cit>
+          <etym>Direct survival of Old English <ref target="#laesu">lǣsu</ref> (oblique <mentioned>lǣswe</mentioned>, pasture). Appears as <mentioned>lesewis</mentioned> in the Wycliffite Bible (1388), John x.9, where the Authorised Version has "pasture".</etym>
+          <note type="editorial">OCR renders the glossic pronunciation as "[Icz'u']" and "ought" as "ou^ht"; check printed page image.</note>
+        </entry>
+
+        <entry xml:id="welly" cert="medium">
+          <form type="lemma"><orth>welly</orth><pron notation="glossic">wel-i</pron></form>
+          <gramGrp><pos>adverb</pos></gramGrp>
+          <sense><def>nearly; well-nigh — famously paired in <mentioned>welly clemmed</mentioned> (nearly famished) and <mentioned>welly bos'n</mentioned> (nearly burst, having eaten to repletion)</def></sense>
+          <usg type="geo">Shrewsbury; Pulverbatch; Wellington; Colliery; Newport; Wem; Whitchurch; Ellesmere</usg>
+          <etym>Contraction of <mentioned>well-nigh</mentioned> (Old English <mentioned>wel</mentioned> + <mentioned>nēah</mentioned>). Cf. <ref target="#clem">clem</ref>.</etym>
+          <note type="editorial">OCR prints "welly demmed" for "welly clemmed" and "fietmishea" for "famished"; verify against the printed page image.</note>
+        </entry>
+
+        <entry xml:id="ackern">
+          <form type="lemma"><orth>ackern</orth><pron notation="glossic">ak-urn</pron></form>
+          <gramGrp><pos>verb</pos><subc>intransitive</subc></gramGrp>
+          <sense><def>to tremble with passion; to chatter (of the teeth)</def></sense>
+          <usg type="geo">Pulverbatch; Wem</usg>
+          <cit type="example"><quote>'Is tith far ackered togither.</quote><bibl>gloss: "his teeth fairly chattered"</bibl></cit>
+          <etym>Jackson cites Welsh <mentioned>achreth</mentioned> (a trembling) — a vivid reminder that Shropshire sits on the Welsh Marches, where Brythonic and English vocabulary rubbed shoulders for over a millennium.</etym>
+          <note type="editorial">Pronunciation bracket in OCR shows "[ak'ur^]"; check printed glossic mark.</note>
+        </entry>
+
+        <entry xml:id="afeard">
+          <form type="lemma"><orth>afeard</orth><pron notation="glossic">u-fee-urd</pron></form>
+          <gramGrp><pos>adjective</pos></gramGrp>
+          <sense><def>afraid</def></sense>
+          <usg type="geo">Common (county-wide)</usg>
+          <cit type="example"><quote>Yo needna be afeard o' gwein through the leasow, they'n mogged the cow as 'iled poor owd Betty Mamus.</quote></cit>
+          <etym>From Old English <mentioned>āfǣran</mentioned> (to terrify). Standard in Chaucer and Shakespeare, later pushed out of polite London prose by <mentioned>afraid</mentioned> (from Old French <mentioned>esfreer</mentioned>). Notice <ref target="#leasow">leasow</ref> inside the quote!</etym>
+          <note type="editorial">OCR has "dfcáferan" for OE āfǣran and "Mamus" (possibly a surname OCR slip); check printed page image.</note>
+        </entry>
+
+        <entry xml:id="humber" cert="medium">
+          <form type="lemma"><orth cert="medium">humber</orth><pron notation="glossic">um-bur</pron></form>
+          <gramGrp><pos>noun</pos></gramGrp>
+          <sense><def>the common cockchafer (May-bug)</def></sense>
+          <usg type="geo">Clee Hills</usg>
+          <etym>From imitative Germanic roots meaning to hum or buzz (Jackson compares Bailey 1727 on the river Humber and Old Dutch <mentioned>hommelen</mentioned>). Cross-referenced directly to <ref target="#huz-buz">huz-buz</ref> and <mentioned>blind-buzzard</mentioned>.</etym>
+          <note type="editorial">OCR misreads the headword as "EUMBER" and "River" as "Bayer"; cross-reference to Huz-buz confirms the beetle sense. Verify against page image.</note>
+        </entry>
+
+      </div>
+    </body>
+  </text>
+</TEI>

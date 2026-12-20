@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Salop: sample entries from the Shropshire Word-Book</title>
+        <author>Georgina F. Jackson</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working TEI P5 sample, prepared 17 December 2026 from raw OCR supplied by Centzon and checked against the public-domain text of Jackson's Shropshire Word-Book (1879), pp. 218-219.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>Georgina F. Jackson</author>
+          <title>Shropshire Word-Book: A Glossary of Archaic and Provincial Words, Etc., Used in the County</title>
+          <date when="1879">1879</date>
+          <biblScope unit="page" from="218" to="219">pp. 218-219</biblScope>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p>Headwords, pronunciations in Jackson's glossic notation, grammatical labels, definitions, localities and examples are separated. Uncertain OCR readings are marked with certainty attributes and notes rather than silently normalised.</p>
+    </encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="dictionary" xml:id="salop">
+        <head>Salop</head>
+
+        <entry xml:id="huspel">
+          <form type="lemma"><orth>huspel</orth><pron notation="glossic">us-pil</pron></form>
+          <gramGrp><pos>verb</pos><subc>transitive</subc></gramGrp>
+          <sense><def>to drive away; to put to rout</def></sense>
+          <usg type="geo">Corve Dale; Wellington; Wem; Ellesmere</usg>
+          <cit type="example"><quote>I'll 'uspel yo' childem off that causey, yo' bin jest like a kerry o' 'ounds up an' down.</quote><bibl>Welshampton woman, <date when="1873">1873</date></bibl></cit>
+          <etym>Jackson compares Promptorium Parvulorum <mentioned>huspyllyn</mentioned> or <mentioned>spoylyn</mentioned>, Old French <mentioned>houspouillier</mentioned> or <mentioned>harpailleur</mentioned>, and Cotgrave's <mentioned>s'houspiller l'un l'autre</mentioned>. Cf. <ref target="#hespel">hespel</ref>.</etym>
+        </entry>
+
+        <entry xml:id="hussy-huswife">
+          <form type="lemma"><orth>hussy</orth></form>
+          <form type="variant"><orth>huswife</orth></form>
+          <form type="pronunciation"><pron notation="glossic" >uz-i</pron><usg type="geo">Clee Hills</usg></form>
+          <form type="pronunciation"><pron notation="glossic">uz-if</pron><usg type="geo">Pulverbatch</usg></form>
+          <gramGrp><pos>noun</pos></gramGrp>
+          <usg type="geo">Ellesmere</usg>
+          <usg type="time">obsolete</usg>
+          <sense><def>a case for holding sewing materials, such as thread, needles and buttons; made of a strip of suitable material with longitudinal casings for the thread and pockets for the buttons, rolling up when not in use and fastening with a loop and button</def></sense>
+        </entry>
+
+        <entry xml:id="huz-buz" cert="medium">
+          <form type="lemma"><orth cert="medium">huz-buz</orth></form>
+          <gramGrp><pos>noun</pos></gramGrp>
+          <sense><def>same as <ref>blind-buzzard</ref></def></sense>
+          <usg type="domain">colliery</usg>
+          <note type="editorial">Headword reading uncertain in the OCR; check against the printed page image before publication. Cf. <mentioned>humber</mentioned>.</note>
+        </entry>
+
+        <entry xml:id="ier-suffix">
+          <form type="lemma"><orth>-ier</orth></form>
+          <gramGrp><pos>suffix</pos></gramGrp>
+          <sense><def>a noun suffix equivalent to <mentioned>-er</mentioned>, as in <mentioned>drovier</mentioned>, <mentioned>grozier</mentioned>, <mentioned>haulier</mentioned></def></sense>
+          <cit type="example"><quote>And he seide to the tilier of the vynerd.</quote><bibl>Wycliffite version, Luke xiii.7, <date when="1388">1388</date></bibl></cit>
+          <note type="editorial">The plural <mentioned>tilieris</mentioned> occurs in Luke xx.9.</note>
+        </entry>
+
+        <entry xml:id="iftin-an-andin">
+          <form type="lemma"><orth>iftin'-an'-andin'</orth></form>
+          <gramGrp><pos>noun</pos></gramGrp>
+          <sense><def>hesitation</def></sense>
+          <usg type="geo">Shrewsbury</usg>
+          <cit type="example"><quote>I axed that 'ooman about the weshin', an' after a good bit o' iftin'-an'-andin' 'er said 'er'd come — but 'er didna seem to car' about it.</quote></cit>
+        </entry>
+
+        <entry xml:id="ild">
+          <form type="lemma"><orth>ild</orth><pron notation="glossic">ild</pron></form>
+          <gramGrp><pos>verb</pos><subc>intransitive</subc></gramGrp>
+          <sense><def>variant pronunciation of <mentioned>yield</mentioned></def></sense>
+          <usg type="geo">Pulverbatch; Wem; Ellesmere</usg>
+          <cit type="example"><quote>'Ow does the corn ild, William?' 'Well, but mighty middlin'; the ears bin lathy — theer wuz a djel o' strung winde w'en it wuz in blow, an' knocked it about.'</quote></cit>
+          <note type="editorial">Jackson compares Shakespeare's <mentioned>'ild</mentioned>: “God 'ild you”, <title>As You Like It</title>, III.iii.76.</note>
+        </entry>
+
+        <entry xml:id="ill-blended">
+          <form type="lemma"><orth>ill-blended</orth></form>
+          <gramGrp><pos>adjective</pos></gramGrp>
+          <sense><def>morose; bad-tempered</def></sense>
+          <usg type="geo">Pulverbatch; Clee Hills; Wem</usg>
+          <cit type="example"><quote>'E's a ill-blended, down-looking, hang-dog fellow as ever yo' sid'n.</quote></cit>
+        </entry>
+
+        <entry xml:id="ill-contrived">
+          <form type="lemma"><orth>ill-contrived</orth></form>
+          <gramGrp><pos>adjective</pos></gramGrp>
+          <sense><def>bad-tempered; cross-grained</def></sense>
+          <usg type="geo">Pulverbatch</usg>
+          <cit type="example"><quote>Yo' bin as contrairy an' ill-contrived as yo' knowen 'ow to be, but it 'onna be lung till May-Day, then yo' sha'n' goo somew'eer else to shewn yore temper.</quote></cit>
+          <note type="editorial">Example truncated in the supplied raw text; ending reconstructed from the public-domain OCR and to be checked against the page image.</note>
+        </entry>
+
+      </div>
+    </body>
+  </text>
+</TEI>

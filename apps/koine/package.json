@@ -1,0 +1,9 @@
+{
+  "name": "koine",
+  "private": true,
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "dev": "python3 tools/build.py && npx wrangler dev",
+    "deploy": "python3 tools/build.py && npx wrangler deploy"
+  }
+}

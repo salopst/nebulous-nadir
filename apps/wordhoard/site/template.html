@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wordhoard · Old English, Salop &amp; Linguistic Curiosities</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-row">
+        <div>
+          <p class="site-kicker">TEI P5 Reading View · <a href="https://yearl.uk">yearl.uk</a> · <a href="https://koine.yearl.uk">koine.yearl.uk</a></p>
+          <h1 class="site-title"><a href="#top">Wordhoard</a></h1>
+          <p class="site-deck">
+            Old English, lost letters, and Shropshire dialect — with Salop kept as its own section,
+            uncertain OCR flagged rather than tidied away, and popular language myths put on trial.
+          </p>
+        </div>
+        <div class="masthead-tools">
+          <button class="text-btn" id="themeToggle" type="button">Dark paper</button>
+          <a href="entries.json" target="_blank" rel="noopener">entries.json</a>
+        </div>
+      </div>
+
+      <nav class="nav" role="tablist" aria-label="Wordhoard sections">
+        <button class="nav-tab active" role="tab" aria-selected="true" data-tab="lexicon" type="button">
+          Lexicon <span class="nav-count">__TOTAL__</span>
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="myths" type="button">
+          Myth-Buster’s Bench
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="letters" type="button">
+          Lost Letters <span class="nav-count">þ ð æ ƿ ȝ</span>
+        </button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="kennings" type="button">
+          Kenning Forge
+        </button>
+      </nav>
+    </header>
+
+    <div class="folio">
+      <main>
+        <!-- PANEL 1: LEXICON -->
+        <section class="panel active" id="panel-lexicon" role="tabpanel">
+          <div class="lexicon-bar">
+            <input class="lexicon-search" id="searchInput" type="search" placeholder="Search headwords, quotes, places (starve, cockchafer, Wem, þe, Salop)…" aria-label="Search dictionary entries">
+            <div class="filter-row" role="group" aria-label="Filter entries">
+              <button class="ctrl-btn active" data-filter="all" type="button">All (__TOTAL__)</button>
+              <button class="ctrl-btn" data-filter="salop" type="button">Salop (__SALOP__)</button>
+              <button class="ctrl-btn" data-filter="old-english" type="button">Old English (__OE__)</button>
+              <button class="ctrl-btn" data-filter="bridged" type="button">Cross-linked</button>
+              <button class="ctrl-btn" data-filter="uncertain" type="button">Flagged OCR (__UNCERTAIN__)</button>
+            </div>
+          </div>
+
+          <details class="salop-plate">
+            <summary>
+              <span class="salop-plate-title">
+                <img class="salop-arms" src="assets/shropshire-arms.svg" alt="Arms of Shropshire">
+                <span><strong>Plate I:</strong> Georgina Jackson’s 1879 Shropshire Dialect Districts</span>
+              </span>
+              <span class="all-smcp" style="color:var(--fg-muted);font-size:.75rem">Unfold map</span>
+            </summary>
+            <div class="salop-plate-body">
+              <p class="entry-meta" style="margin:.6rem 0 0">
+                Layered SVG traced from Jackson’s 1879 lithograph plate (<em>Shropshire Word-Book</em>),
+                showing the eighteen dialect districts cited across the Salop entries — Pulverbatch, Corve Dale, Clee Hills, Wem, Ellesmere, Newport, and Shrewsbury.
+              </p>
+              <img src="assets/shropshire-dialect-districts.svg" alt="Georgina Jackson's 1879 Shropshire dialect districts map">
+            </div>
+          </details>
+
+          <p class="result-summary" id="resultSummary"></p>
+          <div class="entry-list" id="entriesGrid"></div>
+        </section>
+
+        <!-- PANEL 2: MYTH-BUSTER'S BENCH -->
+        <section class="panel" id="panel-myths" role="tabpanel">
+          <p class="essay-lead">
+            <span class="drop-cap">E</span>nglish is peculiar enough without our inventing tidy fables to explain it.
+            Here we put the most repeated pub-quiz claims about Old English, Norman French, and spelling up against the
+            <em>Oxford English Dictionary</em> (OED), the <em>Middle English Dictionary</em> (MED), and historical philology.
+          </p>
+
+          <!-- EXHIBIT 1: PIG / PORK -->
+          <article class="myth">
+            <div class="myth-head">
+              <h3>1. “Anglo-Saxon serfs raised <em>pigs</em>; Norman lords ate <em>pork</em>”</h3>
+              <span class="verdict">Mostly Walter Scott (1819)</span>
+            </div>
+            <p>
+              Repeated so often it has hardened into received truth: after 1066, downtrodden Saxons tended living
+              <em>pigs, cows, sheep,</em> and <em>deer</em> in the mud while French-speaking overlords dined on
+              <em>pork, beef, mutton,</em> and <em>venison</em>. The historical record is considerably untidier.
+            </p>
+
+            <figure class="don-interlude">
+              <img src="assets/visiting-don.jpg" alt="Academic in brown corduroy jacket and bow tie saying: In France, yes, of course.">
+              <div>
+                <p><strong>The Visiting Don:</strong> “<em>In France, yes, of course</em> — <em>porc</em> and <em>bœuf</em> are the live beast as well as the joint on the table. And for a good two centuries after Hastings, English used them the exact same way.”</p>
+                <p style="margin-top:.45rem;color:var(--fg-muted)"><strong>Prof. A. E. Walters:</strong> “And if anyone tells you Anglo-Saxons called it a <em>pig</em> in 1066, hand them a dictionary. Old English used <em>swīn</em>.”</p>
+              </div>
+            </figure>
+
+            <div class="myth-split">
+              <div class="myth-col">
+                <h4>Where the tidy myth came from</h4>
+                <ul>
+                  <li>Popularised by <strong>Sir Walter Scott’s <em>Ivanhoe</em> (1819)</strong>, Chapter 1, where Wamba the jester lectures Gurth the swineherd on <em>swine/pork</em> and <em>ox/beef</em>.</li>
+                  <li>A brilliant Romantic class metaphor written 750 years after Hastings — not a citation of medieval English usage.</li>
+                </ul>
+              </div>
+              <div class="myth-col evidence">
+                <h4>What the OED &amp; MED actually show</h4>
+                <ul>
+                  <li><strong>200-year timeline gap:</strong> Hastings was 1066, yet <em>pork, beef, mutton,</em> and <em>veal</em> do not enter English in force until <strong>c. 1250–1300+</strong>, during long-term Anglo-Norman bilingualism.</li>
+                  <li><strong>They meant live animals too:</strong> Middle English used <em>pork</em> and <em>beef</em> for living beasts (cf. <em>beeves</em>, <em>mutton dressed as lamb</em>), and native words (<em>swine, ox, calf</em>) for meat.</li>
+                  <li><strong><em>Pig</em> isn’t Old English:</strong> Anglo-Saxons used <a href="#entry-swin" data-entry-link="swin"><em>swīn</em></a> or <em>bār</em> (boar). <em>Pig</em> (<em>pygge</em>) surfaced in Middle English for a <em>piglet</em> before generalising to the species.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="entry-etym">
+              <strong>The grain of truth:</strong> French culinary prestige vocabulary <em>did</em> gradually sort itself into the table register over centuries while Germanic words settled in the farmyard — a slow 400-year semantic drift that solidified mainly in Early Modern English.
+            </p>
+          </article>
+
+          <!-- EXHIBIT 2: YE OLDE -->
+          <article class="myth">
+            <div class="myth-head">
+              <h3>2. “Ye Olde Tea Shoppe” was pronounced “Yee Oldee”</h3>
+              <span class="verdict verdict-busted">Busted</span>
+            </div>
+            <p>
+              Nobody in medieval or Tudor England pronounced it “yee”. The <em>y</em> in “Ye Olde” is a printer’s stand-in for the Old English runic letter
+              <strong>thorn (<a href="#entry-the-thorn" data-entry-link="the-thorn">þ</a>)</strong> — because early printing presses imported from Germany and France lacked <em>þ</em> in their metal type cases.
+              Keep <a href="#entry-the-thorn" data-entry-link="the-thorn"><strong>þe</strong></a> (“the”) strictly distinct from the actual second-person plural pronoun
+              <a href="#entry-ye-yogh" data-entry-link="ye-yogh"><strong>ȝe / ye</strong></a> (“Hear ye!”).
+            </p>
+          </article>
+
+          <!-- EXHIBIT 3: ISLAND & DEBT -->
+          <article class="myth">
+            <div class="myth-head">
+              <h3>3. Why <em>island</em> has a silent <code>s</code> (and <em>debt</em> a <code>b</code>)</h3>
+              <span class="verdict verdict-true">Absurd &amp; True</span>
+            </div>
+            <p>
+              Old English <a href="#entry-iegland" data-entry-link="iegland"><strong>īegland</strong></a> (“watery-land”) had no <code>s</code> and is unrelated to Latin <em>insula</em>.
+              In the 16th century, Latin-besotted scholars assumed it derived from <em>insula</em> (via French <em>isle</em>) and wedged a silent <code>s</code> into the spelling — the same pedantic cosplay that stuffed silent letters into <em>debt</em> (Middle English <em>dette</em>, forced toward Latin <em>debitum</em>), <em>doubt</em>, and <em>receipt</em>.
+            </p>
+          </article>
+
+          <!-- EXHIBIT 4: REBRACKETING -->
+          <article class="myth">
+            <div class="myth-head">
+              <h3>4. Wrong-cutting: how <em>a napron</em> became <em>an apron</em></h3>
+              <span class="verdict verdict-true">True · Rebracketing</span>
+            </div>
+            <p>
+              Speakers routinely misheard where the article <em>a/an</em> ended and the noun began (<strong>metanalysis</strong>):
+              <em>a napron</em> → <strong>an apron</strong> (cognate with <em>napkin</em>);
+              <em>a naddre</em> → <strong>an adder</strong>;
+              <em>a noumpere</em> → <strong>an umpire</strong>;
+              <em>a norange</em> → <strong>an orange</strong>.
+              And in reverse: <em>an ekename</em> (“an also-name”) → <strong>a nickname</strong>; <em>an ewt</em> → <strong>a newt</strong>.
+            </p>
+          </article>
+
+          <!-- EXHIBIT 5: SALOP -->
+          <article class="myth">
+            <div class="myth-head">
+              <h3>5. How <em>Scrobbesbyrig</em> turned into <em>Salop</em></h3>
+              <span class="verdict verdict-true">True · Norman Dissimilation</span>
+            </div>
+            <p>
+              Old English <a href="#entry-scrobbesbyrig" data-entry-link="scrobbesbyrig"><strong>Scrobbesbyrig</strong></a> (“fortified place in the scrub”)
+              carried an awkward <code>scr-</code> cluster and two <code>r</code> sounds. Anglo-Norman French scribes smoothed the cluster and dissimilated the first <code>r</code> into <code>l</code>,
+              yielding <em>Salopesberia</em> — later clipped to <strong>Salop</strong> — while locals kept saying the native name, which became <em>Shrewsbury</em> and <em>Shropshire</em>.
+            </p>
+          </article>
+
+          <!-- EXHIBIT 6: ANGLISH & MEG/BILL -->
+          <article class="myth">
+            <div class="myth-head">
+              <h3>6. Anglish &amp; Jackson’s Partisan Remark</h3>
+              <span class="verdict">Labelled Thought Experiment</span>
+            </div>
+            <p>
+              <strong>Anglish</strong> (“What if 1066 went differently?”) is a labelled thought experiment, not an alternate history — English was already borrowing Latin and Old Norse well before Hastings.
+              Likewise, Georgina Jackson’s partisan framing (“Why Meg rocks and Bill sucks” in editorial shorthand) is kept attributed as a partisan claim with its historical caveat intact.
+            </p>
+            <div class="anglish-box">
+              <div style="display:flex;gap:.5rem;margin-bottom:.6rem;flex-wrap:wrap">
+                <button class="ctrl-btn active" data-anglish="standard" type="button">Standard English</button>
+                <button class="ctrl-btn" data-anglish="anglish" type="button">Anglish Thought Experiment</button>
+              </div>
+              <p id="anglishText" style="margin:0;font-style:italic">
+                In December, the parliamentary committee inspected the royal fortress in Shrewsbury, debating agricultural produce, pork prices, and the provincial dialect of the county.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <!-- PANEL 3: LOST LETTERS -->
+        <section class="panel" id="panel-letters" role="tabpanel">
+          <div class="letters-row">
+            <button class="letter-btn active" data-letter="thorn" type="button">
+              <span class="letter-glyph">þ</span>
+              <span class="letter-lbl">Thorn</span>
+            </button>
+            <button class="letter-btn" data-letter="eth" type="button">
+              <span class="letter-glyph">ð</span>
+              <span class="letter-lbl">Eth</span>
+            </button>
+            <button class="letter-btn" data-letter="ash" type="button">
+              <span class="letter-glyph">æ</span>
+              <span class="letter-lbl">Ash</span>
+            </button>
+            <button class="letter-btn" data-letter="wynn" type="button">
+              <span class="letter-glyph">ƿ</span>
+              <span class="letter-lbl">Wynn</span>
+            </button>
+            <button class="letter-btn" data-letter="yogh" type="button">
+              <span class="letter-glyph">ȝ</span>
+              <span class="letter-lbl">Yogh</span>
+            </button>
+          </div>
+
+          <div class="specimen-box" id="letterDetail"></div>
+
+          <div>
+            <h3 style="margin:0 0 .25rem;font-size:1.25rem">Transliterator</h3>
+            <p class="entry-meta" style="margin:0 0 .5rem">Type any sentence to set it in Old English letters — or in 1500s Continental Printer Mode.</p>
+            <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+              <button class="ctrl-btn active" data-tmode="historical" type="button">Anglo-Saxon Letters (þ ð æ ƿ ȝ)</button>
+              <button class="ctrl-btn" data-tmode="printer" type="button">1500s Continental Printer Mode</button>
+            </div>
+            <textarea class="translit-area" id="translitInput" aria-label="Text to transliterate">The weather in Shropshire was thought rough, though the neighbours walked through the leasow with a feather.</textarea>
+            <div class="translit-out" id="translitOutput"></div>
+          </div>
+        </section>
+
+        <!-- PANEL 4: KENNING FORGE -->
+        <section class="panel" id="panel-kennings" role="tabpanel">
+          <h2 style="margin:0 0 .35rem;font-size:1.5rem;font-weight:700">The Kenning Forge</h2>
+          <p style="margin:0;color:var(--fg-muted)">
+            Old English verse preferred a two-part riddle-compound to a plain noun: <em>bān-hūs</em> (“bone-house” = body),
+            <em>hwæl-weg</em> (“whale-road” = sea), <em>word-hord</em> (“word-hoard” = vocabulary). Combine roots below; genuinely attested compounds are marked.
+          </p>
+          <div class="kenning-row">
+            <select id="kenningA" aria-label="First kenning root"></select>
+            <span>+</span>
+            <select id="kenningB" aria-label="Second kenning root"></select>
+            <button class="ctrl-btn" id="randomKenning" type="button">Random compound</button>
+          </div>
+          <div class="kenning-out">
+            <p class="kenning-word" id="kenningWord"></p>
+            <p style="margin:0;color:var(--fg-muted)" id="kenningGloss"></p>
+          </div>
+        </section>
+      </main>
+
+      <!-- STICKY EDITORIAL MARGIN: PROF. MANDY WALTERS & THE VISITING DON -->
+      <aside class="margin-guide" aria-label="Editorial guide">
+        <figure class="guide-portrait-wrap">
+          <img class="guide-portrait" id="guidePortrait" src="assets/mandy-walters.jpg" alt="Professor Amanda Walters">
+          <figcaption class="guide-caption" id="guideCaption">
+            <strong>Prof. A. E. Walters (Mandy)</strong>
+            English Literature, Cardiff · Librarian-in-Charge, Hobsmarsh · Author of <em>First Eve</em> (CUP, 2002)
+          </figcaption>
+        </figure>
+
+        <div>
+          <p class="guide-note-label" id="guideLabel">Marginalia</p>
+          <p class="guide-speech" id="guideSpeech">
+            Do sit down. Everything on this page comes out of the TEI P5 XML — no silent tidying of Jackson’s 1879 OCR, and no lazy pub-quiz etymologies. Click any word for a note in the margin, or try the Myth-Buster’s Bench if you still believe Sir Walter Scott on <em>pork</em>.
+          </p>
+          <div class="guide-actions">
+            <button class="ctrl-btn" id="guideNext" type="button">Another note</button>
+            <button class="ctrl-btn" id="guideQuiz" type="button">Quick quiz</button>
+          </div>
+
+          <div class="guide-switch">
+            <img class="guide-switch-thumb active" id="pickMandy" src="assets/mandy-walters.jpg" alt="Switch guide to Prof. Mandy Walters" title="Prof. A. E. Walters (Mandy)">
+            <img class="guide-switch-thumb" id="pickDon" src="assets/visiting-don.jpg" alt="Switch guide to the Visiting Don" title="The Visiting Don">
+            <span class="guide-switch-label" id="guideSwitchLabel">Click portrait to switch between <strong>Mandy</strong> &amp; the <strong>Visiting Don</strong></span>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="colophon">
+      <span>Source of truth: TEI P5 XML in <code>data/tei/</code> (built with dependency-free Python 3). Destined for <code>wordhoard.yearl.uk</code>.</span>
+      <span>Salop source: Georgina F. Jackson, <em>Shropshire Word-Book</em> (1879). Uncertain OCR readings flagged for page-image check.</span>
+    </footer>
+  </div>
+
+  <script>window.WORDHOARD_ENTRIES = __ENTRIES_JSON__;</script>
+  <script src="app.js"></script>
+</body>
+</html>
