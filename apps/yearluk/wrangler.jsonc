@@ -5,7 +5,7 @@
   // plain static files in dist/, so any static host works; this file is not
   // needed otherwise.
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "yearluk",
+  "name": "nebulous-nadir",
   "compatibility_date": "2026-10-01",
   "assets": {
     "directory": "./dist",
