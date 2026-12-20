@@ -14,6 +14,12 @@ const overrides = [
     match: /astro-sage\/src\/components\/Card\.astro$/,
     to: fileURLToPath(new URL("../src/overrides/Card.astro", import.meta.url)),
   },
+  {
+    match: /astro-sage\/src\/routes\/index\.astro$/,
+    to: fileURLToPath(
+      new URL("../src/overrides/Index.astro", import.meta.url)
+    ),
+  },
 ];
 
 export default function sageOverrides(): Plugin {
