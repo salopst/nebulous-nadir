@@ -5,6 +5,8 @@ import shutil
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from compile_odd import compile_odd
+
 NS = {"tei": "http://www.tei-c.org/ns/1.0"}
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 root = Path(__file__).resolve().parent.parent
@@ -12,13 +14,18 @@ dist = root / "dist"
 site = root / "site"
 dist.mkdir(exist_ok=True)
 
+# Compile TEI ODD -> dist/odd-schema.json, dist/odd-pm.json, dist/encoding-guide.html
+compile_odd(root)
+
 
 def text(el):
     return " ".join("".join(el.itertext()).split()) if el is not None else ""
 
 
 entries = []
-for f in sorted((root / "data" / "tei").rglob("*.xml")):
+for f in sorted(
+    p for p in (root / "data" / "tei").rglob("*.xml") if not p.name.endswith(".odd.xml")
+):
     section = f.parent.name
     for entry in ET.parse(f).getroot().findall(".//tei:entry", NS):
         lemma_form = entry.find("./tei:form[@type='lemma']", NS)

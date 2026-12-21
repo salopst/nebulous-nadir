@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wordhoard TEI P5 ODD — Schema, Processing Model &amp; Encoding Guide</title>
+        <author>Wordhoard Editors</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Single-source TEI ODD following the define → generate → render static-build pattern (Code4Lib Journal, Issue 62, 2026). Compiles into validation rules, Processing Model rendering artefacts, and the human-readable Encoding Guide.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Born-digital specification for the Wordhoard dictionary (Old English &amp; Salop / Jackson 1879).</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <schemaSpec ident="wordhoard" start="TEI">
+        <desc>The Wordhoard TEI P5 dictionary customisation. Covers Old English entries, Shropshire Word-Book (1879) dialect entries, certainty-flagged OCR readings, and cross-references.</desc>
+
+        <elementSpec ident="entry" mode="change">
+          <desc>A single dictionary entry. Must carry a unique xml:id; uncertain OCR headwords or ghost-words carry @cert rather than being silently normalised.</desc>
+          <attList>
+            <attDef ident="xml:id" usage="req"/>
+            <attDef ident="cert" usage="opt">
+              <valList type="closed">
+                <valItem ident="high"/>
+                <valItem ident="medium"/>
+                <valItem ident="low"/>
+              </valList>
+            </attDef>
+          </attList>
+          <model behaviour="block">
+            <outputRendition>article.entry</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="form" mode="change">
+          <desc>Groups a headword lemma, variant spelling, or locality-specific pronunciation.</desc>
+          <attList>
+            <attDef ident="type" usage="req">
+              <valList type="closed">
+                <valItem ident="lemma"/>
+                <valItem ident="variant"/>
+                <valItem ident="pronunciation"/>
+              </valList>
+            </attDef>
+          </attList>
+          <model predicate="@type='lemma'" behaviour="heading">
+            <outputRendition>h3.headword</outputRendition>
+          </model>
+          <model predicate="@type='variant'" behaviour="inline">
+            <outputRendition>span.variants</outputRendition>
+          </model>
+          <model predicate="@type='pronunciation'" behaviour="inline">
+            <outputRendition>span.pron</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="orth" mode="change">
+          <desc>Orthographic headword or variant form. Uncertain OCR readings carry @cert="medium" or "low".</desc>
+          <attList>
+            <attDef ident="cert" usage="opt">
+              <valList type="closed">
+                <valItem ident="high"/>
+                <valItem ident="medium"/>
+                <valItem ident="low"/>
+              </valList>
+            </attDef>
+          </attList>
+          <model behaviour="inline">
+            <outputRendition>strong.orth</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="pron" mode="change">
+          <desc>Pronunciation transcription — IPA for Old English entries, or Georgina Jackson’s glossic notation for Salop entries.</desc>
+          <attList>
+            <attDef ident="notation" usage="opt">
+              <valList type="closed">
+                <valItem ident="ipa"/>
+                <valItem ident="glossic"/>
+              </valList>
+            </attDef>
+            <attDef ident="cert" usage="opt">
+              <valList type="closed">
+                <valItem ident="high"/>
+                <valItem ident="medium"/>
+                <valItem ident="low"/>
+              </valList>
+            </attDef>
+          </attList>
+          <model behaviour="inline">
+            <outputRendition>span.entry-meta</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="gramGrp" mode="change">
+          <desc>Grammatical metadata container holding part of speech (&lt;pos&gt;) and optional subcategory (&lt;subc&gt;).</desc>
+          <model behaviour="inline">
+            <outputRendition>span.entry-meta</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="pos" mode="change">
+          <desc>Part of speech (noun, verb, adjective, adverb, pronoun, determiner, suffix, proper noun).</desc>
+          <model behaviour="inline">
+            <outputRendition>span.pos</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="subc" mode="change">
+          <desc>Grammatical subcategory (transitive, intransitive, strong class III, kenning, ghost-word, etc.).</desc>
+          <model behaviour="inline">
+            <outputRendition>span.subc</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="sense" mode="change">
+          <desc>Sense division wrapping the primary definition (&lt;def&gt;).</desc>
+          <model behaviour="block">
+            <outputRendition>div.sense</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="def" mode="change">
+          <desc>Lexical definition prose; may contain inline &lt;mentioned&gt;, &lt;title&gt;, and &lt;ref&gt; elements.</desc>
+          <model behaviour="block">
+            <outputRendition>p.entry-def</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="usg" mode="change">
+          <desc>Usage label: Shropshire locality (@type="geo"), domain (@type="domain", e.g. colliery), or currency (@type="time", e.g. obsolete).</desc>
+          <attList>
+            <attDef ident="type" usage="req">
+              <valList type="closed">
+                <valItem ident="geo"/>
+                <valItem ident="domain"/>
+                <valItem ident="time"/>
+              </valList>
+            </attDef>
+          </attList>
+          <model behaviour="inline">
+            <outputRendition>span.usg</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="cit" mode="change">
+          <desc>Attested quotation block containing &lt;quote&gt; and optional &lt;bibl&gt; attribution.</desc>
+          <attList>
+            <attDef ident="type" usage="opt">
+              <valList type="closed">
+                <valItem ident="example"/>
+              </valList>
+            </attDef>
+          </attList>
+          <model behaviour="cit">
+            <outputRendition>blockquote.entry-quote</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="quote" mode="change">
+          <desc>Verbatim dialect or literary quotation text.</desc>
+          <model behaviour="inline">
+            <outputRendition>span.quote</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="bibl" mode="change">
+          <desc>Source citation for a quotation (speaker, date, work, or line reference).</desc>
+          <model behaviour="inline">
+            <outputRendition>cite</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="etym" mode="change">
+          <desc>Etymological discussion and historical links across Old English, Middle English, Welsh, and Norman French.</desc>
+          <model behaviour="block">
+            <outputRendition>p.entry-etym</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="note" mode="change">
+          <desc>Editorial or OCR verification note — explicitly flags noisy OCR readings and page-image checks.</desc>
+          <attList>
+            <attDef ident="type" usage="opt">
+              <valList type="closed">
+                <valItem ident="editorial"/>
+              </valList>
+            </attDef>
+          </attList>
+          <model behaviour="note">
+            <outputRendition>p.entry-note</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="ref" mode="change">
+          <desc>Internal cross-reference to another entry’s xml:id (via @target="#id"), rendered as an interactive jump link.</desc>
+          <attList>
+            <attDef ident="target" usage="opt"/>
+          </attList>
+          <model behaviour="link">
+            <outputRendition>button.ref-link</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="mentioned" mode="change">
+          <desc>A cited word or form mentioned as a linguistic object inside prose (rendered italic).</desc>
+          <model behaviour="inline">
+            <outputRendition>em.mentioned</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="title" mode="change">
+          <desc>Title of a literary work or dictionary (rendered italic).</desc>
+          <model behaviour="inline">
+            <outputRendition>cite.work-title</outputRendition>
+          </model>
+        </elementSpec>
+
+        <elementSpec ident="date" mode="change">
+          <desc>Historical date within a quotation attribution, normalised with @when.</desc>
+          <attList>
+            <attDef ident="when" usage="opt"/>
+          </attList>
+          <model behaviour="inline">
+            <outputRendition>time</outputRendition>
+          </model>
+        </elementSpec>
+
+      </schemaSpec>
+    </body>
+  </text>
+</TEI>
