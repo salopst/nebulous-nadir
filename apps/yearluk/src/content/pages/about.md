@@ -1,42 +1,36 @@
 ---
-title: "About this site."
+title: "About this site"
 author: "salopst"
 pubDatetime: 2026-11-23T13:19:22Z
-modDatetime: 2026-11-23T13:21:07Z
-description: "How this site works.."
+modDatetime: 2026-12-21T15:20:00Z
+description: "What yearl.uk is, what lives alongside it, and how the whole contraption is bolted together."
 ---
 
-## What?
+## What is this?
 
-The current incarnation of whatever dross this is is implemented in Astro and astro-sage. A few midifications, but nothing worth pushing upstream
+`yearl.uk` is a personal notebook, essay archive, and philological workbench. It began as a rescue mission for old notes scattered across Tumblr (I think), Blogger, and WordPress after a hosting snafu — with the same provider to whom I had foolishly entrusted my Nextcloud — finally forced a move to plain text.
 
-There are many websites like it, but this one is mine. At one point it was hosted on Tumbler (I think), then Blogger, and more recently Wordpress, but a snafu with the hosting provider– to whom I had foolishly entrusted my Nextclouds– led me to think about an alternative. Why, I don’t rightly know since there’s nothing much here anyway.
-      
-And what is here is mostly odd and old notes of various things that may not all render consistently given their history.
+What started as *"I'll probably not add to it"* quietly got out of hand. Alongside the essays, tooling notes, and the occasional Senior Common Room dispatch from Hobsmarsh and St Andrew's Street, the same monorepo now houses two sister editions that share its typography, palette, and stubborn preference for plain-text sources:
 
-The workflow, such that it is, is stuff is written locally, most likely in the one true
-~~operating system editor, Emacs, in orgmode. This is then converted using sorcery to markdown which is rendered by Astro and astro-sage. 
+- **[Wordhoard](https://wordhoard.yearl.uk)** — a TEI P5 lexicon and reading view of Old English and Georgina F. Jackson's 1879 *Shropshire Word-Book*, governed by a single ODD specification that emits its own validator, presentation model, and [Encoding Guide](https://wordhoard.yearl.uk/encoding-guide.html), plus Common Room Tales for the oddities that deserve more than a glossary line.
+- **[Koinē](https://koine.yearl.uk)** — a Koinē Greek Word of the Day (`kword`) and 1,000-card Mounce vocabulary workbench, with a small Greek Myth-Buster for the chestnuts that refuse to die.
+
+Older posts imported from earlier incarnations may still show the occasional scar of migration. Consider it patina.
 
 ## Why?
-Someone recently remarked on my email address being unusual; own domain and all that. Nothing *that* odd about it. It provides a convenient abstraction from whatever mail servers handle the heavy liftingunderneath. If the mail provider **X** goes AWOL, I'll just point the MX records to provider **Y**.
-      
-Rambling! Anyway, said person asked if I had "a website". I said "dunno, maybe". And we looked together. Oh what a sorry state. So this is it reborn, sort of.
 
- I'll probably not add to it. It was, after all, just a sort of collection of random notes and things, it has it's origins in the long, long ago.
+Someone recently remarked on my email address being unusual — own domain and all that. Nothing *that* odd about it: it provides a convenient abstraction from whatever mail servers handle the heavy lifting underneath. If mail provider **X** goes AWOL, I point the MX records at provider **Y** and carry on with my afternoon.
 
-Still, as embarassing as it may be, I thought it would be fun to see what the kids with skibbidy rizz are using these days for their "blogs". Short answer is, they aint. **Blog**! Sounds like someone just sneezed.
-      
-🐽 "Gesundheit!"
+Said person then asked if I had "a website". I said "dunno, maybe", and we looked together. What a sorry state. So this is it, reborn, and rather more awake than originally planned.
 
-- DNSe🐍es are hissed by Cloudflare.
-- Emails are under Swiss chocolate mountains @ Protonmail.
-- Hosted by Cloudflare
-- Analytics ~~by Goatcounter~~ don't exist.
+I also wanted to see what people are using these days for their "blogs". Short answer: they aren't. **Blog**! Still sounds like someone sneezed. *Gesundheit.*
 
----
+## Workflow & infrastructure
 
-## Colophon
+Everything here favours plain-text formats (Markdown, Org-mode, TEI P5 XML, JSON) and small, inspectable build steps over heavy databases or cloud lock-in:
 
-Built with [Astro](https://astro.build) and a locally maintained copy of
-the AstroSage theme. Source is on
-[GitHub](https://github.com/salopst/nebulous-nadir).
+- **Writing:** drafted locally, most often in the one true ~~operating system~~ editor, Emacs (Org-mode), or plain Markdown and TEI XML.
+- **Site & sister apps:** built with [Astro](https://astro.build) and a locally maintained copy of `astro-sage` (`paperSage` palette, self-hosted EB Garamond, Alegreya Sans, Cinzel, SBL Greek, and SBL Hebrew), with static Python/HTML builds for Wordhoard and Koinē.
+- **DNS & hosting:** Cloudflare DNS and Cloudflare Workers, deployed from [GitHub](https://github.com/salopst/nebulous-nadir).
+- **Email:** tucked safely under Swiss chocolate mountains at Protonmail.
+- **Analytics:** ~~GoatCounter~~ none at all. If you're reading this, welcome; I have no wish to follow you around the room.
