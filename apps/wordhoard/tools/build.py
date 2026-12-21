@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from compile_odd import compile_odd
+from render_odd import compile_cards
 
 NS = {"tei": "http://www.tei-c.org/ns/1.0"}
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
@@ -20,6 +21,15 @@ compile_odd(root)
 
 def text(el):
     return " ".join("".join(el.itertext()).split()) if el is not None else ""
+
+
+def examples_for(parent):
+    examples = []
+    for cit in parent.findall("./tei:cit[@type='example']", NS):
+        quote = text(cit.find("./tei:quote", NS))
+        if quote:
+            examples.append({"quote": quote, "bibl": text(cit.find("./tei:bibl", NS))})
+    return examples
 
 
 entries = []
@@ -49,7 +59,7 @@ for f in sorted(
             p_text = text(pf.find("./tei:pron", NS))
             p_geo = text(pf.find("./tei:usg[@type='geo']", NS))
             if p_text:
-                pronunciations.append({"text": p_text, "geo": p_geo})
+                pronunciations.append({"text": p_text, "geo": p_geo, "separateForm": True})
 
         gram_parts = [
             text(entry.find(".//tei:pos", NS)),
@@ -73,12 +83,14 @@ for f in sorted(
             if text(u)
         ]
 
-        examples = []
-        for cit in entry.findall(".//tei:cit[@type='example']", NS):
-            q = text(cit.find("./tei:quote", NS))
-            b = text(cit.find("./tei:bibl", NS))
-            if q:
-                examples.append({"quote": q, "bibl": b})
+        senses = [
+            {
+                "definition": text(sense.find("./tei:def", NS)),
+                "places": [text(u) for u in sense.findall("./tei:usg[@type='geo']", NS)],
+                "examples": examples_for(sense),
+            }
+            for sense in entry.findall("./tei:sense", NS)
+        ]
 
         refs = []
         for ref in entry.findall(".//tei:ref", NS):
@@ -99,11 +111,13 @@ for f in sorted(
             "pronunciation": pronunciations[0]["text"] if pronunciations else "",
             "pronunciations": pronunciations,
             "pos": pos,
-            "definition": text(entry.find(".//tei:def", NS)),
+            "grammar": {"pos": gram_parts[0], "subc": gram_parts[1]},
+            "definition": " ".join(s["definition"] for s in senses),
+            "senses": senses,
             "places": places,
             "domains": domains,
             "time": time_tags,
-            "examples": examples,
+            "examples": examples_for(entry),
             "etymology": text(entry.find(".//tei:etym", NS)),
             "notes": [text(n) for n in entry.findall(".//tei:note", NS) if text(n)],
             "cert": cert,
@@ -125,8 +139,10 @@ tales = json.loads(tales_path.read_text(encoding="utf-8")) if tales_path.is_file
 )
 
 # Copy static assets
-for static_file in ("styles.css", "app.js"):
-    shutil.copy2(site / static_file, dist / static_file)
+shutil.copy2(site / "styles.css", dist / "styles.css")
+models = json.loads((dist / "odd-pm.json").read_text(encoding="utf-8"))
+app = compile_cards((site / "app.js").read_text(encoding="utf-8"), models)
+(dist / "app.js").write_text(app, encoding="utf-8")
 
 assets_src = site / "assets"
 if assets_src.exists():

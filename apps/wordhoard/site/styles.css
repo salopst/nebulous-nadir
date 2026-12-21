@@ -600,6 +600,16 @@ html[data-theme="dark"] .icon-sun { display: block; }
   margin: 0.15rem 0 0.5rem;
 }
 
+.sense + .sense {
+  margin-top: 1rem;
+}
+
+.sense .usg {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--sage);
+}
+
 .entry-def {
   margin: 0 0 0.55rem;
 }

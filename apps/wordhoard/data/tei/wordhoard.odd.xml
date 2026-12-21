@@ -118,7 +118,7 @@
         </elementSpec>
 
         <elementSpec ident="sense" mode="change">
-          <desc>Sense division wrapping the primary definition (&lt;def&gt;).</desc>
+          <desc>One meaning per sense. Group its definition, locality and examples together. Entry-level usage applies to the whole word.</desc>
           <model behaviour="block">
             <outputRendition>div.sense</outputRendition>
           </model>

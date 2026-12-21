@@ -116,7 +116,7 @@
           <gramGrp><pos>noun</pos><subc>ghost-word</subc></gramGrp>
           <sense><def>spurious dictionary entry for "density" (Physics &amp; Chemistry), printed on p. 771 of <title>Webster's New International Dictionary</title> (2nd ed., 1934) from a misread abbreviation slip</def></sense>
           <etym>Not a word at all. Chemistry editor Austin M. Patterson filed a slip on 31 July 1931 reading <mentioned>D or d, cont./density</mentioned>; spaced-out headword typing turned it into <mentioned>D o r d</mentioned>. Editor Philip Gove spotted the missing etymology in 1939, though printing plates kept it alive until 1947. The term <mentioned>ghost-word</mentioned> was coined in 1886 by Walter W. Skeat — dedicatee of Jackson's <title>Shropshire Word-Book</title>!</etym>
-          <note type="editorial">Flagged cert="low" as a bona fide lexicographical ghost-word — a cautionary tale for why raw OCR slips like <ref target="#nesh">nesh</ref> ("NE8H") and <ref target="#humber">humber</ref> ("EUMBER") stay flagged here.</note>
+          <note type="editorial">Flagged cert="low" as a bona fide lexicographical ghost-word — compare the corrected OCR reading <ref target="#nesh">nesh</ref> ("NE8H") and the still uncertain <ref target="#humber">humber</ref> ("EUMBER").</note>
         </entry>
 
         <entry xml:id="gyrle">

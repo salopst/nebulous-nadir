@@ -1,7 +1,9 @@
 {
   "name": "wordhoard",
   "private": true,
+  "type": "module",
   "scripts": {
+    "test": "node --test tests/reader.test.cjs",
     "validate": "python3 tools/validate_tei.py",
     "build": "python3 tools/build.py",
     "dev": "python3 tools/build.py && npx wrangler dev",

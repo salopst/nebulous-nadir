@@ -172,6 +172,15 @@
     return true;
   }
 
+  // tools/build.py resolves odd-* tags from the compiled Processing Model.
+  function renderExamples(examples) {
+    return examples.map((ex) =>
+      `<odd-cit><odd-quote>“${esc(ex.quote)}”</odd-quote>${
+        ex.bibl ? `<odd-bibl>— ${esc(ex.bibl)}</odd-bibl>` : ""
+      }</odd-cit>`
+    ).join("");
+  }
+
   function renderEntries() {
     const q = (searchInput?.value || "").trim().toLowerCase();
     const filtered = ENTRIES.filter((e) => {
@@ -234,37 +243,43 @@
       .map((e) => {
         const isSalop = e.section === "salop";
         const variants = (e.variants || []).length
-          ? `<span class="variants">also ${e.variants.map(esc).join(", ")}</span>`
+          ? `<odd-form-variant>also ${e.variants.map(esc).join(", ")}</odd-form-variant>`
           : "";
         const prons = (e.pronunciations || [])
-          .map((p) => (p.geo ? `[${esc(p.text)}] (${esc(p.geo)})` : `[${esc(p.text)}]`))
+          .map((p) => {
+            const label = p.geo ? ` (<odd-usg>${esc(p.geo)}</odd-usg>)` : "";
+            const pron = `<odd-pron>[${esc(p.text)}]</odd-pron>${label}`;
+            return p.separateForm ? `<odd-form-pronunciation>${pron}</odd-form-pronunciation>` : pron;
+          })
           .join(" · ");
+        const grammar = [
+          e.grammar.pos && `<odd-pos>${esc(e.grammar.pos)}</odd-pos>`,
+          e.grammar.subc && `<odd-subc>${esc(e.grammar.subc)}</odd-subc>`,
+        ].filter(Boolean).join(" · ");
         const metaParts = [
           prons,
-          e.pos,
-          ...(e.places || []),
-          ...(e.domains || []),
-          ...(e.time || []),
+          grammar && `<odd-gramGrp>${grammar}</odd-gramGrp>`,
+          ...[...e.places, ...e.domains, ...e.time].map((u) => `<odd-usg>${esc(u)}</odd-usg>`),
         ].filter(Boolean);
 
-        const quotes = (e.examples || [])
-          .map(
-            (ex) =>
-              `<blockquote class="entry-quote">“${esc(ex.quote)}”${
-                ex.bibl ? `<cite>— ${esc(ex.bibl)}</cite>` : ""
-              }</blockquote>`
-          )
-          .join("");
+        const senses = e.senses.map((sense, i) => {
+          const number = e.senses.length > 1 ? `<strong>${i + 1}.</strong> ` : "";
+          const places = sense.places.map((place) => `<odd-usg>${esc(place)}</odd-usg>`).join(", ");
+          return `<odd-sense>
+            <odd-def>${number}${esc(sense.definition)}${places ? " " + places : ""}</odd-def>
+            ${renderExamples(sense.examples)}
+          </odd-sense>`;
+        }).join("");
 
         const notes = (e.notes || [])
-          .map((n) => `<p class="entry-note"><strong>Editorial note:</strong> ${esc(n)}</p>`)
+          .map((n) => `<odd-note><strong>Editorial note:</strong> ${esc(n)}</odd-note>`)
           .join("");
 
         const refBtns = (e.refs || [])
           .map((rid) => {
             const target = byId[rid];
             if (target) {
-              return `<button class="ref-link" data-jump="${esc(rid)}">cf. ${esc(target.headword)}</button>`;
+              return `<odd-ref data-jump="${esc(rid)}">cf. ${esc(target.headword)}</odd-ref>`;
             }
             return `<span style="color:var(--fg-faint)">cf. #${esc(rid)}</span>`;
           })
@@ -276,24 +291,24 @@
           : "";
 
         return `
-        <article class="entry" id="entry-${esc(e.id)}" data-id="${esc(e.id)}">
+        <odd-entry id="entry-${esc(e.id)}" data-id="${esc(e.id)}">
           <div class="entry-top">
-            <h3 class="headword">${esc(e.headword)}${variants}</h3>
+            <odd-form-lemma><odd-orth>${esc(e.headword)}</odd-orth>${variants}</odd-form-lemma>
             <span class="entry-tags">
               <span class="tag-section">${isSalop ? "Salop · 1879" : "Old English"}</span>
               ${e.cert ? `<span class="tag-ocr">OCR: ${esc(e.cert)}</span>` : ""}
             </span>
           </div>
           ${metaParts.length ? `<p class="entry-meta">${metaParts.join(" · ")}</p>` : ""}
-          <p class="entry-def">${esc(e.definition)}</p>
-          ${quotes}
-          ${e.etymology ? `<p class="entry-etym"><strong>Etymology:</strong> ${esc(e.etymology)}</p>` : ""}
+          ${senses}
+          ${renderExamples(e.examples)}
+          ${e.etymology ? `<odd-etym><strong>Etymology:</strong> ${esc(e.etymology)}</odd-etym>` : ""}
           ${notes}
           <div class="entry-foot">
             <div class="ref-row">${refBtns || `<span style="color:var(--fg-faint)">#${esc(e.id)}</span>`}</div>
             <div class="ref-row">${etLink}<button class="text-btn" data-ask="${esc(e.id)}" type="button">Margin note</button></div>
           </div>
-        </article>`;
+        </odd-entry>`;
       })
       .join("");
   }
@@ -666,7 +681,7 @@
   const ENTRY_NOTES = {
     clem: "‘Clemmed an’ starvin’’ is not tautology in Shropshire: clem is hunger (OE clæmman, to pinch), while starve kept the cold half of OE steorfan (‘to die’).",
     steorfan: "Old English steorfan meant simply ‘to die’ — like German sterben. London narrowed it to hunger; Shropshire narrowed it to cold.",
-    nesh: "Direct from Old English hnesce. Notice the raw OCR on p. 399 rendered it ‘NE8H’ — flagged honestly until checked against the printed page.",
+    nesh: "Turn the page in Jackson. The lads by the fire are still examples of the first sense. The second, from Wem, is a judgement on someone’s willingness to work.",
     leasow: "In 1874, Corve Dale elders were already scolding younger speakers for saying ‘corn-leasow’. Every generation imagines the language is collapsing on its watch.",
     "huz-buz": "Uncertain OCR headword, corroborated by Jackson’s ‘humber’ entry as a cockchafer — still flagged until we inspect the page image.",
     "hussy-huswife": "From mistress of the household (hūswīf) to ‘hussy’ — and in Shropshire, a rolled-up cloth sewing kit. Men have always been nervous around women who run a house.",

@@ -155,7 +155,7 @@ def compile_odd(root: Path | None = None) -> dict:
       <p class="entry-meta">
         Pattern: <strong>define → generate → render</strong> (<em>The Code4Lib Journal</em>, Issue 62, 2026).
         Every rule below is compiled mechanically from <code>wordhoard.odd.xml</code> into
-        <code>validate_tei.py</code>’s schema checks, <code>odd-pm.json</code>’s Processing Model rules, and this guide — so schema, renderer, and documentation cannot drift apart.
+        <code>validate_tei.py</code>’s schema checks, <code>odd-pm.json</code>’s Processing Model rules, and this guide. The reader uses these rules for card elements marked in the template. Nested inline text is flattened during extraction.
       </p>
 
       <table class="odd-table">

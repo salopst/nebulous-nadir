@@ -36,14 +36,31 @@
           <note type="editorial">Raw OCR reads "hanger" for "hunger" and "66m an" for "'ooman"; check against the printed page image for exact punctuation.</note>
         </entry>
 
-        <entry xml:id="nesh" cert="medium">
-          <form type="lemma"><orth cert="medium">nesh</orth><pron notation="glossic">nesh</pron></form>
+        <entry xml:id="nesh">
+          <form type="lemma"><orth>nesh</orth><pron notation="glossic">nesh·</pron></form>
           <gramGrp><pos>adjective</pos></gramGrp>
-          <sense><def>delicate; tender; easily affected by cold: said of the health or physical constitution</def></sense>
-          <usg type="geo">Common (county-wide)</usg>
-          <cit type="example"><quote>It wunna likely as a poor little nesh child like 'er could do; it 'ood tak' a strung girld i' that place.</quote></cit>
-          <etym>Direct survival of Old English <ref target="#hnesce">hnesce</ref> (soft, tender, delicate). Standard English lost the word outside dialect, while Shropshire and the Midlands kept it alive.</etym>
-          <note type="editorial">OCR renders the headword as "NE8H" and "that place" as "toat plaoe" on p. 399; verify against the printed page image.</note>
+          <sense>
+            <def>delicate; tender: said of the health or physical constitution.</def>
+            <usg type="geo">Common (county-wide)</usg>
+            <cit type="example">
+              <quote>It wunna likely as a poor little nesh child like ’er could do; it ŏŏd tak’ a strung girld i’ that place.</quote>
+              <bibl>Jackson, p. 298</bibl>
+            </cit>
+            <cit type="example">
+              <quote>Yo’ lads be off out o’ doors, an’ nod rook round the fire—yo’n be as nesh as a noud ŏŏman.</quote>
+              <bibl>Jackson, p. 299</bibl>
+            </cit>
+          </sense>
+          <sense>
+            <def>poor-spirited; lacking energy.</def>
+            <usg type="geo">Wem</usg>
+            <cit type="example">
+              <quote>’Er’s a nesh piece, ’er dunna do above ’afe a day’s work, an’ ’er’s no use at all under a cow [milking a cow].</quote>
+              <bibl>Jackson, p. 299</bibl>
+            </cit>
+          </sense>
+          <etym>Jackson cites A.S. <mentioned>hnesc</mentioned>. Compare Old English <ref target="#hnesce">hnesce</ref> (soft, tender, delicate).</etym>
+          <note type="editorial">Checked against Jackson, pp. 298–299 (PDF scans 413–414). The earlier OCR misread NESH as NE8H and “that place” as “toat plaoe”.</note>
         </entry>
 
         <entry xml:id="leasow" cert="medium">
