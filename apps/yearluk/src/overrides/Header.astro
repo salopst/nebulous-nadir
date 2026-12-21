@@ -60,7 +60,10 @@ const links: Array<{ path?: string; href?: string; label: string }> = [
             <li>
               <a
                 href={l.href ?? getRelativeLocaleUrl(locale, l.path!.slice(1))}
-                class:list={["nav-link", { "active-nav": l.path ? isActive(l.path) : false }]}
+                class:list={[
+                  "nav-link",
+                  { "active-nav": l.path ? isActive(l.path) : false },
+                ]}
                 aria-current={l.path && isActive(l.path) ? "page" : undefined}
               >
                 {l.label}
@@ -104,8 +107,12 @@ const links: Array<{ path?: string; href?: string; label: string }> = [
             {links.map(l => (
               <li>
                 <a
-                  href={l.href ?? getRelativeLocaleUrl(locale, l.path!.slice(1))}
-                  class:list={{ "active-nav": l.path ? isActive(l.path) : false }}
+                  href={
+                    l.href ?? getRelativeLocaleUrl(locale, l.path!.slice(1))
+                  }
+                  class:list={{
+                    "active-nav": l.path ? isActive(l.path) : false,
+                  }}
                   aria-current={l.path && isActive(l.path) ? "page" : undefined}
                 >
                   {l.label}
@@ -125,17 +132,24 @@ const links: Array<{ path?: string; href?: string; label: string }> = [
 
 <script>
   function wireMobileMenu() {
-    const menus = document.querySelectorAll<HTMLDetailsElement>("details.mobile-menu");
+    const menus = document.querySelectorAll<HTMLDetailsElement>(
+      "details.mobile-menu"
+    );
     menus.forEach(menu => {
       if (menu.dataset.wired) return;
       menu.dataset.wired = "1";
       let leaveTimer: ReturnType<typeof setTimeout> | null = null;
       menu.addEventListener("mouseleave", () => {
         if (!menu.open) return;
-        leaveTimer = setTimeout(() => { menu.open = false; }, 220);
+        leaveTimer = setTimeout(() => {
+          menu.open = false;
+        }, 220);
       });
       menu.addEventListener("mouseenter", () => {
-        if (leaveTimer) { clearTimeout(leaveTimer); leaveTimer = null; }
+        if (leaveTimer) {
+          clearTimeout(leaveTimer);
+          leaveTimer = null;
+        }
       });
       menu.addEventListener("click", ev => {
         if ((ev.target as Element).closest("a")) menu.open = false;
@@ -145,15 +159,19 @@ const links: Array<{ path?: string; href?: string; label: string }> = [
     if (!(window as any).__yearlukMenuDocWired) {
       (window as any).__yearlukMenuDocWired = true;
       document.addEventListener("click", ev => {
-        document.querySelectorAll<HTMLDetailsElement>("details.mobile-menu[open]").forEach(menu => {
-          if (!menu.contains(ev.target as Node)) menu.open = false;
-        });
+        document
+          .querySelectorAll<HTMLDetailsElement>("details.mobile-menu[open]")
+          .forEach(menu => {
+            if (!menu.contains(ev.target as Node)) menu.open = false;
+          });
       });
       document.addEventListener("keydown", ev => {
         if (ev.key === "Escape") {
-          document.querySelectorAll<HTMLDetailsElement>("details.mobile-menu[open]").forEach(menu => {
-            menu.open = false;
-          });
+          document
+            .querySelectorAll<HTMLDetailsElement>("details.mobile-menu[open]")
+            .forEach(menu => {
+              menu.open = false;
+            });
         }
       });
     }

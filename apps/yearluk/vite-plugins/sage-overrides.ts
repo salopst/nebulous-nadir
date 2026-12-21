@@ -16,9 +16,7 @@ const overrides = [
   },
   {
     match: /astro-sage\/src\/routes\/index\.astro$/,
-    to: fileURLToPath(
-      new URL("../src/overrides/Index.astro", import.meta.url)
-    ),
+    to: fileURLToPath(new URL("../src/overrides/Index.astro", import.meta.url)),
   },
 ];
 
