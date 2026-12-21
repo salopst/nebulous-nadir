@@ -351,6 +351,36 @@ a:hover { color: var(--link-hover); text-decoration-color: var(--sage); }
 }
 .ctrl-select:focus, .ctrl-input:focus { outline: none; border-color: var(--sage); }
 
+.search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.7rem;
+  width: 17px;
+  height: 17px;
+  color: var(--sage);
+  pointer-events: none;
+  flex-shrink: 0;
+}
+
+.search-wrap .ctrl-input {
+  width: 100%;
+  font-size: 0.9rem;
+  padding: 0.48rem 0.75rem 0.48rem 2.3rem;
+  border: 2px solid var(--sage);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.search-wrap .ctrl-input:focus {
+  border-color: var(--link-hover);
+  box-shadow: 0 0 0 3px var(--sage-wash);
+}
+
 /* WOTD (kword) */
 .wotd-bar {
   display: flex;

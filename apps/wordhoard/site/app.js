@@ -315,6 +315,18 @@
     if (extJump) {
       ev.preventDefault();
       jumpToEntry(extJump.dataset.entryLink);
+      return;
+    }
+    const taleJump = ev.target.closest("[data-open-tale]");
+    if (taleJump) {
+      ev.preventDefault();
+      const slug = taleJump.dataset.openTale;
+      taleCat = "all";
+      if (taleCategory) taleCategory.value = "all";
+      const idx = TALES.findIndex((t) => t.slug === slug);
+      if (idx >= 0) taleIdx = idx;
+      activateTab("myths");
+      renderTale(true);
     }
   });
 

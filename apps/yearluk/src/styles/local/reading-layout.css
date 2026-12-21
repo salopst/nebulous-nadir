@@ -100,3 +100,24 @@ body:has(> header.app-layout) {
       opacity 150ms ease;
   }
 }
+
+/* Unified sage-bordered search inputs across yearl.uk, wordhoard, and koine */
+.pagefind-ui__search-input,
+input[type="search"] {
+  border: 2px solid var(--sage) !important;
+  border-radius: 0 !important;
+  background-color: var(--bg) !important;
+  color: var(--fg) !important;
+}
+
+.pagefind-ui__search-input:focus,
+input[type="search"]:focus {
+  outline: none !important;
+  border-color: var(--sage-0, var(--sage)) !important;
+  box-shadow: 0 0 0 3px var(--selection, var(--sage-5)) !important;
+}
+
+.pagefind-ui__form::before {
+  background-color: var(--sage) !important;
+  opacity: 0.9 !important;
+}

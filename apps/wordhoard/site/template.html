@@ -50,7 +50,10 @@
         <!-- PANEL 1: LEXICON -->
         <section class="panel active" id="panel-lexicon" role="tabpanel">
           <div class="lexicon-bar">
-            <input class="lexicon-search" id="searchInput" type="search" placeholder="Search headwords, quotes, places (starve, cockchafer, Wem, þe, Salop)…" aria-label="Search dictionary entries">
+            <div class="search-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input class="lexicon-search" id="searchInput" type="search" placeholder="Search headwords, quotes, places (starve, dord, Wem, þe, Salop)…" aria-label="Search dictionary entries">
+            </div>
             <div class="filter-row" role="group" aria-label="Filter entries">
               <button class="ctrl-btn active" data-filter="all" type="button">All (__TOTAL__)</button>
               <button class="ctrl-btn" data-filter="salop" type="button">Salop (__SALOP__)</button>
@@ -186,7 +189,7 @@
         <div>
           <p class="guide-note-label" id="guideLabel">Marginalia</p>
           <p class="guide-speech" id="guideSpeech">
-            Do sit down. Everything on this page comes out of the TEI P5 XML — no silent tidying of Jackson’s 1879 OCR, and no lazy pub-quiz etymologies. Click any word for a note in the margin, or try the Myth-Buster’s Bench if you still believe Sir Walter Scott on <em>pork</em>.
+            Do sit down. Everything on this page comes out of the TEI P5 XML — no silent tidying of Jackson’s 1879 OCR, and no lazy pub-quiz etymologies. Click any word for a note in the margin, or try the <a href="#tale/pig-pork" data-open-tale="pig-pork">Myth-Buster’s Bench</a> in Common Room Tales if you still believe Sir Walter Scott on <em>pork</em>.
           </p>
           <div class="guide-actions">
             <button class="ctrl-btn" id="guideNext" type="button">Another note</button>

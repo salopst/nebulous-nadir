@@ -407,19 +407,38 @@ a:hover {
   border-bottom: 1px solid var(--border);
 }
 
+.search-wrap {
+  flex: 1 1 260px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.7rem;
+  width: 17px;
+  height: 17px;
+  color: var(--sage);
+  pointer-events: none;
+  flex-shrink: 0;
+}
+
 .lexicon-search {
-  flex: 1 1 240px;
+  width: 100%;
   font-family: var(--sans);
-  font-size: 0.88rem;
-  padding: 0.45rem 0.65rem;
-  border: 1px solid var(--border);
+  font-size: 0.9rem;
+  padding: 0.48rem 0.75rem 0.48rem 2.3rem;
+  border: 2px solid var(--sage);
   background: var(--bg);
   color: var(--fg);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .lexicon-search:focus {
   outline: none;
-  border-color: var(--sage);
+  border-color: var(--link-hover);
+  box-shadow: 0 0 0 3px var(--sage-wash);
 }
 
 .filter-row {
