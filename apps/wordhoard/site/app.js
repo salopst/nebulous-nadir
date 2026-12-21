@@ -211,9 +211,24 @@
     }
 
     if (!slice.length) {
-      grid.innerHTML = `<p style="color:var(--fg-muted)">No entries match “${esc(q)}”. Try <em>starve</em>, <em>dord</em>, <em>barleycorn</em>, <em>þe</em>, or <em>Salop</em>.</p>`;
+      const qEnc = encodeURIComponent(q);
+      grid.innerHTML = `<p style="color:var(--fg-muted)">No entries match “${esc(q)}” in Wordhoard yet. Try <em>starve</em>, <em>dord</em>, <em>barleycorn</em>, <em>þe</em>, or <em>Salop</em> — or <a href="https://eldertongue.com/?q=${qEnc}" target="_blank" rel="noopener">search 14,000 Old English headwords on Eldertongue ↗</a>.</p>`;
       return;
     }
+
+    const ELDERTONGUE_SLUGS = {
+      wordhord: "wordhord",
+      steorfan: "steorfan",
+      hnesce: "hnesce",
+      laesu: "læsu",
+      swin: "swin",
+      huswif: "huswif",
+      iegland: "iegland",
+      banhus: "banhus",
+      hwaelweg: "hwælweg",
+      wifmann: "wifmann",
+      "the-thorn": "þe",
+    };
 
     grid.innerHTML = slice
       .map((e) => {
@@ -255,6 +270,11 @@
           })
           .join("");
 
+        const etSlug = ELDERTONGUE_SLUGS[e.id];
+        const etLink = etSlug
+          ? `<a class="text-btn" href="https://eldertongue.com/word/${encodeURIComponent(etSlug)}" target="_blank" rel="noopener" title="Inspect full Old English paradigm &amp; Beowulf citations on Eldertongue">Eldertongue ↗</a>`
+          : "";
+
         return `
         <article class="entry" id="entry-${esc(e.id)}" data-id="${esc(e.id)}">
           <div class="entry-top">
@@ -271,7 +291,7 @@
           ${notes}
           <div class="entry-foot">
             <div class="ref-row">${refBtns || `<span style="color:var(--fg-faint)">#${esc(e.id)}</span>`}</div>
-            <button class="text-btn" data-ask="${esc(e.id)}" type="button">Margin note</button>
+            <div class="ref-row">${etLink}<button class="text-btn" data-ask="${esc(e.id)}" type="button">Margin note</button></div>
           </div>
         </article>`;
       })
