@@ -111,6 +111,44 @@
           <etym>Old English <mentioned>hwæl</mentioned> (whale) + <mentioned>weg</mentioned> (way, path). Wynn (<mentioned>ƿ</mentioned>) represented /w/ in Anglo-Saxon manuscripts before Norman scribes replaced it with double-u (<mentioned>uu</mentioned> → <mentioned>w</mentioned>).</etym>
         </entry>
 
+        <entry xml:id="dord" cert="low">
+          <form type="lemma"><orth cert="low">dord</orth><pron notation="ipa">/dɔːrd/</pron></form>
+          <gramGrp><pos>noun</pos><subc>ghost-word</subc></gramGrp>
+          <sense><def>spurious dictionary entry for "density" (Physics &amp; Chemistry), printed on p. 771 of <title>Webster's New International Dictionary</title> (2nd ed., 1934) from a misread abbreviation slip</def></sense>
+          <etym>Not a word at all. Chemistry editor Austin M. Patterson filed a slip on 31 July 1931 reading <mentioned>D or d, cont./density</mentioned>; spaced-out headword typing turned it into <mentioned>D o r d</mentioned>. Editor Philip Gove spotted the missing etymology in 1939, though printing plates kept it alive until 1947. The term <mentioned>ghost-word</mentioned> was coined in 1886 by Walter W. Skeat — dedicatee of Jackson's <title>Shropshire Word-Book</title>!</etym>
+          <note type="editorial">Flagged cert="low" as a bona fide lexicographical ghost-word — a cautionary tale for why raw OCR slips like <ref target="#nesh">nesh</ref> ("NE8H") and <ref target="#humber">humber</ref> ("EUMBER") stay flagged here.</note>
+        </entry>
+
+        <entry xml:id="gyrle">
+          <form type="lemma"><orth>gyrle</orth><pron notation="ipa">/ˈɡɪr.lə/</pron></form>
+          <form type="variant"><orth>gerle</orth></form>
+          <gramGrp><pos>noun</pos><subc>Middle English</subc></gramGrp>
+          <sense><def>a child or young person of either sex (c. 1300), before narrowing to female children in the 15th–16th centuries</def></sense>
+          <cit type="example"><quote>In daunger hadde he at his owene gise / The yonge girles of the diocise.</quote><bibl>Chaucer, <title>Canterbury Tales</title>, General Prologue, ll. 663–664</bibl></cit>
+          <etym>Origin disputed. To specify sex, Middle English used <mentioned>knave girl</mentioned> (boy — <mentioned>knave</mentioned> simply meant male youth, cognate with German <mentioned>Knabe</mentioned>) and, in alliterative verse such as <title>William of Palerne</title>, <mentioned>gay gerles</mentioned> (brightly dressed young women). Cf. <ref target="#huswif">hūswīf</ref>.</etym>
+        </entry>
+
+        <entry xml:id="mileway">
+          <form type="lemma"><orth>mileway</orth><pron notation="ipa">/ˈmaɪl.weɪ/</pron></form>
+          <gramGrp><pos>noun</pos><subc>obsolete</subc></gramGrp>
+          <sense><def>the time taken to walk a mile — conventionally twenty minutes (one-third of an hour); also a road or distance of a mile</def></sense>
+          <etym>Middle English <mentioned>mīle-wei</mentioned> (attested c. 1330 in <title>Arthour &amp; Merlin</title>, and in Chaucer's <title>Canon's Yeoman's Tale</title>). Paired in historical curiosity lists with <ref target="#barleycorn">barleycorn</ref> and W. S. Gilbert's 1863 coinage <mentioned>whispershot</mentioned>.</etym>
+        </entry>
+
+        <entry xml:id="barleycorn">
+          <form type="lemma"><orth>barleycorn</orth><pron notation="ipa">/ˈbɑː.li.kɔːn/</pron></form>
+          <gramGrp><pos>noun</pos></gramGrp>
+          <sense><def>a grain of barley; legally, an English unit of length equal to one-third of an inch — still surviving as the standard increment between UK and US shoe sizes</def></sense>
+          <etym>Late 14th c., <mentioned>barley</mentioned> + <mentioned>corn</mentioned> (originally any small seed or grain, as in <mentioned>peppercorn</mentioned>). Three average barleycorns laid end-to-end defined the statutory English inch.</etym>
+        </entry>
+
+        <entry xml:id="wifmann">
+          <form type="lemma"><orth>wīfmann</orth><pron notation="ipa">/ˈwiːf.mɑn/</pron></form>
+          <gramGrp><pos>noun</pos><subc>masculine (!)</subc></gramGrp>
+          <sense><def>woman (literally "female-human") — grammatically masculine in Old English even though <mentioned>wīf</mentioned> ("woman") and <mentioned>mǣgden</mentioned> ("maiden") were grammatically neuter</def></sense>
+          <etym>Old English <mentioned>wīf</mentioned> (woman) + <mentioned>mann</mentioned> (human being, person; masculine). Exhibit A in why Old English grammatical gender was already straining before vowel reduction and Old Norse contact in the Danelaw finished it off.</etym>
+        </entry>
+
       </div>
     </body>
   </text>

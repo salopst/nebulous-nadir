@@ -474,6 +474,11 @@
     iegland: "Sixteenth-century English scholars wedged a silent ‘s’ into native Old English īegland to look Latin. In France we at least have the decency to make half the entire word silent, not just one letter.",
     "the-thorn": "Pronounced ‘the’, never ‘yee’. If you say ‘Yee Oldee’ in my library, you will be asked to leave.",
     ackern: "Welsh ‘achreth’ (a trembling) stepping straight over the border into Pulverbatch and Wem. Borderland English has always been wonderfully porous.",
+    dord: "A typo that lived in Webster’s from 1934 to 1947 with its own pronunciation (/dɔːrd/). Walter W. Skeat — dedicatee of Jackson’s Shropshire Word-Book — literally coined ‘ghost-word’ for this exact sin.",
+    gyrle: "In Middle English, ‘girl’ meant any child; ‘knave girl’ was a boy and ‘gay gerles’ was poetic alliteration for brightly dressed young women. Meanwhile ‘boy’ climbed up from ‘low servant’.",
+    mileway: "Twenty minutes — one-third of an hour, the time to walk a mile. Unlike ‘whispershot’, which W. S. Gilbert invented as a joke in 1863.",
+    barleycorn: "Three grains of barley to the inch — and you still buy your shoes in barleycorns while France defines the metre by the speed of light.",
+    wifmann: "Old English made wīf (‘woman’) neuter and wīfmann (‘woman-person’) masculine, then blamed the Vikings when the gender system collapsed.",
   };
 
   const NOTES_LIST = [
