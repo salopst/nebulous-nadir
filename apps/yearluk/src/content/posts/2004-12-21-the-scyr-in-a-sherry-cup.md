@@ -24,7 +24,9 @@ One forgets how breathtakingly scurrilous Fleet Street could be when let loose o
 
 First—and most unforgivable—that anonymous little scribbler calls me *“a considerable authority on the soils of Gascony.”* **Gascony!** I am from the **Angoumois**, *bon sang*! The Charente! One might as well describe a scholar from Shropshire as a Yorkshireman, or confuse a *Pineau des Charentes* with dishwater from the Thames.
 
-Second, let us recall the actual evening in May 1979. I was in Cambridge that week—dressed entirely in black (roll-neck, wool overcoat, dark felt trilby, *naturellement*; no tweed ever touched my shoulders in the seventies), sporting a rather sharp goatee and a pocketful of blue-packet *Gauloises*—when I met Mandy on Clare Bridge before dinner. She was twenty-nine, a Bye-Fellow of Clare, effortlessly the undisputed talk of the JCR, and carrying the 652-page typescript of *Licensed Tongues* as if it were a clutch bag.
+Second, let us recall the actual evening in May 1979. I was in Cambridge that week—having long since abandoned the brown corduroy and polka-dot bow tie of our first meeting outside Great St Mary’s in October 1966 for an austere all-black ensemble (roll-neck, wool overcoat, dark felt trilby, *naturellement*)—sporting a rather sharp goatee and a pocketful of blue-packet *Gauloises* when I met Mandy on Clare Bridge before dinner. She was twenty-nine, a Bye-Fellow of Clare, effortlessly the undisputed talk of the JCR, and carrying the 652-page typescript of *Licensed Tongues* as if it were a clutch bag.
+
+![Outside Great St Mary’s, Cambridge, October 1966: a sixteen-year-old Amanda Jones (Girton) enduring an early lecture from J.-B. de Montbaron](../images/mandy-jb-cambridge-oct-1966.jpg)
 
 ![A. E. Walters on Clare Bridge, Michaelmas Term 1979](../images/mandy-1979-cambridge.jpg)
 
