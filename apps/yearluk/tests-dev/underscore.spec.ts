@@ -30,6 +30,6 @@ test("lists and tag pages leave them out", async ({ page }) => {
 
 test("RSS leaves them out", async ({ request }) => {
   const rss = await (await request.get("/rss.xml")).text();
-  expect(rss).toContain(CONTROL.title);
+  expect(rss).toContain(CONTROL.url);
   for (const title of HIDDEN_TITLES) expect(rss).not.toContain(title);
 });
