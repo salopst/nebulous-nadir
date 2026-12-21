@@ -109,6 +109,14 @@ for f in sorted((root / "data" / "tei").rglob("*.xml")):
     encoding="utf-8",
 )
 
+# Read & emit Common Room Tales (browseable essays)
+tales_path = root / "data" / "tales.json"
+tales = json.loads(tales_path.read_text(encoding="utf-8")) if tales_path.is_file() else []
+(dist / "tales.json").write_text(
+    json.dumps(tales, ensure_ascii=False, indent=2) + "\n",
+    encoding="utf-8",
+)
+
 # Copy static assets
 for static_file in ("styles.css", "app.js"):
     shutil.copy2(site / static_file, dist / static_file)
@@ -145,12 +153,15 @@ oe_count = sum(1 for e in entries if e["section"] == "old-english")
 uncertain_count = sum(1 for e in entries if e["cert"])
 
 safe_json = json.dumps(entries, ensure_ascii=False).replace("</", "<\\/")
+safe_tales = json.dumps(tales, ensure_ascii=False).replace("</", "<\\/")
 rendered = (
     template.replace("__TOTAL__", str(len(entries)))
     .replace("__SALOP__", str(salop_count))
     .replace("__OE__", str(oe_count))
     .replace("__UNCERTAIN__", str(uncertain_count))
+    .replace("__TALES_COUNT__", str(len(tales)))
     .replace("__ENTRIES_JSON__", safe_json)
+    .replace("__TALES_JSON__", safe_tales)
 )
 (dist / "index.html").write_text(rendered, encoding="utf-8")
 

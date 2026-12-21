@@ -1,5 +1,6 @@
 (() => {
   const ENTRIES = window.WORDHOARD_ENTRIES || [];
+  const TALES = window.WORDHOARD_TALES || [];
   const byId = Object.fromEntries(ENTRIES.map((e) => [e.id, e]));
 
   // --- Theme toggle (light paperSage default, matching yearl.uk) ---
@@ -116,12 +117,46 @@
 
   tabs.forEach((t) => t.addEventListener("click", () => activateTab(t.dataset.tab)));
 
-  // --- Lexicon rendering & filtering ---
+  // --- Lexicon rendering, A-Z jump bar & pagination ---
   const grid = document.getElementById("entriesGrid");
   const searchInput = document.getElementById("searchInput");
   const filterBtns = document.querySelectorAll(".ctrl-btn[data-filter]");
   const resultSummary = document.getElementById("resultSummary");
+  const azBar = document.getElementById("azBar");
+  const pager = document.getElementById("lexiconPager");
+  const PAGE_SIZE = 15;
   let activeFilter = "all";
+  let activeLetter = "all";
+  let currentPage = 1;
+
+  function headLetter(hw) {
+    const clean = String(hw || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/^[-'’]+/, "")
+      .toUpperCase();
+    return clean ? clean[0] : "#";
+  }
+
+  function renderAzBar() {
+    if (!azBar) return;
+    const letters = Array.from(new Set(ENTRIES.map((e) => headLetter(e.headword)))).sort();
+    azBar.innerHTML = [
+      `<button class="az-btn ${activeLetter === "all" ? "active" : ""}" data-letter="all" type="button">All</button>`,
+      ...letters.map(
+        (l) => `<button class="az-btn ${activeLetter === l ? "active" : ""}" data-letter="${esc(l)}" type="button">${esc(l)}</button>`
+      ),
+    ].join("");
+  }
+
+  azBar?.addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-letter]");
+    if (!b) return;
+    activeLetter = b.dataset.letter;
+    currentPage = 1;
+    renderAzBar();
+    renderEntries();
+  });
 
   function esc(str) {
     return String(str || "")
@@ -132,10 +167,11 @@
   }
 
   function matchesFilter(entry) {
-    if (activeFilter === "salop") return entry.section === "salop";
-    if (activeFilter === "old-english") return entry.section === "old-english";
-    if (activeFilter === "uncertain") return Boolean(entry.cert);
-    if (activeFilter === "bridged") return (entry.refs || []).some((r) => byId[r]);
+    if (activeFilter === "salop" && entry.section !== "salop") return false;
+    if (activeFilter === "old-english" && entry.section !== "old-english") return false;
+    if (activeFilter === "uncertain" && !entry.cert) return false;
+    if (activeFilter === "bridged" && !(entry.refs || []).some((r) => byId[r])) return false;
+    if (activeLetter !== "all" && headLetter(entry.headword) !== activeLetter) return false;
     return true;
   }
 
@@ -147,16 +183,42 @@
       return JSON.stringify(e).toLowerCase().includes(q);
     });
 
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    if (currentPage > totalPages) currentPage = totalPages;
+    const start = (currentPage - 1) * PAGE_SIZE;
+    const slice = filtered.slice(start, start + PAGE_SIZE);
+
     if (resultSummary) {
-      resultSummary.textContent = `Showing ${filtered.length} of ${ENTRIES.length} TEI entries`;
+      resultSummary.textContent = filtered.length
+        ? `Showing ${start + 1}–${start + slice.length} of ${filtered.length} matching TEI entries (${ENTRIES.length} total)`
+        : `0 of ${ENTRIES.length} TEI entries`;
     }
 
-    if (!filtered.length) {
-      grid.innerHTML = `<p style="color:var(--fg-muted)">No entries match “${esc(q)}”. Try <em>starve</em>, <em>cockchafer</em>, <em>þe</em>, or <em>Salop</em>.</p>`;
+    if (pager) {
+      if (totalPages > 1) {
+        pager.hidden = false;
+        pager.innerHTML = `
+          <button class="ctrl-btn" id="pagePrev" type="button" ${currentPage <= 1 ? "disabled" : ""}>← Previous</button>
+          <span>Page ${currentPage} of ${totalPages}</span>
+          <button class="ctrl-btn" id="pageNext" type="button" ${currentPage >= totalPages ? "disabled" : ""}>Next →</button>
+        `;
+        document.getElementById("pagePrev")?.addEventListener("click", () => {
+          if (currentPage > 1) { currentPage--; renderEntries(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+        });
+        document.getElementById("pageNext")?.addEventListener("click", () => {
+          if (currentPage < totalPages) { currentPage++; renderEntries(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+        });
+      } else {
+        pager.hidden = true;
+      }
+    }
+
+    if (!slice.length) {
+      grid.innerHTML = `<p style="color:var(--fg-muted)">No entries match “${esc(q)}”. Try <em>starve</em>, <em>dord</em>, <em>barleycorn</em>, <em>þe</em>, or <em>Salop</em>.</p>`;
       return;
     }
 
-    grid.innerHTML = filtered
+    grid.innerHTML = slice
       .map((e) => {
         const isSalop = e.section === "salop";
         const variants = (e.variants || []).length
@@ -222,8 +284,12 @@
   function jumpToEntry(id) {
     activateTab("lexicon");
     activeFilter = "all";
+    activeLetter = "all";
     filterBtns.forEach((p) => p.classList.toggle("active", p.dataset.filter === "all"));
     if (searchInput) searchInput.value = "";
+    const pos = ENTRIES.findIndex((e) => e.id === id);
+    currentPage = pos >= 0 ? Math.floor(pos / PAGE_SIZE) + 1 : 1;
+    renderAzBar();
     renderEntries();
     const card = document.getElementById(`entry-${id}`);
     if (card) {
@@ -252,37 +318,143 @@
     }
   });
 
-  searchInput?.addEventListener("input", renderEntries);
+  searchInput?.addEventListener("input", () => {
+    currentPage = 1;
+    renderEntries();
+  });
   filterBtns.forEach((p) =>
     p.addEventListener("click", () => {
       activeFilter = p.dataset.filter;
+      currentPage = 1;
       filterBtns.forEach((x) => x.classList.toggle("active", x === p));
       renderEntries();
     })
   );
 
-  // --- Anglish Toggle ---
-  const anglishText = document.getElementById("anglishText");
-  const anglishSamples = {
-    standard:
-      "In December, the parliamentary committee inspected the royal fortress in Shrewsbury, debating agricultural produce, pork prices, and the provincial dialect of the county.",
-    anglish:
-      "In Yule-month, the folk-moot’s chosen board looked over the kingly stronghold in Scrub-burgh, wrangling over field-yield, swine-flesh worth, and the home-speech of the shire.",
-  };
-  document.querySelectorAll("[data-anglish]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const mode = btn.dataset.anglish;
-      document
-        .querySelectorAll("[data-anglish]")
-        .forEach((b) => b.classList.toggle("active", b === btn));
-      if (anglishText) anglishText.textContent = anglishSamples[mode];
-      guideSpeak(
-        mode === "anglish"
-          ? "A clever parlour game — and rightly labelled a thought experiment. English was already borrowing Latin and Norse centuries before William landed."
-          : "Notice that even in heavily Latinate prose, the skeleton of the sentence — in, the, and, of — remains stubbornly Old English."
-      );
+  // --- Common Room Tales (Serendipitous Single-Essay Reader) ---
+  const taleStage = document.getElementById("taleStage");
+  const taleCategory = document.getElementById("taleCategory");
+  const taleCounter = document.getElementById("taleCounter");
+  const taleIndex = document.getElementById("taleIndex");
+  let taleCat = "all";
+  let taleIdx = 0;
+
+  function filteredTales() {
+    return taleCat === "all" ? TALES : TALES.filter((t) => t.category === taleCat);
+  }
+
+  function wireAnglishDemo() {
+    const anglishText = document.getElementById("anglishText");
+    if (!anglishText) return;
+    const anglishSamples = {
+      standard:
+        "In December, the parliamentary committee inspected the royal fortress in Shrewsbury, debating agricultural produce, pork prices, and the provincial dialect of the county.",
+      anglish:
+        "In Yule-month, the folk-moot’s chosen board looked over the kingly stronghold in Scrub-burgh, wrangling over field-yield, swine-flesh worth, and the home-speech of the shire.",
+    };
+    taleStage.querySelectorAll("[data-anglish]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const mode = btn.dataset.anglish;
+        taleStage
+          .querySelectorAll("[data-anglish]")
+          .forEach((b) => b.classList.toggle("active", b === btn));
+        anglishText.textContent = anglishSamples[mode];
+        guideSpeak(
+          mode === "anglish"
+            ? "A clever parlour game — and rightly labelled a thought experiment. English was already borrowing Latin and Norse centuries before William landed."
+            : "Notice that even in heavily Latinate prose, the skeleton of the sentence — in, the, and, of — remains stubbornly Old English."
+        );
+      });
     });
+  }
+
+  function renderTale(updateHash = false) {
+    const list = filteredTales();
+    if (!list.length || !taleStage) return;
+    if (taleIdx < 0) taleIdx = list.length - 1;
+    if (taleIdx >= list.length) taleIdx = 0;
+    const t = list[taleIdx];
+
+    if (taleCounter) taleCounter.textContent = `Tale ${taleIdx + 1} of ${list.length}`;
+    taleStage.innerHTML = `
+      <div class="myth" style="border-top:none;padding-top:.25rem">
+        <p class="entry-meta" style="margin:0 0 .35rem;text-transform:uppercase;letter-spacing:.07em">${esc(t.category)}</p>
+        <div class="myth-head">
+          <h3>${t.number}. ${esc(t.title)}</h3>
+          <span class="verdict ${esc(t.verdictClass || "")}">${esc(t.verdict)}</span>
+        </div>
+        ${t.bodyHtml}
+      </div>
+    `;
+    wireAnglishDemo();
+
+    if (taleIndex) {
+      taleIndex.innerHTML = list
+        .map(
+          (item, i) => `
+          <button class="salon-index-item ${i === taleIdx ? "current" : ""}" data-tale-pick="${i}" type="button">
+            <span>${item.number}. ${esc(item.title)}</span>
+            <span class="entry-meta" style="margin:0;white-space:nowrap">${esc(item.category)}</span>
+          </button>`
+        )
+        .join("");
+    }
+
+    if (updateHash) {
+      history.replaceState(null, "", `#tale/${t.slug}`);
+    }
+  }
+
+  if (taleCategory && TALES.length) {
+    const cats = Array.from(new Set(TALES.map((t) => t.category)));
+    taleCategory.innerHTML = [
+      `<option value="all">All themes (${TALES.length})</option>`,
+      ...cats.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`),
+    ].join("");
+    taleCategory.addEventListener("change", () => {
+      taleCat = taleCategory.value;
+      taleIdx = 0;
+      renderTale(true);
+    });
+  }
+
+  document.getElementById("talePrev")?.addEventListener("click", () => {
+    taleIdx--;
+    renderTale(true);
   });
+  document.getElementById("taleNext")?.addEventListener("click", () => {
+    taleIdx++;
+    renderTale(true);
+  });
+  document.getElementById("taleSurprise")?.addEventListener("click", () => {
+    const list = filteredTales();
+    if (list.length <= 1) return;
+    let next = taleIdx;
+    while (next === taleIdx) next = Math.floor(Math.random() * list.length);
+    taleIdx = next;
+    renderTale(true);
+    guideSpeak("Ambushed by serendipity — precisely what a common room is for.");
+  });
+  taleIndex?.addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-tale-pick]");
+    if (!b) return;
+    taleIdx = Number(b.dataset.talePick);
+    renderTale(true);
+    const dr = document.getElementById("taleDrawer");
+    if (dr) dr.open = false;
+    taleStage?.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  // Support #tale/<slug> direct links
+  if (location.hash.startsWith("#tale/")) {
+    const slug = location.hash.slice(6);
+    const found = TALES.findIndex((t) => t.slug === slug);
+    if (found >= 0) {
+      taleIdx = found;
+      activateTab("myths");
+    }
+  }
+  renderTale(false);
 
   // --- Lost Letters Lab ---
   const LETTERS = {
@@ -548,5 +720,6 @@
     });
   });
 
+  renderAzBar();
   renderEntries();
 })();

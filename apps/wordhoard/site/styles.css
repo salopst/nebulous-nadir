@@ -847,6 +847,121 @@ a:hover {
   gap: 0.75rem 2rem;
 }
 
+/* A-Z Lexicon Jump Bar & Pagination */
+.az-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0 0 1rem;
+  font-family: var(--sans);
+}
+
+.az-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  background: none;
+  color: var(--fg-muted);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  padding: 0.16rem 0.42rem;
+  cursor: pointer;
+}
+
+.az-btn:hover { color: var(--fg); border-color: var(--border); }
+.az-btn.active {
+  background: var(--sage-wash);
+  border-color: var(--sage);
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.pager-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+}
+
+/* Common Room Tales — Serendipitous Reader */
+.salon-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.75rem 0;
+  margin-bottom: 1.15rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.salon-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.salon-banter {
+  margin: 0 0 1.35rem;
+  padding: 0.8rem 1rem;
+  background: var(--bg-raised);
+  border-left: 2px solid var(--sage);
+  font-size: 0.92rem;
+  color: var(--fg-muted);
+}
+
+.salon-drawer {
+  margin-top: 1.75rem;
+  border: 1px solid var(--border);
+  background: var(--bg-raised);
+}
+
+.salon-drawer summary {
+  cursor: pointer;
+  padding: 0.65rem 0.95rem;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--fg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+}
+.salon-drawer summary::-webkit-details-marker { display: none; }
+
+.salon-index {
+  border-top: 1px solid var(--border);
+  padding: 0.5rem 0.95rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.salon-index-item {
+  appearance: none;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  padding: 0.55rem 0;
+  text-align: left;
+  cursor: pointer;
+  color: var(--fg);
+  font-family: var(--serif);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.salon-index-item:last-child { border-bottom: none; }
+.salon-index-item:hover { color: var(--sage); }
+.salon-index-item.current { font-weight: 700; color: var(--sage); }
+
 @media (max-width: 900px) {
   .folio {
     grid-template-columns: 1fr;

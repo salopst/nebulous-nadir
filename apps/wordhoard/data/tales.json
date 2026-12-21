@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "pig-pork",
+    "number": 1,
+    "category": "1066 & Norman",
+    "title": "“Anglo-Saxon serfs raised pigs; Norman lords ate pork”",
+    "verdict": "Mostly Walter Scott (1819)",
+    "verdictClass": "",
+    "summary": "The famous 1066 barn-vs-banquet rule is a 400-year semantic drift turned into a punchline by a Romantic novelist.",
+    "bodyHtml": "<p>Repeated so often it has hardened into received truth: after 1066, downtrodden Saxons tended living <em>pigs, cows, sheep,</em> and <em>deer</em> in the mud while French-speaking overlords dined on <em>pork, beef, mutton,</em> and <em>venison</em>. The historical record is considerably untidier.</p><figure class=\"don-interlude\"><img src=\"assets/visiting-don.jpg\" alt=\"The Resident Scholar saying: In France, yes, of course.\"><div><p><strong>The Resident Scholar:</strong> “<em>In France, yes, of course</em> — <em>porc</em> and <em>bœuf</em> are the live beast as well as the joint on the table. And for a good two centuries after Hastings, English used them the exact same way.”</p><p style=\"margin-top:.45rem;color:var(--fg-muted)\"><strong>Prof. A. E. Walters:</strong> “And if anyone tells you Anglo-Saxons called it a <em>pig</em> in 1066, hand them a dictionary. Old English used <em>swīn</em>.”</p></div></figure><div class=\"myth-split\"><div class=\"myth-col\"><h4>Where the tidy myth came from</h4><ul><li>Popularised by <strong>Sir Walter Scott’s <em>Ivanhoe</em> (1819)</strong>, Chapter 1, where Wamba the jester lectures Gurth the swineherd on <em>swine/pork</em> and <em>ox/beef</em>.</li><li>A brilliant Romantic class metaphor written 750 years after Hastings — not a citation of medieval English usage.</li></ul></div><div class=\"myth-col evidence\"><h4>What the OED &amp; MED actually show</h4><ul><li><strong>200-year timeline gap:</strong> Hastings was 1066, yet <em>pork, beef, mutton,</em> and <em>veal</em> do not enter English in force until <strong>c. 1250–1300+</strong>, during long-term Anglo-Norman bilingualism.</li><li><strong>They meant live animals too:</strong> Middle English used <em>pork</em> and <em>beef</em> for living beasts (cf. <em>beeves</em>, <em>mutton dressed as lamb</em>), and native words (<em>swine, ox, calf</em>) for meat.</li><li><strong><em>Pig</em> isn’t Old English:</strong> Anglo-Saxons used <a href=\"#entry-swin\" data-entry-link=\"swin\"><em>swīn</em></a> or <em>bār</em> (boar). <em>Pig</em> (<em>pygge</em>) surfaced in Middle English for a <em>piglet</em> before generalising to the species.</li></ul></div></div><p class=\"entry-etym\"><strong>The grain of truth:</strong> French culinary prestige vocabulary <em>did</em> gradually sort itself into the table register over centuries while Germanic words settled in the farmyard — a slow 400-year drift that solidified mainly in Early Modern English.</p>"
+  },
+  {
+    "slug": "dord-ghost-words",
+    "number": 2,
+    "category": "Ghost Words & OCR",
+    "title": "Ghost words: how a typo named dord haunted Webster’s for thirteen years",
+    "verdict": "True · Coined by Skeat (1886)",
+    "verdictClass": "verdict-true",
+    "summary": "A misread abbreviation slip (`D or d`) earned a pronunciation, a part of speech, and a thirteen-year residency in Webster’s.",
+    "bodyHtml": "<p>The term <strong>“ghost-word”</strong> was coined in <strong>1886</strong> by <strong>Walter W. Skeat</strong> — the very Cambridge Professor of Anglo-Saxon to whom Georgina Jackson dedicated her <em>Shropshire Word-Book</em>. Its finest specimen arrived on 31 July 1931, when chemistry editor Austin M. Patterson filed a slip reading <code>D or d, cont./density</code> (meaning either <code>D</code> or <code>d</code> could abbreviate <em>density</em>).</p><p>Because headword slips typed letters spaced apart (<code>D o r d</code>), it was misfiled into the main vocabulary and printed on p. 771 of <em>Webster’s New International Dictionary</em> (2nd ed., 1934) as <a href=\"#entry-dord\" data-entry-link=\"dord\"><strong>dord</strong></a>, noun, “density”. Editor Philip Gove caught the missing etymology in February 1939, though printing plates kept the ghost breathing until <strong>1947</strong>.</p><figure class=\"don-interlude\"><img src=\"assets/visiting-don.jpg\" alt=\"The Resident Scholar\"><div><p><strong>The Resident Scholar:</strong> “You even invented a pronunciation for a typo — <em>/dɔːrd/</em> — and awarded it a part of speech. In France we at least require the Académie to sit for forty years before approving a mistake.”</p></div></figure>"
+  },
+  {
+    "slug": "vikings-grammatical-gender",
+    "number": 3,
+    "category": "Gender & Drift",
+    "title": "“Vikings killed English grammatical gender”",
+    "verdict": "Partly True · Assisted Suicide",
+    "verdictClass": "",
+    "summary": "Old English made ‘woman’ neuter and ‘woman-person’ masculine; unstressed vowel collapse started the fire, and Old Norse poured petrol on it.",
+    "bodyHtml": "<p>Old English certainly had three grammatical genders (<em>sē</em>, <em>sēo</em>, <em>þæt</em>) — and they were gloriously illogical: <em>wīf</em> (“woman”) and <em>mǣgden</em> (“maiden”) were <strong>neuter</strong>, while <a href=\"#entry-wifmann\" data-entry-link=\"wifmann\"><em>wīfmann</em></a> (“woman”) was <strong>masculine</strong>.</p><p>Did Old Norse settlers in the Danelaw single-handedly abolish the system? Not quite: Old English’s unstressed final vowels (<code>-a, -e, -u, -o</code>) were already collapsing into a flat schwa (<code>-e</code>) through regular Germanic sound change. Norse contact <strong>accelerated</strong> an inflectional collapse already underway — and English isn’t alone among Indo-European tongues (Persian, Armenian, Bengali, and Afrikaans shed grammatical gender too).</p><p class=\"entry-etym\"><strong>The Resident Scholar:</strong> “You mock French for making a table feminine and a knife masculine — yet your own ancestors declared a woman neuter and a ‘woman-person’ masculine, then panicked when the Danes arrived and threw the whole system into the North Sea.”</p>"
+  },
+  {
+    "slug": "knave-girls-gay-girls",
+    "number": 4,
+    "category": "Gender & Drift",
+    "title": "Girl once meant any child — “knave girls” and “gay girls”",
+    "verdict": "True (with a Caveat on “Gay Girl”)",
+    "verdictClass": "verdict-true",
+    "summary": "Middle English gyrle covered boys and girls alike — while knave, hūswīf, and boy played musical chairs with social status.",
+    "bodyHtml": "<p>When Middle English <a href=\"#entry-gyrle\" data-entry-link=\"gyrle\"><em>gyrle / gerle</em></a> surfaced around <strong>1300</strong>, it meant a child or young person of either sex (Langland’s <em>Piers Plowman</em> uses <em>girles</em> for schoolchildren; Chaucer uses <em>gerles</em> for the young folk of a diocese). <em>Knave</em> (<em>cnafa</em>, cognate with German <em>Knabe</em>) simply meant “boy”, so <strong>knave girl</strong> meant a male child.</p><p><strong>Jerome’s caveat:</strong> <em>gay gerles</em> (as in <em>William of Palerne</em>, c. 1350) was an alliterative poetic phrase meaning lively, brightly dressed young women — not a neat everyday legal antonym to <em>knave girl</em>.</p><p class=\"entry-etym\"><strong>Prof. A. E. Walters:</strong> “Notice the social mobility: <em>knave</em> (boy) slid down into a crook, <em>hūswīf</em> (mistress of the house) slid into <em>hussy</em>, and <em>boy</em> climbed up from ‘low servant’ to take the nursery.”</p>"
+  },
+  {
+    "slug": "whispershot-mileway-barleycorn",
+    "number": 5,
+    "category": "Measures & Numbers",
+    "title": "Measuring by whispers, walks, and barley grains",
+    "verdict": "Two Medieval · One Victorian Wit",
+    "verdictClass": "",
+    "summary": "Mileway and barleycorn are genuinely medieval (and you still buy shoes in barleycorns), but whispershot was W. S. Gilbert having a laugh in 1863.",
+    "bodyHtml": "<p><a href=\"#entry-mileway\" data-entry-link=\"mileway\"><strong>Mileway</strong></a> (c. 1330, and in Chaucer) genuinely meant <strong>twenty minutes</strong> — the third of an hour it takes to walk a mile. <a href=\"#entry-barleycorn\" data-entry-link=\"barleycorn\"><strong>Barleycorn</strong></a> (late 14th c.) legally defined <strong>one-third of an inch</strong> and still survives invisibly as the exact increment between modern UK and US shoe sizes.</p><p><strong>Jerome’s catch on <em>whispershot</em>:</strong> it is a real OED entry (“the distance a whisper carries”), but it is <em>not</em> medieval — it was coined playfully in <strong>1863</strong> by W. S. Gilbert (of Gilbert &amp; Sullivan) on the analogy of <em>gunshot</em> and <em>bowshot</em>!</p><p class=\"entry-etym\"><strong>The Resident Scholar:</strong> “<em>Trois grains d’orge</em> — three grains of barley to the inch, and you still buy your shoes by it in the twenty-first century. Meanwhile we defined the metre by the speed of light in a vacuum. Honestly, it is a miracle your trains arrive at all.”</p>"
+  },
+  {
+    "slug": "no-b-until-billion",
+    "number": 6,
+    "category": "Measures & Numbers",
+    "title": "No letter B in any spelled-out number until one billion",
+    "verdict": "True (Short Scale!)",
+    "verdictClass": "verdict-true",
+    "summary": "Nine hundred ninety-nine million numbers without a single B — and on the old British long scale, you wait until a million million.",
+    "bodyHtml": "<p>Spell out every whole number from <em>one</em> to <em>nine hundred ninety-nine million, nine hundred ninety-nine thousand, nine hundred ninety-nine</em> and you will never touch the letter <strong>b</strong> until <strong>one billion</strong>.</p><p>(Bonus pedantry: in US English you don’t hit <strong>a</strong> until <em>one thousand</em>, whereas British English hits it at <em>one hundred <strong>a</strong>nd one</em>; and <strong>c</strong> stays absent all the way to <em>octillion</em>.)</p><p class=\"entry-etym\"><strong>Prof. A. E. Walters:</strong> “And if you stick to the traditional British long scale — before the Treasury caved in 1974 — you don’t meet a ‘b’ until a million million. Which at least explains why the English prefer not to discuss money.”</p>"
+  },
+  {
+    "slug": "ye-olde-tea-shoppe",
+    "number": 7,
+    "category": "Spelling Vandalism",
+    "title": "“Ye Olde Tea Shoppe” was pronounced “Yee Oldee”",
+    "verdict": "Busted",
+    "verdictClass": "verdict-busted",
+    "summary": "Continental printing presses lacked the runic letter thorn (þ) and faked it with a y — nobody in Tudor England ever said ‘yee’.",
+    "bodyHtml": "<p>Nobody in medieval or Tudor England pronounced it “yee”. The <em>y</em> in “Ye Olde” is a printer’s stand-in for the Old English runic letter <strong>thorn (<a href=\"#entry-the-thorn\" data-entry-link=\"the-thorn\">þ</a>)</strong> — because early printing presses imported from Germany and France lacked <em>þ</em> in their metal type cases.</p><p>Keep <a href=\"#entry-the-thorn\" data-entry-link=\"the-thorn\"><strong>þe</strong></a> (“the”) strictly distinct from the actual second-person plural pronoun <a href=\"#entry-ye-yogh\" data-entry-link=\"ye-yogh\"><strong>ȝe / ye</strong></a> (“Hear ye!”).</p>"
+  },
+  {
+    "slug": "island-and-debt",
+    "number": 8,
+    "category": "Spelling Vandalism",
+    "title": "Why island has a silent s (and debt a b)",
+    "verdict": "Absurd & True",
+    "verdictClass": "verdict-true",
+    "summary": "Sixteenth-century Latin fanboys wedged a fake s from insula into native Old English īegland.",
+    "bodyHtml": "<p>Old English <a href=\"#entry-iegland\" data-entry-link=\"iegland\"><strong>īegland</strong></a> (“watery-land”) had no <code>s</code> and is unrelated to Latin <em>insula</em>. In the 16th century, Latin-besotted scholars assumed it derived from <em>insula</em> (via French <em>isle</em>) and wedged a silent <code>s</code> into the spelling — the same pedantic cosplay that stuffed silent letters into <em>debt</em> (Middle English <em>dette</em>, forced toward Latin <em>debitum</em>), <em>doubt</em>, and <em>receipt</em>.</p><p class=\"entry-etym\"><strong>The Resident Scholar:</strong> “In France we at least have the decency to make half the entire word silent, not just one letter.”</p>"
+  },
+  {
+    "slug": "rebracketing-apron-nickname",
+    "number": 9,
+    "category": "Spelling Vandalism",
+    "title": "Wrong-cutting: how a napron became an apron",
+    "verdict": "True · Rebracketing",
+    "verdictClass": "verdict-true",
+    "summary": "Centuries of English speakers mishearing where ‘a/an’ ended gave us apron, adder, umpire, orange, nickname, and newt.",
+    "bodyHtml": "<p>Speakers routinely misheard where the article <em>a/an</em> ended and the noun began (<strong>metanalysis</strong> or <strong>rebracketing</strong>): <em>a napron</em> → <strong>an apron</strong> (cognate with <em>napkin</em>); <em>a naddre</em> → <strong>an adder</strong>; <em>a noumpere</em> → <strong>an umpire</strong>; <em>a norange</em> → <strong>an orange</strong>.</p><p>And in reverse: <em>an ekename</em> (“an also-name”) → <strong>a nickname</strong>; <em>an ewt</em> → <strong>a newt</strong>.</p>"
+  },
+  {
+    "slug": "scrobbesbyrig-to-salop",
+    "number": 10,
+    "category": "1066 & Norman",
+    "title": "How Scrobbesbyrig turned into Salop",
+    "verdict": "True · Norman Dissimilation",
+    "verdictClass": "verdict-true",
+    "summary": "Norman French clerks tripped over the double ‘r’ in Scrobbesbyrig and dissimilated it into Salopesberia → Salop.",
+    "bodyHtml": "<p>Old English <a href=\"#entry-scrobbesbyrig\" data-entry-link=\"scrobbesbyrig\"><strong>Scrobbesbyrig</strong></a> (“fortified place in the scrub”) carried an awkward <code>scr-</code> cluster and two <code>r</code> sounds. Anglo-Norman French scribes smoothed the cluster and dissimilated the first <code>r</code> into <code>l</code>, yielding <em>Salopesberia</em> — later clipped to <strong>Salop</strong> — while locals kept saying the native name, which became <em>Shrewsbury</em> and <em>Shropshire</em>.</p><p class=\"entry-etym\"><strong>The Resident Scholar:</strong> “You presented our Norman clerks with a word consisting entirely of consonants and gravel. We turned it into <em>Salop</em>. Frankly, Shropshire owes us a thank-you note.”</p>"
+  },
+  {
+    "slug": "anglish-thought-experiment",
+    "number": 11,
+    "category": "1066 & Norman",
+    "title": "Anglish & Jackson’s Partisan Remark",
+    "verdict": "Labelled Thought Experiment",
+    "verdictClass": "",
+    "summary": "What if 1066 went differently? Fun parlour game — kept strictly labelled as a thought experiment alongside Jackson’s partisan caveat.",
+    "bodyHtml": "<p><strong>Anglish</strong> (“What if 1066 went differently?”) is a labelled thought experiment, not an alternate history — English was already borrowing Latin and Old Norse well before Hastings. Likewise, Georgina Jackson’s partisan framing (“Why Meg rocks and Bill sucks” in editorial shorthand) is kept attributed as a partisan claim with its historical caveat intact.</p><div class=\"anglish-box\"><div style=\"display:flex;gap:.5rem;margin-bottom:.6rem;flex-wrap:wrap\"><button class=\"ctrl-btn active\" data-anglish=\"standard\" type=\"button\">Standard English</button><button class=\"ctrl-btn\" data-anglish=\"anglish\" type=\"button\">Anglish Thought Experiment</button></div><p id=\"anglishText\" style=\"margin:0;font-style:italic\">In December, the parliamentary committee inspected the royal fortress in Shrewsbury, debating agricultural produce, pork prices, and the provincial dialect of the county.</p></div>"
+  }
+]
