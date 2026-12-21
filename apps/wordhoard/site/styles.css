@@ -228,6 +228,34 @@ a:hover {
   border-bottom-color: var(--sage);
 }
 
+.icon-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  color: var(--fg-muted);
+  cursor: pointer;
+  transition: color 120ms, background-color 120ms;
+}
+
+.icon-btn:hover {
+  color: var(--fg);
+  background: var(--bg-raised);
+}
+
+.icon-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-sun { display: none; }
+html[data-theme="dark"] .icon-moon { display: none; }
+html[data-theme="dark"] .icon-sun { display: block; }
+
 /* Navigation — restrained horizontal rule tabs, like a journal */
 .nav {
   display: flex;

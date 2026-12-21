@@ -33,18 +33,15 @@
   const themeBtn = document.getElementById("themeToggle");
   if (localStorage.getItem("koine-theme") === "dark") {
     document.documentElement.setAttribute("data-theme", "dark");
-    if (themeBtn) themeBtn.textContent = "Warm paper";
   }
   themeBtn?.addEventListener("click", () => {
     const isDark = document.documentElement.getAttribute("data-theme") === "dark";
     if (isDark) {
       document.documentElement.removeAttribute("data-theme");
       localStorage.setItem("koine-theme", "light");
-      themeBtn.textContent = "Dark paper";
     } else {
       document.documentElement.setAttribute("data-theme", "dark");
       localStorage.setItem("koine-theme", "dark");
-      themeBtn.textContent = "Warm paper";
     }
   });
 
