@@ -7,16 +7,17 @@ import { feedContent } from "@sage/utils/feedContent";
 import config from "@sage/config";
 
 /**
- * RSS 2.0 feed of published posts (drafts excluded even in dev; scheduled posts
- * excluded in builds), with
- * each post's full HTML so it can be read in a feed reader.
+ * RSS 2.0 feed of the latest published posts (drafts excluded even in dev;
+ * scheduled posts excluded in builds), with each post's full HTML so it can
+ * be read in a feed reader without shipping the entire archive.
  */
+const MAX_FEED_ITEMS = 30;
+
 export async function GET() {
   const posts = getSortedPosts(await getCollection("posts"))
     .filter(feedFilter)
-    .sort(
-      (a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime()
-    );
+    .sort((a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime())
+    .slice(0, MAX_FEED_ITEMS);
   const site = new URL(config.site.url);
   const feedUrl = new URL("rss.xml", site).href;
 

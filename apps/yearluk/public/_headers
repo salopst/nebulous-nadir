@@ -1,0 +1,26 @@
+# Cloudflare Workers Static Assets headers for yearl.uk
+# Security headers on all responses (no CSP yet so Astro inline scripts,
+# Pagefind, and utterances comments keep working without breakage).
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Content-hashed Astro build output (JS, CSS, fonts, optimized WebP images)
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Unhashed static assets in public/
+/fonts/*
+  Cache-Control: public, max-age=604800
+
+/images/*
+  Cache-Control: public, max-age=604800
+
+/favicon*
+  Cache-Control: public, max-age=86400
+
+/og.png
+  Cache-Control: public, max-age=86400
