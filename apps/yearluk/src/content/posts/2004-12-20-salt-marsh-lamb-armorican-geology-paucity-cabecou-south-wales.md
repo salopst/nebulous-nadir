@@ -12,7 +12,7 @@ tags: ["gastronomy", "Wales", "cheese", "Celtic", "Pomerol", "Jean-Baptiste", "2
 
 # On Salt-Marsh Lamb, Armorican Geology, and the Paucity of Cabécou in the Valleys of South Wales
 
-*By Jean-Baptiste de Montbaron · Communicated from the Senior Common Room (jb@salopst.org)*
+*By Jean-Baptiste de Montbaron · Communicated from the Senior Common Room (jb@maison-de-montbaron.fr)*
 
 *Mais enfin !* One returns from a Sunday evening in the Welsh marches—where my esteemed colleague Professor Walters was kind enough to test my 1996 Pomerol against a domestic shepherd’s pie—with one’s palate profoundly moved, and one’s mind troubled by a single, inexplicable lacuna.
 

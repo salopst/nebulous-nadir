@@ -12,7 +12,7 @@ tags: ["Cambridge", "1979", "The Times", "Christ's College", "Jean-Baptiste", "M
 
 # The Scȳr in a Sherry-Cup
 
-*By Jean-Baptiste de Montbaron · Communicated from the Senior Common Room (jb@salopst.org)*
+*By Jean-Baptiste de Montbaron · Communicated from the Senior Common Room (jb@maison-de-montbaron.fr)*
 
 *Mon Dieu*, the things that fall out of a filing cabinet when one goes looking for a tobacconist’s receipt from Poitiers.
 
@@ -27,6 +27,10 @@ First—and most unforgivable—that anonymous little scribbler calls me *“a c
 Second, let us recall the actual evening in May 1979. I was in Cambridge that week—having long since abandoned the brown corduroy and polka-dot bow tie of our first meeting outside Great St Mary’s in October 1966 for an austere all-black ensemble (roll-neck, wool overcoat, dark felt trilby, *naturellement*)—sporting a rather sharp goatee and a pocketful of blue-packet *Gauloises* when I met Mandy on Clare Bridge before dinner. She was twenty-nine, a Bye-Fellow of Clare, effortlessly the undisputed talk of the JCR, and carrying the 652-page typescript of *Licensed Tongues* as if it were a clutch bag.
 
 ![Outside Great St Mary’s, Cambridge, October 1966: a sixteen-year-old Amanda Jones (Girton) enduring an early lecture from J.-B. de Montbaron](../images/mandy-jb-cambridge-oct-1966.jpg)
+
+![Clare Bridge, Cambridge, May 1979. A. E. Walters holds the typescript of Licensed Tongues while Jean-Baptiste de Montbaron makes a point, cigarette in hand.](../images/mandy-jb-clare-bridge-may-1979.webp)
+
+*Clare Bridge, May 1979. Before dinner at Christ’s.*
 
 ![A. E. Walters on Clare Bridge, Michaelmas Term 1979](../images/mandy-1979-cambridge.jpg)
 
@@ -67,7 +71,7 @@ As for Jack Plumb’s sherry: the handwriting on the label *was* his. And the bo
 astro_migration_date:2026-12-21T10:12:08Z
 astro_migration_auth:_mv_discord_comments.py
 discuss_id:20041221T120400+00:00:00
-from:jb@salopst.org
+from:jb@maison-de-montbaron.fr
 subj:"RE: RE: The Scȳr in a Sherry-Cup"
 
 **J.-B. de Montbaron** · *21 December 2004, 12:04*

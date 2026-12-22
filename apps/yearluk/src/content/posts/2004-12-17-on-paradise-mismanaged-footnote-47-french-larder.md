@@ -13,7 +13,7 @@ tags: ["Milton", "First Eve", "TLS", "Jean-Baptiste", "Charente", "cookery", "20
 
 # On *Paradise Mismanaged*, Footnote 47, and the French Provenance of the Larder
 
-*By Jean-Baptiste de Montbaron · Communicated by electronic post from Angoumois (jb@salopst.org)*
+*By Jean-Baptiste de Montbaron · Communicated by electronic post from Angoumois (jb@maison-de-montbaron.fr)*
 
 *Mais enfin !* One opens the *Times Literary Supplement* of 10 December expecting the customary northern European fog, and finds instead a quite serviceable notice by Mr Rowan Henderson (of Christ’s College, Cambridge—a foundation not entirely without merit, though somewhat parsimonious with its claret) regarding the paperback re-issue of my esteemed colleague Professor A. E. Walters’s *First Eve: Milton, Marriage, and the Unfallen Woman*.
 
@@ -95,7 +95,7 @@ Yours faithfully,
 astro_migration_date:2026-11-29T01:45:07Z
 astro_migration_auth:_mv_discord_comments.py
 discuss_id:20041218T170815+00:00:00
-from:jb@salopst.org
+from:jb@maison-de-montbaron.fr
 subj:"RE: On Paradise Mismanaged, Footnote 47, and the French Provenance of the Larder"
 
 **Jean-Baptiste de Montbaron** · *18 December 2004, 17:08*
