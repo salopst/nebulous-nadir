@@ -1,0 +1,35 @@
+---
+import { getEntry, render } from "astro:content";
+import Layout from "@sage/layouts/Layout.astro";
+import Header from "@sage/components/Header.astro";
+import Main from "@sage/components/Main.astro";
+import Footer from "@sage/components/Footer.astro";
+import config from "@sage/config";
+
+const aboutStephen = await getEntry("pages", "about-stephen");
+
+if (!aboutStephen) {
+  throw new Error(
+    "Missing content entry: `about-stephen.md` or `about-stephen.mdx` in `src/content/pages/`"
+  );
+}
+
+const { Content } = await render(aboutStephen);
+---
+
+<Layout
+  title={`${aboutStephen.data.title} | ${config.site.title}`}
+  description={aboutStephen.data.description}
+  ogImage={aboutStephen.data.ogImage}
+  canonicalURL={aboutStephen.data.canonicalURL}
+>
+  <Header />
+
+  <Main pageTitle={aboutStephen.data.title}>
+    <div class="app-prose mt-6">
+      <Content />
+    </div>
+  </Main>
+
+  <Footer />
+</Layout>
