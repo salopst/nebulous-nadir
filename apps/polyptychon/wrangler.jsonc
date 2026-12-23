@@ -10,7 +10,7 @@
   },
   "routes": [
     {
-      "pattern": "polyptychon.yearl.uk",
+      "pattern": "polyptychon.org",
       "custom_domain": true
     }
   ],
