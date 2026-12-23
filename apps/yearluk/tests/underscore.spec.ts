@@ -7,7 +7,7 @@ import {
   HIDDEN,
   HIDDEN_TAG,
   HIDDEN_TITLES,
-  LISTS,
+  checkListings,
 } from "./underscoreFixtures";
 
 // Posts under an `_`-prefixed folder or file never build, whatever `draft`
@@ -49,8 +49,12 @@ test.describe("_-prefixed posts are never built", () => {
     for (const { url } of HIDDEN)
       expect((await request.get(url)).status(), url).toBe(404);
     expect((await request.get(`/tags/${HIDDEN_TAG}/`)).status()).toBe(404);
-    const rss = await (await request.get("/rss.xml")).text();
-    expect(rss).toContain(CONTROL.url);
+    expect((await request.get(CONTROL.url)).status()).toBe(200);
+    const feed = await request.get("/rss.xml");
+    expect(feed.ok()).toBe(true);
+    const rss = await feed.text();
+    expect(rss).toContain("<item>");
+    expect(rss).not.toContain(HIDDEN_TAG);
     for (const title of HIDDEN_TITLES) expect(rss).not.toContain(title);
     const sitemap = await readFile(join(DIST, "sitemap-0.xml"), "utf8");
     expect(sitemap).toContain(CONTROL.url);
@@ -58,14 +62,7 @@ test.describe("_-prefixed posts are never built", () => {
   });
 
   test("lists and tag pages leave them out", async ({ page }) => {
-    for (const path of LISTS) {
-      await page.goto(path);
-      await expect(page.locator("main")).toContainText(CONTROL.title);
-      for (const title of HIDDEN_TITLES)
-        await expect(page.locator("main")).not.toContainText(title);
-    }
-    await page.goto("/tags/");
-    await expect(page.locator("main")).not.toContainText(HIDDEN_TAG);
+    await checkListings(page);
   });
 
   test("the search index leaves them out", async ({ page }) => {

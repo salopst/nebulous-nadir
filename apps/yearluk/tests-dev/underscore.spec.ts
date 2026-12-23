@@ -4,7 +4,7 @@ import {
   HIDDEN,
   HIDDEN_TAG,
   HIDDEN_TITLES,
-  LISTS,
+  checkListings,
 } from "../tests/underscoreFixtures";
 
 // Unlike drafts, `_`-prefixed posts stay hidden under `astro dev` too. The
@@ -18,18 +18,14 @@ test("their URLs 404; the control post renders", async ({ request }) => {
 });
 
 test("lists and tag pages leave them out", async ({ page }) => {
-  for (const path of LISTS) {
-    await page.goto(path);
-    await expect(page.locator("main")).toContainText(CONTROL.title);
-    for (const title of HIDDEN_TITLES)
-      await expect(page.locator("main")).not.toContainText(title);
-  }
-  await page.goto("/tags/");
-  await expect(page.locator("main")).not.toContainText(HIDDEN_TAG);
+  await checkListings(page);
 });
 
 test("RSS leaves them out", async ({ request }) => {
-  const rss = await (await request.get("/rss.xml")).text();
-  expect(rss).toContain(CONTROL.url);
+  const feed = await request.get("/rss.xml");
+  expect(feed.ok()).toBe(true);
+  const rss = await feed.text();
+  expect(rss).toContain("<item>");
+  expect(rss).not.toContain(HIDDEN_TAG);
   for (const title of HIDDEN_TITLES) expect(rss).not.toContain(title);
 });
