@@ -20,8 +20,7 @@
     "build:wordhoard": "pnpm --filter wordhoard validate && pnpm --filter wordhoard build",
     "deploy:wordhoard": "pnpm build:wordhoard && pnpm --filter wordhoard exec wrangler deploy",
     "build:koine": "pnpm --filter koine build",
-    "deploy:koine": "pnpm build:koine && pnpm --filter koine exec wrangler deploy",
-    "deploy:polyptychon": "pnpm --filter yearluk exec wrangler deploy --config ../polyptychon/wrangler.jsonc"
+    "deploy:koine": "pnpm build:koine && pnpm --filter koine exec wrangler deploy"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
