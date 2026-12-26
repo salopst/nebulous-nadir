@@ -47,6 +47,7 @@ export default defineSageConfig({
   socials: [
     { name: "mail", url: "mailto:stephen@yearl.us" },
     { name: "github", url: "https://github.com/salopst" },
+    { name: "mastodon", url: "https://mastodon.social/@yearluk", rel: "me" },
     { name: "x", url: "https://x.com/salopst" },
     { name: "insta", url: "https://instagram.com/stephen.yearl/" },
     { name: "linkedIn", url: "https://linkedin.com/stephen.yearl/" },

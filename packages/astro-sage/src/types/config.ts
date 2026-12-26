@@ -79,6 +79,10 @@ interface SocialLink {
    * Override when the default wording doesn't fit.
    */
   linkTitle?: string;
+  /**
+   * Optional HTML `rel` attribute (e.g. `"me"` for Mastodon/IndieWeb verification).
+   */
+  rel?: string;
 }
 
 interface ShareLink {

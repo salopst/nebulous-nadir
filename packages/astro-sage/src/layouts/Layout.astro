@@ -77,6 +77,11 @@ const ogImageType = /\.jpe?g$/i.test(socialImageURL.pathname)
       <link rel="manifest" href={getAssetPath("site.webmanifest")} />
     )}
     <link rel="canonical" href={canonicalURL} />
+    {config.socials
+      .filter((s) => s.rel?.split(/\s+/).includes("me"))
+      .map((s) => (
+        <link rel="me" href={s.url} />
+      ))}
     <meta name="generator" content={Astro.generator} />
 
     <!-- Font -->
